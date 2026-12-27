@@ -1,0 +1,99 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    // 可选：本地有 keystore.properties 时用自定义签名；公开仓库不提交密钥，默认走 Android 调试签名
+    Properties properties = new Properties()
+    def keystorePropsFile = project.rootProject.file('keystore.properties')
+    def hasCustomKeystore = keystorePropsFile.exists()
+    if (hasCustomKeystore) {
+        keystorePropsFile.withInputStream { properties.load(it) }
+    }
+    def keyKeyStoreFile = hasCustomKeystore ? file(properties.getProperty('keyStoreFile')) : null
+    def keyKeyStorePassword = hasCustomKeystore ? properties.getProperty('keyStorePassword') : null
+    def keyKeyAlias = hasCustomKeystore ? properties.getProperty('keyAlias') : null
+    def keyKeyAliasPassword = hasCustomKeystore ? properties.getProperty('keyAliasPassword') : null
+
+    signingConfigs {
+        if (hasCustomKeystore) {
+            debug {
+                storeFile keyKeyStoreFile
+                storePassword keyKeyStorePassword
+                keyAlias keyKeyAlias
+                keyPassword keyKeyAliasPassword
+            }
+        }
+    }
+    namespace 'com.wtbruh.fakelauncher'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.wtbruh.fakelauncher"
+        minSdk 21
+        targetSdk 34
+        versionCode 10
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            // 发布版使用当前可用的签名配置（公开仓库无 keystore.properties 时自动用 Android 调试签名）
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    buildFeatures {
+        // AIDL 改用手动生成的 IUserService.java（中文路径下 aidl.exe 的依赖文件是 GBK 编码，AGP 解析会失败）
+        aidl false
+        viewBinding false
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.constraintlayout
+    implementation libs.androidx.preference
+    implementation libs.androidx.navigation.fragment
+    implementation libs.androidx.navigation.ui
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+
+    // CameraX
+    implementation libs.androidx.camera.core
+    implementation libs.androidx.camera.camera2
+    implementation libs.androidx.camera.lifecycle
+    implementation libs.androidx.camera.video
+
+    implementation libs.androidx.camera.view
+    implementation libs.androidx.camera.extensions
+
+    implementation libs.hiddenapibypass
+    // Shizuku API
+    implementation libs.shizuku.api
+    implementation libs.shizuku.provider
+    // Dhizuku API
+    implementation libs.dhizuku.api
+    // Xposed API
+    compileOnly libs.xposed.api
+    // Glide Engine
+    implementation libs.glide
+}

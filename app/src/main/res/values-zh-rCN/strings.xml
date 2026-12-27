@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_settings_name">FakeL 设置</string>
+    <string name="shortcut_name">启动伪装界面</string>
+    <string name="description_device_admin">设备管理员屁用没有，别搁这激活我</string>
+    <!-- 电源连接状态 -->
+    <string name="charging">正在充电</string>
+    <string name="not_charging">未在充电</string>
+    <!-- 按键提示 -->
+    <!-- 左键 -->
+    <string name="main_leftButton">菜单</string>
+    <string name="main_rightButton">联系人</string>
+    <string name="option_leftButton">选项</string>
+    <string name="unlock_leftButton">解锁</string>
+    <string name="common_leftButton">确定</string>
+    <string name="save_leftButton">保存</string>
+    <string name="send_leftButton">发送</string>
+    <!-- 右键 -->
+    <string name="common_rightButton">返回</string>
+    <string name="dialog_soft_confirm">确认</string>
+    <string name="edittext_rightButton">删除</string>
+    <!-- 中键 -->
+    <string name="play_centerButton">播放</string>
+    <string name="pause_centerButton">暂停</string>
+    <string name="resume_centerButton">继续</string>
+    <string name="stop_centerButton">停止</string>
+    <string name="shoot_centerButton">拍照</string>
+    <string name="record_centerButton">录像</string>
+    <!-- 菜单文字 -->
+    <string name="menu_call">电话</string>
+    <string name="menu_camera">相机</string>
+    <string name="menu_gallery">相册</string>
+    <string name="menu_contact">联系人</string>
+    <string name="menu_sms">短信</string>
+    <string name="menu_set">设置</string>
+    <!-- 主界面文字 -->
+    <string name="sim_inseted">已插入</string>
+    <string name="sim_removed">未插入</string>
+    <string name="dialog_title_tip">提 示</string>
+    <string name="dialog_long_press_star_unlock">长按 * 键\n解 锁</string>
+    <string name="dialog_press_star_unlock">再按 * 键\n解 锁</string>
+    <string name="dialog_unlocked">已解锁</string>
+    <string name="lunar_prefix">农历</string>
+    <string name="date_format">yyyy年MM月dd日</string>
+    <!-- 密码界面文字提示 -->
+    <string name="enter_password">请输入安全密码</string>
+    <string name="password_wrong">密码错误！</string>
+    <string name="password_empty">请输入密码！</string>
+    <string name="pref_exit_passwd_required">请先设置退出密码</string>
+    <!-- 拨号盘文字提示 -->
+    <string name="dialer_empty">请输入电话号码</string>
+    <!-- 相机界面文字提示 -->
+    <string name="camera_open_fail">打开相机失败</string>
+    <string name="dialog_capture_fail">拍照失败</string>
+    <string name="dialog_record_fail">无法开始录制</string>
+    <string name="dialog_save_fail">保存失败</string>
+    <string name="dialog_save_success">保存成功</string>
+    <!-- 相册界面文字提示 -->
+    <string name="gallery_no_photo">无照片</string>
+    <string name="gallery_loading">加载中</string>
+    <string name="gallery_load_failed">加载失败</string>
+    <string name="gallery_success">操作成功</string>
+    <string name="gallery_fail">操作失败</string>
+    <string name="gallery_detail">%s\n\n日期：%s\n宽度：%s\n高度：%s</string>
+    <string name="gallery_detail_unknown">未知</string>
+    <string name="gallery_detail_fail">读取照片信息失败</string>
+    <string name="gallery_datetime_format">yyyy-MM-dd HH:mm</string>
+    <string name="calc_sign">±</string>
+    <!-- 短信界面文字提示 -->
+    <string name="message_empty">暂无短信息</string>
+    <!-- 联系人界面文字提示 -->
+    <string name="contacts_empty">暂无联系人</string>
+    <!-- 音量调节文字 -->
+    <string name="volume_adjust">音量调节</string>
+    <!-- 选项菜单 -->
+    <string name="option_delete">删除</string>
+    <string name="option_detail">详情</string>
+    <string name="option_call">拨号</string>
+    <string name="option_add_contact">添加为联系人</string>
+    <string name="calllog_contact_tag">联系人</string>
+    <string name="option_mode">切换%s</string>
+    <string name="record">录像</string>
+    <string name="shoot">拍照</string>
+    <string name="option_switch_camera">切换摄像头</string>
+    <string name="front">前</string>
+    <string name="back">后</string>
+    <!-- 软件设置文字提示 -->
+    <string name="pref_tap_me">戳我！</string>
+    <string name="pref_caution">慎用，该功能在真老人机中并不常见</string>
+    <string name="pref_operation_completed">操作已完成</string>
+    <string name="pref_operation_failed">操作无法完成</string>
+    <string name="pref_wait">稍安勿躁……</string>
+    <string name="pref_use_root">请先选用“Root”作为授权器</string>
+
+    <string name="pref_page_permissions">权限与特权</string>
+    <string name="pref_page_permissions_summary">程序正常运行需要用户提供权限</string>
+    <string name="pref_category_permissions">普通权限</string>
+    <string name="pref_grant_all_permissions">使用授权器授权所有权限</string>
+    <string name="pref_grant_all_permissions_summary">记得先选择一个授权器</string>
+    <string name="pref_permission_grant_status">权限授权状态</string>
+    <string name="pref_gallery_access">选择一个路径以提供给图库访问</string>
+    <string name="pref_gallery_access_summary">使用存储访问框架 (SAF) 授权访问权限</string>
+
+    <string name="pref_category_privileges">特殊权限</string>
+    <string name="pref_check_xposed">Xposed模块激活状态</string>
+    <string name="pref_xposed_activated">Xposed模块已激活！</string>
+    <string name="pref_xposed_not_activated">Xposed模块尚未激活</string>
+    <string name="pref_privilege_provider">授权器</string>
+    <string name="pref_provider_none">无授权器</string>
+    <string name="pref_check_privilege">检查授权</string>
+    <string name="pref_check_privilege_granted">已授权</string>
+    <string name="pref_check_privilege_denied">尚未授权</string>
+    <string name="pref_check_privilege_none">当前未选择授权器（普通模式，无需检查）</string>
+    <string name="pref_enable_dhizuku">使用Dhizuku</string>
+    <string name="pref_check_device_admin">检查设备所有者权限</string>
+    <string name="pref_activated_device_admin">权限较低 - 设备管理员</string>
+    <string name="pref_activated_device_owner">已激活 - 设备所有者</string>
+    <string name="pref_activated_dhizuku">已激活 - Dhizuku</string>
+    <string name="pref_deactivate_device_owner">停用设备所有者</string>
+    <string name="pref_deactivated">未激活</string>
+    <string name="pref_click_to_activate">未激活，点击以激活</string>
+    <string name="pref_command_activate">未激活，点击以查看激活指令</string>
+
+    <string name="pref_page_view">界面</string>
+    <string name="pref_page_view_summary">UI相关的配置</string>
+    <string name="pref_style">UI样式</string>
+    <string name="pref_style_phone">老人机</string>
+    <string name="pref_style_player">音乐播放器（MP3）</string>
+    <string name="pref_time_show_seconds">时钟显秒</string>
+    <string name="pref_time_show_seconds_summary">时间显示准确到秒</string>
+    <string name="pref_show_accurate_battery">显示精确电量百分比</string>
+    <string name="pref_show_accurate_battery_summary">同时右上角的电池图标也会被隐藏</string>
+    <string name="pref_main_ui_height_scale">主界面UI缩放比例</string>
+    <string name="pref_main_ui_height_scale_summary">调整主界面控件的大小，点击以预览</string>
+    <string name="pref_text_stroke_width">字体描边宽度</string>
+    <string name="pref_text_stroke_width_summary">调整主界面中字体的描边大小</string>
+
+    <string name="pref_page_behaviour">行为</string>
+    <string name="pref_page_behaviour_summary">控制程序的一些行为</string>
+    <string name="pref_dpad_center_open_menu">Dpad center键可以打开App菜单</string>
+    <string name="pref_dpad_center_open_menu_summary">Dpad center就是方向键中间那个</string>
+    <string name="pref_vibrate_on_start">打开伪装界面时振动一下</string>
+    <string name="pref_vibrate_on_start_summary">以此来提醒用户已启动伪装界面</string>
+    <string name="pref_exit_fakeui_method">退出伪装界面方式</string>
+    <string name="pref_exit_fakeui_config">退出动作配置</string>
+    <string name="pref_exit_dpad">在主界面按方向键</string>
+    <string name="pref_exit_dialer">在拨号盘里输暗码</string>
+    <string name="pref_exit_password">在“输入安全密码”界面自定义密码</string>
+    <string name="pref_enhanced_touch_blocking">增强型禁用触摸</string>
+    <string name="pref_enhanced_touch_blocking_summary">完全禁用触控。仍在实验中！</string>
+    <string name="pref_self_destroy">自毁</string>
+    <string name="pref_self_destroy_summary">在极端情况下毁掉你的手机。仅在极端情况下使用！！</string>
+    <string name="pref_self_destroy_config">自毁拨号暗码</string>
+
+    <string name="pref_page_about">关于</string>
+    <string name="pref_page_about_summary">原作者：what_the_bruhhhh · 修改：COTS</string>
+    <string name="pref_about_version">版本 %1$s</string>
+    <string name="pref_about_author">原作者：what_the_bruhhhh\n修改：COTS</string>
+    <string name="pref_jump_to_github">跳转至GitHub</string>
+    <string name="pref_debug_variant">正在运行Debug版，开发人员功能已启用</string>
+
+    <string name="fun_restore_touch">恢复触控</string>
+    <string name="fun_restore_touch_summary">似乎触控在伪装界面外仍处于禁用状态，点击以恢复</string>
+
+    <!-- Toast 消息 -->
+    <string name="toast_open_settings_from_launcher">请从启动器打开设置，才能授权Dhizuku</string>
+    <string name="toast_reopen_to_refresh">请重新打开本页面，以刷新授权情况</string>
+    <string name="toast_tap_to_refresh">再点我一遍以得到最新结果</string>
+
+    <!-- 弹窗 -->
+    <string name="dialog_title_exit_dpad">方向键按键指令退出设置</string>
+    <string name="dialog_message_exit_dpad">依次按下按键。如果按了没反应，说明这个按键检测不到</string>
+    <string name="up">上</string>
+    <string name="down">下</string>
+    <string name="left">左</string>
+    <string name="right">右</string>
+    <string name="dialog_title_exit_dialer">拨号盘退出暗码设置</string>
+    <string name="dialog_message_exit_dialer">在拨号盘内输入时需要被"*#"包围：*#你设置的代码#*</string>
+    <string name="dialog_title_exit_passwd">设置页退出密码设置</string>
+    <string name="dialog_title_active_device_owner">激活设备所有者</string>
+    <string name="dialog_message_active_device_owner">将尝试使用%s激活设备所有者</string>
+    <string name="dialog_button_copy">复制</string>
+    <string name="dialog_title_warning">警告</string>
+    <string name="dialog_message_enhance_touch_blocking">这个功能仍处于实验阶段。\n打开它之后，不要在使用伪装界面时强制停止程序，否则触控将不会恢复。\n如果这种情况发生了，打开设置你就能看到恢复按钮了，否则你需要重启手机才能恢复</string>
+    <string name="dialog_message_self_destroy">这个功能会使你的手机变砖！！！\n在此启用该功能后，你可以使用短信（远程控制）或拨号盘代码（本地控制）来激活此功能。激活后，软件会擦除mmcblk0boot1，这样你的手机重启就会自动进入深度刷机模式，无法正常开机\n激活该功能之前，请确保你有救砖的能力，且备份好所有的分区\n该功能仅在极端情况下激活，请不要把它当儿戏！\n使用拨号暗码前，请在“自毁拨号暗码”中自行设置；未设置时拨号不会触发。</string>
+    <string name="dialog_btn_understand">了解</string>
+    <!-- 内置锁屏键 -->
+    <string name="toast_lock_no_permission">没有锁屏权限：请启用 Dhizuku / 设备所有者，或在系统无障碍里开启「伪装锁屏辅助」</string>
+    <string name="accessibility_service_label">伪装锁屏辅助</string>
+    <string name="accessibility_service_description">用于伪装模式：拦截红键（挂机键），在伪装界面单击红键时锁屏；并在未启用 Dhizuku / 设备所有者 / 设备管理员时提供熄屏兜底。</string>
+    <!-- 拨号/联系人/短信补充 -->
+    <string name="dialog_calling">正在拨打…</string>
+    <string name="contact_detail_hint">中键/绿键拨打 · 左软键选项 · 右软键返回</string>
+    <string name="dialog_title_delete_contact">删除联系人</string>
+    <string name="dialog_message_delete_contact">确定要删除「%1$s」吗？</string>
+    <string name="dialog_delete_success">已删除</string>
+    <string name="dialog_delete_fail">删除失败</string>
+    <string name="sms_sent">发出</string>
+    <string name="sms_received">收到</string>
+    <!-- 老人机常用设置 -->
+    <string name="pref_page_elderly">老人机设置</string>
+    <string name="pref_page_elderly_summary">铃声音量、通话音量、媒体音量、按键音</string>
+    <string name="pref_elderly_ring_volume">铃声音量</string>
+    <string name="pref_elderly_call_volume">通话音量</string>
+    <string name="pref_elderly_media_volume">媒体音量</string>
+    <string name="pref_elderly_volume_summary">当前 %1$d / %2$d 档</string>
+    <string name="pref_elderly_volume_set_fail">设置失败，该机型不允许在应用内调节此音量</string>
+    <!-- 老人机设置：亮度/熄屏 -->
+    <string name="pref_elderly_brightness">屏幕亮度</string>
+    <string name="pref_elderly_brightness_summary">当前 %1$d%%</string>
+    <string name="pref_elderly_screen_timeout">自动熄屏时间</string>
+    <string name="pref_elderly_timeout_15s">15 秒</string>
+    <string name="pref_elderly_timeout_30s">30 秒</string>
+    <string name="pref_elderly_timeout_1m">1 分钟</string>
+    <string name="pref_elderly_timeout_2m">2 分钟</string>
+    <string name="pref_elderly_timeout_5m">5 分钟</string>
+    <string name="pref_elderly_timeout_10m">10 分钟</string>
+    <string name="pref_elderly_timeout_30m">30 分钟</string>
+    <string name="pref_elderly_need_write_settings">需要先允许「修改系统设置」：点这里去开启</string>
+    <string name="pref_elderly_brightness_set_fail">亮度调节失败</string>
+    <string name="pref_elderly_timeout_set_fail">熄屏时间设置失败</string>
+    <!-- 功能开关 -->
+    <string name="pref_page_features">功能开关</string>
+    <string name="pref_page_features_summary">TCL 桌面按键限制、伪装界面按键行为、系统级修改开关（系统开关关闭即恢复默认）</string>
+    <string name="pref_category_features_basic">伪装界面与系统桌面行为</string>
+    <string name="pref_category_system_guards">系统级修改（关闭即恢复）</string>
+    <string name="pref_dial_gate">TCL 桌面只允许按 1 打开拨号盘</string>
+    <string name="pref_dial_gate_summary">开启：TCL 原生桌面按 2-9、0、*、# 都不跳转拨号盘（不闪屏），只有按 1 才打开 TCL 原厂拨号盘（不进入伪装界面）；关闭：清除持久首选，恢复系统默认（所有数字键都可打开拨号盘）</string>
+    <string name="pref_dial_gate_fail">设置失败：需要启用 Dhizuku / 设备所有者</string>
+    <string name="pref_keypad_dial">伪装界面数字键拨号</string>
+    <string name="pref_keypad_dial_summary">开启：伪装界面主屏按 0-9、*、# 直接进入伪装拨号界面并带入该键；关闭：按数字键不触发拨号</string>
+    <string name="pref_redkey_lock">红键单击锁屏</string>
+    <string name="pref_redkey_lock_summary">开启：主界面按一下红键锁屏（熄屏）；关闭：主界面按红键不锁屏（子页面按红键仍回主界面）</string>
+    <string name="pref_pound_lock">长按 # 键锁屏</string>
+    <string name="pref_pound_lock_summary">开启：主界面或九宫格菜单长按 # 键锁屏（熄屏）；关闭：长按 # 不触发锁屏</string>
+    <string name="pref_screen_off_home">熄屏后回到主界面</string>
+    <string name="pref_screen_off_home_summary">开启：在拨号、菜单等子页面熄屏后，自动回到主界面（锁定态），亮屏不闪子页面；关闭：不强制回主界面</string>
+    <string name="pref_screen_pinning">屏幕固定（锁任务模式）</string>
+    <string name="pref_screen_pinning_summary">开启：把伪装界面固定在屏幕固定/锁任务模式，并把电话应用加入白名单；关闭：清空锁任务白名单并解除固定</string>
+    <string name="pref_disable_keyguard">禁用系统锁屏</string>
+    <string name="pref_disable_keyguard_summary">开启：使用伪装界面期间禁用 Android 系统锁屏（需 Dhizuku / 设备所有者）；关闭：恢复系统锁屏</string>
+    <string name="pref_volume_key_filter">拦截系统音量条（无障碍按键过滤）</string>
+    <string name="pref_volume_key_filter_summary">开启：自动启用音量键过滤无障碍服务，物理音量键不进系统音量条；关闭：停用该服务并恢复系统音量条</string>
+    <string name="pref_lock_screen_service">无障碍防穿帮与兜底锁屏服务</string>
+    <string name="pref_lock_screen_service_summary">开启：启用无障碍服务，伪装界面被系统桌面/最近任务顶掉时自动退回，并在锁屏键不可用时兜底熄屏；关闭：停用该服务</string>
+    <string name="pref_power_menu_guard">伪装界面屏蔽电源/重启菜单</string>
+    <string name="pref_power_menu_guard_summary">开启：伪装界面内长按电源键不弹关机/重启菜单；关闭：任何界面都恢复系统电源菜单</string>
+    <string name="pref_screenshot_guard">伪装界面暂停截屏按键映射服务</string>
+    <string name="pref_screenshot_guard_summary">开启：伪装界面在前台时临时停用 Button Mapper 无障碍服务，退出后原样恢复；关闭：不再改动该服务</string>
+    <string name="pref_disable_animations">强制关闭系统动画（硬切切屏）</string>
+    <string name="pref_disable_animations_summary">开启：把窗口/过渡/动画时长缩放设为 0，避免切页过渡动画穿帮；关闭：恢复原来的动画缩放</string>
+    <string name="pref_system_switch_fail">设置失败：缺少修改系统设置权限，或未启用 Dhizuku / 设备所有者</string>
+    <string name="pref_system_switch_later">已开启，下次进入伪装界面生效</string>
+    <!-- 3x3 菜单：录音机 / 计算器 / 秒表 -->
+    <string name="menu_calculator">计算器</string>
+    <string name="menu_stopwatch">秒表</string>
+    <string name="calc_op_title">运算：%1$s（按 ◀ ▶ 切换）</string>
+    <string name="calc_done_title">计算完成，按「确定」重新开始，# 键清零</string>
+    <string name="calc_hint">0-9 输入数字，* 是小数点\n按「确定」下一步，# 键清零</string>
+    <string name="calc_error">错误</string>
+    <string name="calc_div_zero">不能除以0</string>
+    <string name="stopwatch_idle">准备就绪</string>
+    <string name="stopwatch_running">计时中…</string>
+    <string name="stopwatch_paused">已暂停</string>
+    <string name="stopwatch_start">开始</string>
+    <string name="stopwatch_pause">暂停</string>
+    <string name="stopwatch_resume">继续</string>
+    <string name="stopwatch_hint">按 * 计次　按 # 清零</string>
+    <string name="calc_hint_step2">按 ◀ ▶ 切换运算符号\n按「确定」计算，# 键清零</string>
+    <!-- 通话记录 -->
+    <string name="menu_calllog">通话记录</string>
+    <string name="calllog_empty">无通话记录</string>
+    <string name="calllog_no_permission">需要「通话记录」权限\n请在设置里授权</string>
+    <string name="calllog_incoming">呼入</string>
+    <string name="calllog_outgoing">呼出</string>
+    <string name="calllog_missed">未接</string>
+    <string name="calllog_rejected">拒接</string>
+    <string name="calllog_blocked">拦截</string>
+    <string name="calllog_voicemail">语音信箱</string>
+    <string name="calllog_unknown_type">通话</string>
+    <string name="option_delete_all">清空全部</string>
+    <string name="dialog_confirm_delete_contact">删除联系人「%1$s」？\n按「确定」键删除</string>
+    <string name="option_open">打开</string>
+    <string name="option_delete_thread">删除会话</string>
+    <string name="option_delete_message">删除本条</string>
+    <string name="dialog_confirm_delete_thread">删除与「%1$s」的全部短信？\n按「确定」键删除</string>
+    <string name="dialog_confirm_delete_message">删除这条短信？\n按「确定」键删除</string>
+    <string name="calc_hint_done">按 ◀ ▶ 用结果继续计算\n按「确定」重新开始，# 键清零</string>
+    <string name="pref_keypad_tone">按键音</string>
+    <string name="pref_keypad_tone_summary">按数字键、* 键、# 键时发出按键提示音</string>
+    <string name="dialog_confirm_delete_call">删除这条通话记录？\n按「确定」键删除</string>
+    <string name="dialog_confirm_delete_all_calls">清空全部通话记录？\n按「确定」键删除</string>
+</resources>

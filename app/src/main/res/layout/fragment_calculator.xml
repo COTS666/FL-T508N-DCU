@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能机/老人机风格计算器：上方算式行，中间大号当前数字，下方操作提示 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:orientation="vertical"
+    android:padding="12dp"
+    tools:context=".ui.fragment.phone.CalculatorFragment">
+
+    <!-- 算式 / 运算符行 -->
+    <TextView
+        android:id="@+id/calcOp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:lineSpacingExtra="2dp"
+        android:maxLines="3"
+        android:text=""
+        android:textColor="#FFD54F"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- 当前数字 / 结果：大号白字 -->
+    <TextView
+        android:id="@+id/calcDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:text="0"
+        android:textColor="@color/white"
+        android:textSize="72sp"
+        android:textStyle="bold"
+        app:autoSizeMaxTextSize="72sp"
+        app:autoSizeMinTextSize="20sp"
+        app:autoSizeTextType="uniform"
+        tools:ignore="HardcodedText" />
+
+    <!-- 操作提示 -->
+    <TextView
+        android:id="@+id/calcHint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:lineSpacingExtra="4dp"
+        android:textColor="#9E9E9E"
+        android:textSize="18sp" />
+
+</LinearLayout>

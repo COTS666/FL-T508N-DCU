@@ -1,0 +1,19 @@
+本项目是第三方非官方改版，并非原作者发布；仓库名缩写：FL-T508N-DCU
+（FL = FakeLauncher，DCU = Deep Custom Unofficial；全名：FakeLauncher-T508N-非官方深度定制版）。
+本项目基于上游 fakelauncher（https://github.com/zh-xijun/fakelauncher，原作者 what_the_bruhhhh）修改，
+原项目采用 GNU GPL v3.0 许可证；本仓库同样以 GNU GPL v3.0 发布。
+
+原作者：what_the_bruhhhh
+上游版本：v0.3（versionCode 3）、v0.4（versionCode 4）
+改版版本：1.0（versionCode 10）
+改版者：COTS（修改日期：2026-12-27）
+
+修改内容：
+- 仅针对 TCL T508N（Android 13，320×480）进行功能机仿真深度适配；其他机型未适配与验证
+- 重写 3×3 九宫格、拨号/联系人/短信/通话记录、相机/相册/计算器/秒表/伪装设置
+- 功能机 T9 输入法、真实 SIM 通话与来电界面、状态与选项整屏编号列表
+- 长按 * 解锁、红键回主屏/锁屏、自动锁屏 1 分钟、提示弹窗 1.5 秒与按键屏蔽
+- 所有删除入口统一两级「确认删除？」确认框与底部「确认 / 返回」软键
+- 12 项可开关的基础功能与系统级修改开关（FakeL 设置 → 功能开关），关闭即恢复
+- TCL 原生桌面只允许按 1 打开原厂拨号盘（不进入伪装界面）
+- 恢复出厂设置入口密码验证、相机 Display 崩溃修复与选项返回修复等

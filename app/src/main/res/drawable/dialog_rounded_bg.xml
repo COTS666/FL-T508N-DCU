@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 老人机风格弹窗底：白底 + 双层黑色边框（外粗内细） -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 外层：粗黑框 -->
+    <item>
+        <shape>
+            <solid android:color="@android:color/white" />
+            <stroke
+                android:width="4dp"
+                android:color="#000000" />
+            <corners android:radius="8dp" />
+        </shape>
+    </item>
+    <!-- 内层：细黑线 -->
+    <item
+        android:left="7dp"
+        android:top="7dp"
+        android:right="7dp"
+        android:bottom="7dp">
+        <shape>
+            <solid android:color="@android:color/white" />
+            <stroke
+                android:width="2dp"
+                android:color="#000000" />
+            <corners android:radius="4dp" />
+        </shape>
+    </item>
+</layer-list>

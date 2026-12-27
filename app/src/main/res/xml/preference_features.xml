@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory android:title="@string/pref_category_features_basic">
+        <SwitchPreference
+            android:defaultValue="true"
+            android:key="dial_gate_enabled"
+            android:title="@string/pref_dial_gate"
+            android:summary="@string/pref_dial_gate_summary" />
+        <SwitchPreference
+            android:defaultValue="true"
+            android:key="keypad_dial_enabled"
+            android:title="@string/pref_keypad_dial"
+            android:summary="@string/pref_keypad_dial_summary" />
+        <SwitchPreference
+            android:defaultValue="true"
+            android:key="redkey_lock_enabled"
+            android:title="@string/pref_redkey_lock"
+            android:summary="@string/pref_redkey_lock_summary" />
+        <SwitchPreference
+            android:defaultValue="true"
+            android:key="pound_lock_enabled"
+            android:title="@string/pref_pound_lock"
+            android:summary="@string/pref_pound_lock_summary" />
+        <SwitchPreference
+            android:defaultValue="true"
+            android:key="screen_off_home_enabled"
+            android:title="@string/pref_screen_off_home"
+            android:summary="@string/pref_screen_off_home_summary" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_category_system_guards">
+        <SwitchPreference
+            android:defaultValue="true"
+            android:key="screen_pinning_enabled"
+            android:title="@string/pref_screen_pinning"
+            android:summary="@string/pref_screen_pinning_summary" />
+        <SwitchPreference
+            android:defaultValue="true"
+            android:key="disable_keyguard_enabled"
+            android:title="@string/pref_disable_keyguard"
+            android:summary="@string/pref_disable_keyguard_summary" />
+        <SwitchPreference
+            android:defaultValue="true"
+            android:key="volume_key_filter_enabled"
+            android:title="@string/pref_volume_key_filter"
+            android:summary="@string/pref_volume_key_filter_summary" />
+        <SwitchPreference
+            android:defaultValue="true"
+            android:key="lock_screen_service_enabled"
+            android:title="@string/pref_lock_screen_service"
+            android:summary="@string/pref_lock_screen_service_summary" />
+        <SwitchPreference
+            android:defaultValue="true"
+            android:key="power_menu_guard_enabled"
+            android:title="@string/pref_power_menu_guard"
+            android:summary="@string/pref_power_menu_guard_summary" />
+        <SwitchPreference
+            android:defaultValue="true"
+            android:key="screenshot_guard_enabled"
+            android:title="@string/pref_screenshot_guard"
+            android:summary="@string/pref_screenshot_guard_summary" />
+        <SwitchPreference
+            android:defaultValue="true"
+            android:key="system_animation_disable_enabled"
+            android:title="@string/pref_disable_animations"
+            android:summary="@string/pref_disable_animations_summary" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

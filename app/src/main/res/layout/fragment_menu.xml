@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能机九宫格主菜单：3×3，图标在上、名称在下，选中项蓝底高亮 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:orientation="vertical"
+    android:padding="5dp"
+    tools:context=".ui.fragment.phone.MenuFragment">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/tile0"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/menu_tile_selector"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="2dp">
+
+            <ImageView
+                android:id="@+id/tile_icon"
+                android:layout_width="118dp"
+                android:layout_height="118dp"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_menu_call" />
+
+            <com.wtbruh.fakelauncher.ui.widget.StrokeTextView
+                android:id="@+id/tile_name"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="2dp"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="14sp"
+                app:autoSizeMaxTextSize="27sp"
+                android:text="@string/menu_call"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:strokeTextColor="@color/black"
+                app:strokeTextWidth="2" />
+        </LinearLayout>        <LinearLayout
+            android:id="@+id/tile1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/menu_tile_selector"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="2dp">
+
+            <ImageView
+                android:id="@+id/tile_icon"
+                android:layout_width="118dp"
+                android:layout_height="118dp"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_menu_contact" />
+
+            <com.wtbruh.fakelauncher.ui.widget.StrokeTextView
+                android:id="@+id/tile_name"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="2dp"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="14sp"
+                app:autoSizeMaxTextSize="27sp"
+                android:text="@string/menu_contact"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:strokeTextColor="@color/black"
+                app:strokeTextWidth="2" />
+        </LinearLayout>        <LinearLayout
+            android:id="@+id/tile2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/menu_tile_selector"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="2dp">
+
+            <ImageView
+                android:id="@+id/tile_icon"
+                android:layout_width="118dp"
+                android:layout_height="118dp"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_menu_sms" />
+
+            <com.wtbruh.fakelauncher.ui.widget.StrokeTextView
+                android:id="@+id/tile_name"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="2dp"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="14sp"
+                app:autoSizeMaxTextSize="27sp"
+                android:text="@string/menu_sms"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:strokeTextColor="@color/black"
+                app:strokeTextWidth="2" />
+        </LinearLayout>    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/tile3"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/menu_tile_selector"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="2dp">
+
+            <ImageView
+                android:id="@+id/tile_icon"
+                android:layout_width="118dp"
+                android:layout_height="118dp"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_menu_camera" />
+
+            <com.wtbruh.fakelauncher.ui.widget.StrokeTextView
+                android:id="@+id/tile_name"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="2dp"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="14sp"
+                app:autoSizeMaxTextSize="27sp"
+                android:text="@string/menu_camera"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:strokeTextColor="@color/black"
+                app:strokeTextWidth="2" />
+        </LinearLayout>        <LinearLayout
+            android:id="@+id/tile4"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/menu_tile_selector"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="2dp">
+
+            <ImageView
+                android:id="@+id/tile_icon"
+                android:layout_width="118dp"
+                android:layout_height="118dp"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_menu_gallery" />
+
+            <com.wtbruh.fakelauncher.ui.widget.StrokeTextView
+                android:id="@+id/tile_name"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="2dp"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="14sp"
+                app:autoSizeMaxTextSize="27sp"
+                android:text="@string/menu_gallery"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:strokeTextColor="@color/black"
+                app:strokeTextWidth="2" />
+        </LinearLayout>        <LinearLayout
+            android:id="@+id/tile5"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/menu_tile_selector"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="2dp">
+
+            <ImageView
+                android:id="@+id/tile_icon"
+                android:layout_width="118dp"
+                android:layout_height="118dp"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_menu_calllog" />
+
+            <com.wtbruh.fakelauncher.ui.widget.StrokeTextView
+                android:id="@+id/tile_name"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="2dp"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="14sp"
+                app:autoSizeMaxTextSize="27sp"
+                android:text="@string/menu_calllog"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:strokeTextColor="@color/black"
+                app:strokeTextWidth="2" />
+        </LinearLayout>    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/tile6"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/menu_tile_selector"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="2dp">
+
+            <ImageView
+                android:id="@+id/tile_icon"
+                android:layout_width="118dp"
+                android:layout_height="118dp"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_menu_calculator" />
+
+            <com.wtbruh.fakelauncher.ui.widget.StrokeTextView
+                android:id="@+id/tile_name"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="2dp"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="14sp"
+                app:autoSizeMaxTextSize="27sp"
+                android:text="@string/menu_calculator"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:strokeTextColor="@color/black"
+                app:strokeTextWidth="2" />
+        </LinearLayout>        <LinearLayout
+            android:id="@+id/tile7"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/menu_tile_selector"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="2dp">
+
+            <ImageView
+                android:id="@+id/tile_icon"
+                android:layout_width="118dp"
+                android:layout_height="118dp"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_menu_stopwatch" />
+
+            <com.wtbruh.fakelauncher.ui.widget.StrokeTextView
+                android:id="@+id/tile_name"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="2dp"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="14sp"
+                app:autoSizeMaxTextSize="27sp"
+                android:text="@string/menu_stopwatch"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:strokeTextColor="@color/black"
+                app:strokeTextWidth="2" />
+        </LinearLayout>        <LinearLayout
+            android:id="@+id/tile8"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/menu_tile_selector"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="2dp">
+
+            <ImageView
+                android:id="@+id/tile_icon"
+                android:layout_width="118dp"
+                android:layout_height="118dp"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_menu_set" />
+
+            <com.wtbruh.fakelauncher.ui.widget.StrokeTextView
+                android:id="@+id/tile_name"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="2dp"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="14sp"
+                app:autoSizeMaxTextSize="27sp"
+                android:text="@string/menu_set"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                app:strokeTextColor="@color/black"
+                app:strokeTextWidth="2" />
+        </LinearLayout>    </LinearLayout></LinearLayout>

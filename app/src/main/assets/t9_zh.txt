@@ -1,0 +1,3875 @@
+2	a	啊 阿
+22	ba/ca	把 吧 罢 八 巴 擦 拔
+2222	ba	爸爸
+224	cai/bai	才 柏 蔡 白 菜 拜 摆 百 败 猜 彩 采
+224224	bai	拜拜
+2242426	cai/chan	财产
+2243	ba/ge	八个
+2243264	cai/fang	采访
+22438	bai/du/cai/fu	百度 财富
+224468	cai/gou	采购
+224484	cai/hui	彩绘
+22453	bai/ke	百科
+22454	cai/li	蔡丽
+2245426	cai/liao	材料
+2246364	cai/neng	才能
+2246426	bai/nian	百年
+224664	ba/gong	罢工
+22473	bai/se	白色
+22478	cai/qu	采取
+2248426	bai/tian	白天
+224865426586	ba/guo/lian/jun	八国联军
+224886	bai/tuo	摆脱
+22494364	cai/zheng	财政
+2249464	bai/xing	百姓
+2249664	cai/yong	采用
+22498	cai/wu	财务 财物
+224983	bai/xue	白雪
+2253	ba/le	罢了
+2254	ba/li	巴黎
+22543	ba/jie	八戒
+226	bao/ban/cao/can	暴 鲍 报 办 半 抱 草 包 保 板 班 版 宝 操 般 搬 参 薄 颁 曹
+226226	cao/bao	宝宝 曹操
+226236	ban/ben	版本
+226244	bao/chi	保持
+22626	cao/an	草案
+22628	ban/bu	颁布
+226286	bao/cun	保存
+22632	ban/fa/bao	办法 爆发 颁发
+226326	bao/dao/ban	报道 半岛
+22633	ban/de	般的
+2263426	ban/dian	半点
+2264	cang/bang	苍 藏 浜 帮 邦 镑 棒
+226426	bao/gao/ba/nian	报告 八年 包含 罢免
+22643	ban/ge	半个
+2264664744	ban/gong/shi	办公室
+22648	bao/hu	保护
+2264826	can/guan	参观
+2264948	bang/zhu	帮助 帮主
+226526	can/kao/bao	参考 报考
+22654	ban/li	办理
+226542	can/jia	参加
+2265464	cao/jing	曹静
+226548	bao/liu	保留
+22658	can/ku/bao/lu	残酷 暴露
+2265824	ban/kuai	板块
+226586	bao/kuo	包括
+2266426	ban/nian	半年
+2266464	bao/ming	报名
+22674264	ban/shang	半晌
+226744	ban/shi	办事
+226748	can/shu	参数
+2268426	ban/tian	半天
+226934	bao/wei	包围 保卫
+226942	bao/zha	爆炸
+2269426	bao/xian	保险
+22694264	bao/zhang	保障
+22694364	bao/zheng	保证
+226944	bao/zhi	报纸
+22694664	bao/zhong	保重
+22698	can/yu/bao	参与 宝玉
+2269826	cao/yuan	草原
+226986	cao/zuo	操作
+2294	ba/xi	巴西
+2296	ba/wo	把握
+22983	ba/yue	八月
+23	ce	侧 测
+233464	ce/ding	测定
+234	bei	被 蓓 贝 北 背 倍 杯 备
+23426	bei/an	备案
+23428	bei/bu	北部 被捕
+23432	bei/da	北大
+2343264	bei/fang	北方
+2345464	bei/jing	北京 背景
+234546424364	bei/jing/cheng	北京城
+234546432983	bei/jing/da/xue	北京大学
+2345464744	bei/jing/shi	北京市
+23474264	bei/shang	背上
+2347464	bei/ping	北平
+23476	bei/po	被迫
+2347664	bei/song	北宋
+234934	bei/wei	北纬
+2354264	ce/liang	测量
+23583	ce/lve	策略
+236	ben/cen	本 岑 贲 锛 奔 涔
+236226	ben/bao	本报
+23624	ben/ci	本次
+23634	ben/di	本地
+2364	ceng	曾 层
+236424	ceng/ci	层次
+236486	ben/guo	本国
+236524	ben/lai	本来
+23653	ben/ke	本科
+23654	ben/ji	本级
+2365464	ben/ling	本领
+236736	ben/ren	本人
+2367436	ben/shen	本身
+236744	ben/shi	本事 本市
+236944	ben/zhi	本质
+236983	ben/yue	本月
+23744	ce/shi	测试
+24	ci/bi/ai	此 比 艾 霭 次 爱 必 刺 词 逼 笔 毕 闭 唉 避 赐 壁
+242	cha	茶 差 插 查
+242243	cha/bie	差别
+24228386	cha/bu/duo	差不多
+24234	bi/bei	必备
+2424	chai/ci/bi	柴 此次 彼此
+2424248	chai/chu	拆除
+24248	ci/chu	此处
+24258	cha/ju	差距
+2426	bian/chao/chan/biao	便 卞 婵 巢 晁 边 朝 变 产 表 炒 超 澶 编 遍
+242624364	bian/cheng	变成
+24263	bian/e	匾额
+242632	biao/da	表达
+242633	bian/de	变得
+242634	biao/di	表弟
+24263664	bian/dong	变动
+24264	chang	长 昌 常 场 厂 唱
+2426424264	chang	常常
+2426424364	chang/cheng	长城
+2426426	chang/an	长安
+2426426543	chang/an/jie	长安街
+242643	bian/ge/biao	表哥 变革
+2426432	chang/da	长大
+2426432649464	chang/fang/xing	长方形
+24264364	bian/geng	变更
+2426438	chang/du	长度
+2426443	chang/he	场合
+242644826	chang/guan	长官
+24264526	chang/lao	长老
+242645426	chang/jian	常见 长剑
+2426454264	chang/jiang	长江
+2426454264327426	chang/jiang/da/qiao	长江大桥
+242646426	chang/mian	场面
+2426474	chang/qi	长期
+24264742	chang/sha	长沙
+24264786	chang/suo	场所
+2426482	bian/hua	变化
+2426486	chao/guo	超过
+24264934484	chang/wei/hui	常委会
+242649426	chang/xiao	畅销
+242649664	chang/yong	常用
+2426498	chang/wu	常务
+242654	bian/ji	编辑
+242654264	chan/liang	产量
+2426543	bian/jie/biao	表姐 边界
+24265464	bian/jing	边境
+24265826	chan/luan	产卵
+2426583	biao/jue	表决
+2426634	biao/mei	表妹
+24266426	biao/mian	表面
+24266464	biao/ming/chan	表明 阐明
+242674364	chan/sheng	产生
+2426744	biao/shi/bian/chao	超市 表示 便是
+2426746	chan/pin	产品
+24267464	biao/qing	表情
+2426748	chan/shu	阐述
+24268464	chao/ting	朝廷
+2426926	biao/yan	表演
+242693	chan/ye	产业
+2426934	bian/wei	变为
+242693482	chan/ye/hua	产业化
+24269426	biao/xian/chao	表现 朝鲜
+2426944	chan/zhi/biao/bian	产值 标志 编制
+24269486	biao/zhun	标准
+242698	biao/yu/chan/wu	标语 产物 便于
+24269826	bian/yuan	边缘
+24293	cha/ye	茶叶
+24294	cha/yi	差异
+243	bie/che/a/ge	别 车 扯 撤 阿哥
+24324364	che/cheng	车程
+24333	bie/de	别的
+24334	che/di	彻底
+243464	bi/ding	必定
+24354264	che/liang	车辆
+2436	chen	宸 臣 陈 沉
+24364	cheng	成 称 城 呈 承 乘 程
+243642264	cheng/bang	城邦
+24364236	cheng/ben	成本
+24364326	cheng/dan	承担
+24364336	cheng/fen	成分
+2436438	cheng/du	程度 成都
+24364426	cheng/hao	称号
+243644664	cheng/gong	成功
+24364486	cheng/guo	成果
+2436454	cheng/li/ji	程丽 成立 成绩 城里
+24364548	cheng/jiu	成就
+24364568	cheng/lou	城楼
+24364634	cheng/nei	城内
+24364636	cheng/men	城门
+24364686	cheng/nuo	承诺
+24364736	cheng/ren	承认 成人
+2436474264	cheng/qiang	城墙
+24364744	cheng/shi	城市
+243647468	cheng/shou	承受
+24364748	cheng/shu	成熟
+2436478	cheng/qu	城区
+24364924	cheng/wai	城外
+24364934	cheng/wei	成为 称为
+243649426	cheng/xian	呈现
+2436494264	cheng/zhang/xiang	成长 城乡 丞相
+243649436	cheng/zhen	城镇
+24364944934	cheng/zhi/wei	称之为
+2436494664	cheng/zhong	城中
+2436498	cheng/xu	程序
+243649826	cheng/yuan	成员
+243654	chen/ji	沉积
+2436542586	chen/jia/luo	陈家洛
+2436543	chen/jie	陈杰
+24365464	chen/jing	陈静
+243666	chen/mo	沉默
+2436946	chen/yin	沉吟
+243694664	chen/zhong	沉重
+24369474364	chen/yi/sheng	陈医生
+243736	bie/ren	别人
+2437426	che/piao	车票
+2437486	bie/shuo	别说
+2439426	che/xiao	撤销
+244	chi	吃 池 持 赤
+244326	chi/fan	吃饭
+2443265362	chi/fan/le/ma	吃饭了吗
+24443	chi/he	池河
+2445362	chi/le/ma	吃了吗
+24468	ci/hou	此后
+24484	bi/hui	闭会
+24486	ai/guo	爱国
+244926	chi/yao	吃药
+244968	chi/you	持有
+24498	chi/xu	持续
+2453	ci/ke	此刻
+2454	bi/li/ai/ji	比例 埃及 刺激
+24542	bi/jia	笔架
+245426	bi/jiao	比较
+245427426	bi/jia/shan	笔架山
+245464	bi/jing	毕竟
+2464	bing	并 邴 兵 病 柄 冰
+246424826	bing/chuan	冰川
+246426	bi/mian/ci/nian	避免 次年
+246428	bing/bu	兵部
+2464334	bing/fei	并非
+246438	bing/du	病毒
+246454	bing/li	兵力
+2464736	bing/ren	病人 兵刃
+246474	bing/qi	兵器
+2464743	bing/qie	并且
+24648826	bing/tuan	兵团
+2464934	bing/wei	并未
+24664	chong	充 冲 虫
+24664336	chong/fen	充分
+246643426	chong/dian	充电
+24664342674	chong/dian/qi	充电器
+2466438	chong/fu	重复
+2466454	chong/ji	冲击
+246645426	chong/jian	重建
+24664626	chong/man	充满
+246647464	chong/qing	重庆
+2466488	chong/tu	冲突
+246649436	chong/zhen	崇祯
+24664946	chong/xin	重新
+2468	chou	仇 抽
+24724	bi/sai	比赛
+24726	bi/ran	必然
+24736	ci/ren	此人
+2474	ci/ri	次日
+24744	ci/shi	此时 此事
+247464	ai/qing	爱情
+24748	ci/shu	次数
+2478	bi/ru	比如
+248	chu	出 处 储 褚 除 初 楚
+248226	chu/ban	出版
+248234	chu/bei	储备
+248248	chu	处处
+24826	chuan	穿 传 船
+2482626	chuan/bo	传播 船舶
+2482634	chuan/di	传递
+248264	chuang	床 闯 创
+248264226	chuang/ban	创办
+24826454	chuang/li	创立
+2482645426	chuang/jian	创建
+24826474264	chuang/shang	床上
+24826486	chuan/guo	穿过
+248264926	chuang/zao	创造
+2482649264	chuang/wang	闯王
+24826493	chuang/ye	创业
+248264946	chuang/xin	创新
+248264986	chuang/zuo	创作
+24826524	chuan/lai	传来
+2482674264	chuan/shang	船上
+248267486	chuan/shuo	传说
+248268664	chuan/tong	传统
+2482694264	chuan/zhang	船长
+24828	chu/bu	初步
+24832	chu/fa	出发 处罚
+2484	chui	吹 垂
+248426	ci/tiao	词条
+2484944	chui/zhi	垂直
+248524	chu/lai	出来
+24853	chu/le	除了
+24854	chu/li/ji	处理 初级
+24854264	chu/liang	储量
+248568	chu/kou	出口
+2486	chun	春 纯
+248636	chu/men	出门
+2486543	chun/jie	春节
+2486543582453	chun/jie/kuai/le	春节快乐
+2486748	chun/qiu	春秋
+24868426	chun/tian	春天
+24873	chu/se	出色
+24874	chu/qi	初期
+2487436	chu/shen	出身
+24874364	chu/sheng	出生
+2487468	chu/shou	出售 出手
+24878	chu/qu/ru	出去 出入
+248824	chu/tai	出台
+24888	chu/tu	出土
+24894	chu/xi	出席
+2489426	chu/xian	出现
+24894264	chu/zhang	处长
+24894364	chu/zheng	出征
+24894664	chu/zhong	初中
+24898	chu/yu	处于 出于
+24924	ci/wai	此外
+24926	bi/yao	必要
+2493	bi/ye	毕业
+249374364	bi/ye/sheng	毕业生
+2494	ci/xi/bi/zi	慈禧 鼻子
+24942	bi/xia	陛下
+24944	ci/zhi	辞职
+2494664	bi/zhong	比重
+2498	bi/xu	必须 必需
+25226	a/la/bo	阿拉伯
+26	an/bo/ao	按 博 卜 敖 安 波 暗 案 氨 俺 拨 奥
+2626	an/bo	伯伯 暗暗
+26325492	ao/da/li/ya	澳大利亚
+263454	ao/di/li	奥地利
+263464	an/ding	安定
+26484	an/hui	安徽
+26526	bo/lan	波兰
+2654	bo/li	玻璃
+265426	an/jian	案件
+26546	bo/lin	柏林
+2658	an/lu	安陆
+26636	ao/men	澳门
+2664	cong	从 聪
+266424	cong/ci	从此
+26642664	cong	匆匆
+266428	cong/bu	从不
+266437	cong/er	从而
+2664524	cong/lai	从来
+26646464	cong/ming	聪明
+26647426	cong/qian	从前
+2664744	cong/shi	从事
+266493	cong/ye	从业
+2664934	cong/wei	从未
+26649426	cong/xiao	从小
+2668	bo/mu	伯母
+26724	an/pai	安排
+2674	bo/si	波斯
+26744	bo/shi	博士
+267826	an/quan	安全
+26934	an/wei	安慰
+2694	bo/zi	脖子
+269426	an/zhao	按照
+2694664	an/zhong	暗中
+26948264	an/zhuang	安装
+26983	bo/xue	剥削
+26984826	bo/wu/guan	博物馆
+28	bu/cu	不 部 布 步 补 粗 捕
+2824	bu/bi	不必
+282426	bu/bian	不变
+2824264	bu/chang	补偿
+282464	bu/bing	步兵
+2824664	bu/chong	补充
+2826	bu/an	不安
+28286	bu/cuo	不错
+28326	bu/dao/dan	不到 不但
+283264	bu/fang	不妨
+2833	bu/de	不得
+283328	bu/de	不得不
+28336	bu/fen	部分
+283826	bu/duan	不断
+28384	bu/dui	部队
+284	cui	崔
+28424	bu/gai	不该
+28426	bu/gan/hao	不敢 不好
+2845464	cui/jing	崔静
+28468	bu/gou	不够
+2848	bu/gu	不顾
+284826	bu/guan	不管
+28484	bu/hui	不会
+28486	bu/guo	不过
+28524	bu/lai	不来
+2853	bu/ke	不可
+28536	bu/ken	不肯
+285374	bu/ke/qi	不客气
+285394	bu/ke/yi	不可以
+2854	bu/li/ji	不利 不及
+285426	bu/liao/jian	不了 不见 不料
+2854264	bu/liang	不良
+28546	bu/jin/cu	不仅 促进 不禁
+28548	bu/jiu	不久
+2858	bu/ju	布局
+28583	bu/jue	不觉
+28586	bu/lun/luo	不论 部落
+286	cun/cuo	村 错 存
+28626	bu/man/nan	不满 不难
+28636	bu/men	部门
+286364	bu/neng	不能
+28636428	bu/neng	不能不
+286426	bu/mian	不免
+28654	cun/li	村里
+286744	cuo/shi	措施
+286924	cun/zai	存在
+286934484	cun/wei/hui	村委会
+28698	cuo/wu	错误
+2872	bu/pa	不怕
+28726	bu/ran	不然
+287264	bu/rang	不让
+287426	bu/shao	不少
+28744	bu/shi/cu	不是 促使
+28748	bu/shu	部署
+2878	bu/ru/qu	不去 不如
+287826	bu/suan	不算
+288464	bu/ting	不停
+288664	bu/tong	不同
+28924	bu/zai	不在 不再
+28926	bu/yao	不要
+28934	bu/wei	部位
+2894	bu/yi	不易 不宜
+28942	bu/xia	不下
+2894264	bu/zhang/xiang	部长 不想
+28942654	bu/zhao/ji	不着急
+28944	bu/zhi	不知 布置
+289464	bu/xing	不行 不幸
+28948	bu/zhu	不住
+289486	bu/zhun	不准
+289664	bu/yong	不用
+289664943	bu/yong/xie	不用谢
+2896833	bu/you/de	不由得
+2898	bu/zu/xu	不足 不许
+289826	bu/yuan	不远
+294	a/yi	阿姨
+3	e	鄂 俄 恶 额
+32	da/fa	大 打 达 法 发 答 搭 罚
+32224	da/bai	打败
+322426	fa/biao	发表
+32243	da/che	打车
+322436	da/chen	大臣
+3224364	da/cheng	达成
+322437426	da/bie/shan	大别山
+32248	fa/chu	发出
+3226	da/an	答案
+3228	fa/bu	发布
+3228336	da/bu/fen	大部分
+3228484	fa/bu/hui	发布会
+32288664	da/bu/tong	打不通
+3232	fa/da	发达 大大
+3232486542	fa/da/guo/jia	发达国家
+32326	da/dao/dan	达到 大道 打倒 大胆 答道
+323264	fa/fang	发放
+3234	da/di	大地
+323426	da/dian	大典 大殿
+323426482	da/dian/hua	打电话
+323464	fa/ding	法定
+323664	fa/dong	发动
+32366454	fa/dong/ji	发动机
+3238	da/fu/du	大夫 大都 大幅 答复
+323826946	fa/duan/xin	发短信
+32384	da/dui	大队
+32386	da/duo	大多
+32386748	da/duo/shu	大多数
+324	dai	带 黛 待 代 戴 呆
+32424	da/gai	大概
+3242426	dai/biao	代表
+324242632484	dai/biao/da/hui	代表大会
+32424268826	dai/biao/tuan	代表团
+32428	dai/bu	逮捕
+3243	da/ge	大哥
+324524	dai/lai	带来
+32454	dai/li	代理
+324542	dai/jia	代价
+3245464	dai/ling	带领
+3245826	dai/kuan	贷款
+32462	dai/ma	代码
+324726	dai/san	带伞
+32484	da/hui/fa/gui	大会 法规 发挥 代替
+3248466	da/gui/mo	大规模
+32486	fa/guo/da	法国 大国
+324968	dai/you	带有
+32498	dai/yu	待遇
+32524	da/kai	打开
+3254	da/ji/li	打击 大力
+32542	da/jia	大家
+325426	da/jiao	大叫
+3254264	da/liang/jiang	大量 大将
+32543	da/jie	大街
+3258	fa/lv/da/lu	法律 大陆
+32583	fa/jue	发掘
+32586	da/jun	大军
+326	dao/dan/fan	到 道 但 倒 樊 范 反 刀 岛 饭 单 凡 翻 弹 蛋 犯 番 丹 盗
+326224944	dan/bai/zhi	蛋白质
+326248	dao/chu	到处
+32632	dao/da	到达
+326326	dao/dan	导弹
+32633	dao/de	道德
+32634	dao/di	到底
+32636	da/men	大门
+3263664	fan/dong	反动
+32637	fan/er	反而
+32638	fan/fu	反复
+326384	fan/dui	反对
+3264	dang/fang/da/mi	当 党 芳 放 方 房 防 挡 档 大米
+3264224	fang/cai	方才
+32642426	fang/bian	方便
+3264248	dang/chu	当初
+326426	fang/an	方案
+326432	fang/fa	方法
+3264324	dang/dai	当代
+326434	dang/di	当地
+3264342426	fang/di/chan	房地产
+326436464	fan/ge/ming	反革命
+326438	fang/fu	仿佛
+326454	dang/ji	当即
+32645426	fang/jian	房间
+3264546	dang/jin	当今
+32645664	fang/kong	防空
+326458	dang/ju	当局
+3264634	dang/nei	党内
+326464	da/ming/fa	大明 发明
+32646426	fang/mian/dang/nian	方面 当年
+3264726	dang/ran	当然
+326474	fang/qi/dang/ri	放弃 当日
+32647426	dang/qian	当前
+3264744	dang/shi/fang	当时 方式
+32647468	fang/shou	防守
+32647664	fang/song	放松
+326484	fan/hui	返回
+32648426	dang/tian	当天
+3264924	fang/zai	放在
+3264926	fang/yan	方言
+3264934	dang/wei	党委
+3264936	fang/wen	访问
+326494	fang/zi	房子
+3264942	dang/xia	当下
+326494264	fang/xiang	方向
+32649436	fang/zhen/dang	方针 当真
+3264944	fang/zhi	纺织 防止 防治
+3264946	fang/xin	放心
+326494622	fang/xin/ba	放心吧
+326494664	dang/zhong	当中
+3264946649264	dang/zhong/yang	党中央
+326498	fang/yu/wu	防御 房屋
+32649826	dang/xuan/yuan	当选 党员
+3264983	fang/xue	放学
+3264986	dang/zuo	当作
+326524	dao/lai	到来
+3265264	fan/kang	反抗
+32653	dao/le	到了
+326534267896	dao/le/gao/su	到了告诉我
+3265374869474364	dao/le/shuo/yi	到了说一声
+32654	dao/li/fan/ji	道理 反击
+32654253	dao/jia/le	到家了
+3265426	dao/jiao	道教
+32658	dao/lu	道路
+326736	dan/ren/fan/dao	担任 犯人 道人
+32674264	dao/shang	岛上
+32674364	dan/sheng	诞生
+326744	dan/shi/fan/dao	但是 凡是 道士
+326748498	dan/shui/yu	淡水鱼
+326926	dao/yan	导演
+326934	fan/wei	范伟 范围
+32694	fan/yi	翻译
+32694364	fan/zheng	反正
+326944	dao/zhi	导致
+326946	dan/xin	担心
+3269464	fan/ying	反应 反映
+32698	dao/yu	岛屿
+326984	fan/zui	犯罪
+32736	da/ren	大人
+3274	da/pi/fa/qi	大批 发起 大气 打死
+327426	da/qiao/pian	大桥 大片
+32743	fa/she	发射
+3274364	fa/sheng/da	发生 大声
+32743643426	da/sheng/dian	大声点
+32744	da/shi	大事 大师 大使
+327464	da/qing	大清
+3276	da/po	打破
+327826	da/suan	打算
+3284	da/ti	大体
+328464	da/ting/fa	大厅 法庭 打听
+32926	fa/yan	发言
+32926736	fa/yan/ren	发言人
+3293	da/ye	大业
+32934	da/wei	大为
+329426	fa/zhan/xian/da	发展 发现 大小 大笑
+32944	da/zhi/fa	大致 法制
+329464	da/xing/ying/fa	大型 答应 发行
+3294664	da/zhong	大众
+32949264	da/xi/yang	大西洋
+3298	fa/yu	发育
+329826	fa/yuan	法院
+32983	da/xue/yue	大学 大约
+3298374364	da/xue/sheng	大学生
+32983744	da/xue/shi	大学士
+32986	fa/zuo	发作
+33	de	的 得 德
+33248	de/chu	得出
+33326	de/dao	得到
+334	fei	菲 非 飞 费 废 妃
+33424264	fei/chang	非常
+334248	fei/chu	废除
+33432	fei/fa	非法
+33454	fei/ji	飞机
+33482	de/hua	的话
+33486	de/guo	德国
+3349464	fei/xing	飞行
+3349468	fei/zhou	非洲
+3349664	fei/yong	费用
+336	fen	分 份 粉
+336243	fen/bie	分别
+33624364	fen/cheng	分成
+33628	fen/bu	分布
+336336	fen	纷纷
+336368	fen/dou	奋斗
+33638	fen/fu	吩咐
+3364	deng/feng	等 丰 冯 凤 枫 邓 酆 风 封 奉 灯 登 峰
+336424	feng/bi	封闭
+336426	feng/bo	风波
+3364324	deng/dai	等待
+33643364	deng	等等
+336438	feng/fu	丰富
+336443	feng/ge	风格
+3364468	deng/hou	等候
+336448264	feng/guang/huang/deng	风光 凤凰 灯光
+336454	deng/ji/feng/li	冯丽 等级 登记 登基
+33645426	feng/jian	封建
+33645464	feng/jing	风景
+3364546478	feng/jing/qu	风景区
+336458	deng/lu	登陆
+336458264	feng/kuang	疯狂
+336464	de/ming	得名
+336474264	deng/shang	登上
+3364744	deng/shi	登时
+3364786	feng/suo	封锁
+336482	fen/hua	分化
+3364934	feng/wei/deng	邓伟 风味
+33649426	feng/xian	风险
+336494267464	deng/xiao/ping	邓小平
+336494942	deng/yi/xia	等一下
+336498	deng/yu	等于
+336534	fen/lei	分类
+33654	fen/li	分离
+336543	fen/lie/jie	分裂 分解
+336548	fen/liu	分流
+33664	fen/mi	分泌
+3366464	fen/ming	分明
+33668	fen/nu	愤怒
+336726	fen/san	分散
+336734	fen/pei	分配
+336934	fen/wei	分为
+33694	fen/xi/zi	分析 分子
+33694264	fen/xiang	分享
+336944	fen/zhi	分支
+33694664	fen/zhong	分钟
+3394	de/yi	得以 得意
+33944	de/zhi	得知
+33984	de/zui	得罪
+34	di	地 第 娣 狄 翟 低 底 敌 帝 弟 棣 抵 递
+34248	di/chu	地处 抵触
+3426	dian/diao	点 刁 电 掉 调 殿 店 雕
+3426242	diao/cha	调查
+34263426868	dian/tou	点点头
+34263464	dian/ding	奠定
+34263664	diao/dong	调动
+3426482	dian/hua	电话
+342648242662	dian/hua/hao/ma	电话号码
+342653	diao/ke	雕刻
+342654	dian/li	电力
+342654264	dian/liang	点亮
+3426626	dian/nao	电脑
+3426744	dian/shi	电视
+3426744824	dian/shi/tai	电视台
+3426868	dian/tou	点头
+342694	dian/zi	电子
+3426946	dian/xin	电信
+34269464	dian/ying/xing	电影 典型
+343	die	爹 跌
+34324	di/dai	地带
+343264	di/fang	地方
+3432649464	di/fang/xing	地方性
+343343	die	爹爹
+3434	di	弟弟
+343426	di/dian	地点
+3437	di/er	第二
+343724	di/er/ci	第二次
+343743	di/er/ge	第二个
+34378426	di/er/tian	第二天
+34486	di/guo	帝国
+3448694894	di/guo/zhu/yi	帝国主义
+345264	di/kang	抵抗
+3454	di/li	地理
+34626	di/mao	地貌
+3464	ding	定 顶 丁
+346426	di/mian	地面
+346454	ding/li	丁丽
+346458	ding/lv	定律
+346474	ding/qi	定期
+3464934	ding/wei	定位
+346494	ding/yi	定义
+34726	di/san	第三
+34736	di/ren	敌人
+3474	di/si	第四
+3474264	di/shang	地上
+3474364	di/sheng	低声
+34744	di/shi	地势
+34748	di/qiu	地球
+3478	di/qu	地区
+34783	di/que	的确
+348	diu	丢
+34843	di/tie	地铁
+3486	e/guo	俄国
+34868	di/tou	低头
+3488	di/tu	地图
+349264	di/wang	帝王
+34934	di/wei	地位
+349364	di/zeng	递增
+3494	di/yi/zi	第一 弟子
+34942	di/xia	地下
+349424	di/yi/ci	第一次
+349436	di/zhen	地震
+34944	di/zhi	地址 地质
+349443	di/yi/ge	第一个
+349464	di/xing	地形
+3494664	di/xiong	弟兄
+3494664424	di/zhong/hai	地中海
+34948	di/zhu	地主
+3498	di/yu/wu	低于 地域 第五
+358674	e/luo/si	俄罗斯
+36	en	恩
+365426	fo/jiao	佛教
+3664	dong	董 东 动 洞 懂
+3664234	dong/bei	东北
+366428	dong/bu	东部
+36643264	dong/fang	东方
+366433	dong/de	懂得
+3664426	dong/han	东汉
+366448	dong/hu	东湖
+366454	dong/li/ji	动力 冬季
+36645464	dong/jing	东京 动静 东经
+3664626	dong/nan	东南
+366462628	dong/nan/bu	东南部
+366462692	dong/nan/ya	东南亚
+3664744484	dong/shi/hui	董事会
+36647468	dong/shou	动手
+3664824	dong/tai	动态
+3664846448	dong/ting/hu	洞庭湖
+3664934	dong/wei	董伟
+366494	dong/xi	东西
+366498	dong/wu	动物
+36649826	dong/yuan	动员
+3664986	dong/zuo	动作
+36744	en/shi	恩施
+368	dou	都 窦 斗 豆
+3683464	fou/ding	否定
+36893	fou/ze	否则
+36894364	dou/zheng	斗争
+37	er	而 二 儿 耳 尔
+37386	er/duo	耳朵
+3754	er/ji	二级
+376426	er/nian	二年
+37736	er/ren	二人
+37743	er/qie	而且
+37744	er/shi	而是 二十
+378664	er/tong	儿童
+37926	er/yan	而言
+3794	er/zi/yi	儿子 而已
+37943	er/zhe	二者
+38	fu/du	副 傅 堵 杜 符 馥 府 复 读 度 赴 负 毒 夫 扶 佛 父 福 独 富 附 俘 芙 伏 幅 渡
+38224	fu/bai	腐败
+38248	fu/chu	付出
+3826	duan	段 断 短 端
+38265426	duan/lian	锻炼
+382664	fu/cong	服从
+382674	duan/qi	短期
+3826946	duan/xin	短信
+3828	fu/bu	腹部
+38326	fu/dan	负担
+3838	fu/du	夫妇 幅度 杜甫
+384	dui	对 队 堆
+38424	fu/gai	覆盖
+3842874	dui/bu/qi	对不起
+3843	fu/he	符合
+384324	dui/dai	对待
+3843264	dui/fang	对方
+38438	dui/fu	对付
+384482	dui/hua	对话
+3844826	dui/huan	兑换
+3845264	dui/kang	对抗
+38454	dui/li	对立
+3846426	dui/mian	对面
+3847468	dui/shou	对手
+384924	dui/wai	对外
+3849245243264	dui/wai/kai/fang	对外开放
+38494264	dui/xiang/zhang	对象 队长
+38498	dui/yu/wu	对于 队伍
+3849826	dui/yuan	队员
+3854	du/li/fu	付丽 独立
+385426	fu/jian	福建
+38546	fu/jin/lin	附近 福临
+385464	du/jing	杜静
+385826	fu/kuan	付款
+386	duo/dun	多 吨 躲 夺 顿
+386226	duo/ban	多半
+38624	duo/ci	多次
+38633	duo/de	夺得
+38643	duo/ge	多个
+386437484	duo/he/shui	多喝水
+386542	duo/jia	多家
+38663	duo/me	多么
+3866426	duo/nian	多年
+3867426	duo/shao	多少
+38674267426	duo/shao/qian	多少钱
+386744	dun/shi	顿时
+386748	duo/shu	多数
+38678	duo/qu	夺取
+3868	fu/mu/nv	父母 妇女
+38694664	duo/zhong	多种
+38736	fu/ren	夫人
+3874	fu/qi	夫妻
+38743	fu/she	辐射
+38746	fu/qin	父亲
+38748	du/shu	读书
+3883	du/te	独特
+3892	fu/za	复杂
+3893	fu/ze	负责
+3893736	fu/ze/ren	负责人
+3893944	fu/ze/zhi	负责制
+3894	fu/xi/du/zi	复习 肚子 父子 服役
+38943	du/zhe	读者
+38948	fu/zhu	辅助
+38948264	fu/zhuang	服装
+38968	fu/you	富有
+3898	fu/wu/yu	服务 赋予
+3924	e/wai	额外
+394	e/xi	鄂西
+39468	e/zhou	鄂州
+39468744	e/zhou/shi	鄂州市
+42	ha	哈
+424	hai/gai	还 该 海 改 盖 害
+4242	ha	哈哈
+42422	hai/ba	海拔
+4242264	gai/bang	丐帮
+4242329426	ha/da/xiao	哈哈大笑
+4242426	gai/bian	改变
+42424364	gai/cheng	改称
+42426	hai/an	海岸
+42434	hai/di	海底
+42437	hai/er	孩儿
+42443	gai/ge	改革
+424526	gai/lan	概览
+4245426	gai/jian	改建
+424546	gai/jin	改进
+42458264	gai/kuang	概况
+424586	hai/jun/gai/kuo	海军 概括
+4246426	gai/nian	概念
+4246464	gai/ming	改名
+42472	hai/pa	害怕
+4247426	gai/shan	改善
+42474264	hai/shang	海上
+424744	hai/shi	还是
+4247484	hai/shui	海水
+42484265426	gai/tian/jian	改天见
+424924	hai/wai	海外
+424926	hai/yao/gai/zao	还要 改造 海藻
+4249264	hai/yang	海洋
+424934	gai/wei	改为
+42494	hai/zi	孩子
+424942	hai/xia	海峡
+424968	hai/you	还有
+42498	hai/yu	海域
+426	hao/gao/gan/han	好 高 号 浩 涵 甘 豪 郜 郝 阚 干 汉 搞 敢 含 感 喊 赶 汗 告 韩 糕 灏 寒
+42622	hao/ba	好吧
+42622498	han/bai/yu	汉白玉
+4262426	gao/chao	高潮
+42624364	hao/cheng	号称
+426244	hao/chi	好吃
+426248	hao/chu/gao	好处 高出
+42628	gan/bu/hao	干部 毫不
+426284	gan/cui	干脆
+42632	gao/da	高大
+426326	gan/dao	感到 赶到
+42633	hao/de	好的
+4263363493684	hao/de/mei/wen	好的没问题
+4263364	gao/deng/feng	高等 高峰
+4263364542698	gao/deng/jiao/yu	高等教育
+4263664	gan/dong	感动
+42638	gao/du	高度
+4264	gang/hang	杭 刚 岗 港 钢 纲
+42642	gan/ga	尴尬
+4264224	gang/cai	刚才
+4264226	hang/ban	航班
+426426	hao	好好
+4264424	hang/hai	航海
+42644264	gang	刚刚
+42645464	gang/ling	纲领
+42645664	hang/kong	航空
+4264568	gang/kou	港口
+426468	hang/mu	航母
+42647464	hang/qing	行情
+42648426	hang/tian	航天
+4264843	gang/tie	钢铁
+426486	han/guo	韩国
+426493	hang/ye	行业
+4264934	gang/wei	岗位
+42649426	hang/xian	航线
+42649464	hang/xing	航行
+42649468	hang/zhou	杭州
+4264986	hang/yun	航运
+426526	gao/kao	高考
+42654	gao/ji/gan	高级 感激
+4265426	han/jian	汉奸 罕见
+42654264	han/liang/jiang	含量 汉江
+426546	gan/jin	赶紧
+4265464	gan/jing	干净
+426548285426	hao/jiu/bu/jian	好久不见
+4265494664983	gao/ji/zhong/xue	高级中学
+426568	han/kou	汉口
+4265824	gan/kuai	赶快
+426583	gan/jue	感觉
+42662	hao/ma	号码
+4266263	gan/ma/ne	干嘛呢
+42664	hao/mi	毫米
+426726	gan/ran/rao	感染 干扰
+426736	han/ren	汉人
+426743	gan/she	干涉
+42674364	hao/sheng	好生
+426743663	gan/shen/me	干什么
+4267464	gan/qing	感情
+4267468	gan/shou/gao	感受 高手
+426748	han/shu	函数
+42678	gao/su/gan	告诉 高速 甘肃
+42678466458	gao/su/gong/lu	高速公路
+426843	gao/tie	高铁
+426926	gan/zao	干燥
+426934	gao/wei/han	韩伟 高伟
+426936	gao/wen	高温
+42694	han/zi/yi	汉子 含义
+4269426	gao/xiao/hao/zhao	高校 号召 干线
+42694264	hao/xiang	好像
+426943	gan/xie	感谢
+4269464	gao/xing	高兴
+42694654748	gao/xin/ji/shu	高新技术
+42694664	gao/zhong	高中
+426968	han/you	含有
+42698	hao/wu/han/zu	毫无 汉族 高于 汉语
+4269826	gao/yuan	高原
+43	he/ge	和 个 各 戈 荷 葛 贺 河 喝 合 何 哥 格 核 盖 隔 歌 呵 阁
+43234	he/bei	河北
+4324	he/bi	何必
+43243	ge/bie	个别
+4324364	he/cheng	合成
+432464	he/bing	合并
+43248	he/chu	何处
+43248264	he/chuang	河床
+4328	ge/bu	各部
+4332	he/fa	合法
+43326	he/dao	喝道 河道
+4334	ge/di	各地
+434	gei/hei	给 黑
+43426	hei/an	黑暗
+4343	ge/he	哥哥 各个 个个 合格
+434566454264	hei/long/jiang	黑龙江
+43473	hei/se	黑色
+43486	ge/guo	各国
+43498	hei/yu	黑鱼
+43526	he/lan	荷兰
+43534	ge/lei	各类
+4354	ge/ji/he/li	何丽 各级 合理
+43543	ge/jie	各界
+43548	he/liu/jiu	河流 喝酒
+43568	he/kou	河口
+4358	ge/ju	格局
+4358264	he/kuang	何况
+436	hen/gen	很 跟 根 恨
+436236	gen/ben	根本
+43626	he/nan	河南
+4362674364	he/nan/sheng	河南省
+43632	hen/da	很大
+436386	hen/duo	很多
+4364	geng/heng	更 耿 衡 横 哼
+436426	hen/hao	很好
+436434	geng/di	耕地
+4364426	geng/hao	更好
+4364542	geng/jia	更加
+436464	ge/ming	革命
+43646464	geng/ming	更名
+4364744	geng/shi	更是
+4364934	geng/wei	更为
+4364946	geng/xin	更新
+43658	gen/ju	根据
+4365824	hen/kuai	很快
+4365834	gen/ju/di	根据地
+4367426	hen/shao	很少
+436784	gen/sui	跟随
+43736	ge/ren	个人 各人
+4374264	he/shang	和尚
+4374364	ge/sheng	各省
+43744	he/shi	合适
+437464	he/ping	和平
+437484	he/shui	喝水
+4384	ge/ti	个体
+438664	he/tong	合同
+43924	ge/wai	格外
+43934	ge/wei	各位
+4394	ge/zi/he/yi	各自 何以
+4394264	ge/xiang	各项
+43943	he/xie	和谐
+43946	he/xin	核心
+439464	ge/xing	个性
+4394664	ge/zhong	各种
+4398	ge/zu	各族
+43986	he/zuo	合作
+439874	he/wu/qi	核武器
+4664	gong/hong	共 巩 弓 弘 洪 贡 龚 红 供 宫 功 公 攻 工 拱 鸿
+466424263264	gong/chan/dang	共产党
+466424264	gong/chang	工厂
+466424364	gong/cheng	工程
+4664243642468	hong/cheng/chou	洪承畴
+466424364744	gong/cheng/shi	工程师
+466426	gong/an	公安
+466428	gong/bu	公布 工部
+46643426	gong/dian	宫殿
+466438	gong/fu	功夫
+4664426	gong/gao	公告
+466443	gong/he	共和
+466443486	gong/he/guo	共和国
+46644664	gong	公共
+466448	gong/gu/hong/hu	巩固 洪湖
+46644826	gong/guan/hong	攻关 宏观
+4664524	gong/kai	公开
+466454	gong/li/ji	公里 攻击
+46645426	gong/jiao	公交
+466454264	gong/jiang	工匠
+4664546	gong/jin	公斤
+466458	gong/lu/ju	公路 工具
+4664586	hong/jun	红军
+46646364	gong/neng	功能
+4664646	gong/min	公民
+466468	gong/nv	宫女
+466473	hong/se	红色
+4664736	gong/ren	工人
+466474	gong/si	公司
+466474264	gong/shang	工商
+4664742678	hong/shan/qu	洪山区
+4664743	gong/she	公社
+46647464	gong/ping	公平
+46647484	hong/shui	洪水
+46648464	gong/ting	宫廷
+46648664	gong/tong	共同
+466493	gong/ye	工业
+466494	gong/zi/yi	工资 工艺 公子
+46649426	gong/xian	贡献
+46649426943	gong/xian/zhe	贡献者
+466494364	gong/zheng	公正
+46649464	gong/ying	供应
+466494664	gong/zhong	公众 宫中
+4664948	gong/zhu	公主
+46649826	gong/yuan	公元 公园
+466498267426	gong/yuan/qian	公元前
+4664986	gong/zuo	工作
+46649867369826	gong/zuo/ren/yuan	工作人员
+4664989826	gong/wu/yuan	公务员
+468	hou/gou	后 侯 勾 厚 够 狗 沟
+46824364	gou/cheng	构成
+468486	hou/guo	后果
+468524	hou/lai	后来
+468624	gou/mai	购买
+4686426	hou/mian	后面
+46874	hou/qi	后期
+468746	hou/qin	后勤
+4688426	hou/tian	后天
+4688664	gou/tong	沟通
+468926	gou/zao	构造
+468943	hou/zhe	后者
+4689826736	hou/xuan/ren	候选人
+48	hu/gu	扈 湖 故 股 古 忽 虎 户 骨 顾 谷 胡 呼 护 鼓 沪 互
+482	hua/gua	话 花 画 化 挂 华 滑 划
+482234	hua/bei	华北
+4822426	hua/biao	华表
+482336	hua/fen	划分
+4823364	gua/feng	刮风
+48234	hu/bei	湖北
+4823474364	hu/bei/sheng	湖北省
+4824	guai/huai	怀 怪 坏
+4824264926	hua/gang/yan	花岗岩
+4824364	gu/cheng	古城
+4824398	hua/he/wu	化合物
+482454	huai/li	怀里
+4824642436	hu/bing/chen	胡秉宸
+4824664	hua/gong	化工
+482494	huai/yi	怀疑
+482542	hua/jia	画家
+4826	guan/huan	宦 桓 欢 官 管 关 换 观 环 浣 患 馆
+4826224	guan/cai	棺材
+482623	guan/ce	观测
+482624	guan/bi	关闭
+4826242	guan/cha	观察
+4826243	guan/che	贯彻
+48262464	guan/bing	官兵
+48263264	guan/fang	官方
+48263426	guan/dian	观点
+48264	huang/guang	黄 光 广 皇
+4826424264	guang/chang	广场
+4826424364	huang/cheng	皇城
+4826426	guang/bo	广播
+4826432	guang/da	广大
+48264326	guang/fan	广泛
+4826434	huang/di	皇帝
+482643664	guang/dong	广东
+48264426	guang/gao	广告
+482644264	huang/gang	黄冈
+482644264744	huang/gang/shi	黄冈市
+4826443	huang/he	黄河
+482644664	huang/gong	皇宫
+48264468	huang/hou	皇后
+48264482	guang/hua	光华
+48264542	huang/jia	皇家
+48264546	huang/jin	黄金
+482645469468	huang/jin/zhou	黄金周
+48264586	guang/kuo	广阔
+482646264	guang/mang	光芒
+4826473	huang/se	黄色
+4826474	huang/pi	黄陂
+4826474264	huang/shang	皇上
+48264744	huang/shi	黄石
+48264744744	huang/shi	黄石市
+482647664	guang/rong	光荣
+48264826	huan	缓缓
+4826494	guang/xi	广西
+482649468	guang/zhou/huang	广州 黄州
+482649664	huang/yong	黄勇
+48264966494	huang/zong/xi	黄宗羲
+4826498	guang/xu	光绪
+4826526	guan/kan	观看
+482654	guan/li	管理 官吏
+48265426	guan/jian	关键
+4826543	huan/jie	环节
+48265464	huan/jing	环境
+4826586	guan/jun	冠军 官军
+4826626	huan/man	缓慢
+48266426	guan/nian	观念
+482694	guan/xi/huan	关系 欢喜
+4826942	guan/xia	管辖
+4826943	huan/zhe	患者
+4826946	guan/xin	关心
+48269464	huan/ying	欢迎
+482694664	guan/zhong	观众
+4826948	guan/zhu	关注
+482698	guan/yu	关于
+48269826	guan/yuan	官员
+4827426	hua/shan	华山
+482744	hua/shi	化石
+4828	hu/bu	户部
+48284	hua/ti	话题
+482868	gua/tou	寡头
+482942	hua/xia	华夏
+48294264	hua/xiang	画像
+4829826	hua/yuan	花园
+482983	hua/xue	化学
+48324	gu/dai	古代
+48326	gu/dao	故道
+48336	gu/fen	股份
+483464	gu/ding	固定
+483664	gu/dong	股东
+4838	gu/fu	姑父
+484	hui/gui	会 回 惠 慧 桂 归 鬼 贵 挥 跪 毁 灰 规
+484226	hui/bao	汇报
+48432	hui/da	回答
+484326	hui/dao/gui/fan	回到 规范 轨道
+4843464	gui/ding	规定
+48438	hui/fu	恢复
+48448	hui/gu	回顾
+484482	gui/hua/hui	规划 绘画
+484484	hui/gui	回归
+484486	hui/guo	回国 回过
+484524	hui/lai	回来
+484542	hui/jia	回家
+4845426	hui/jian	会见
+484546	gui/lin	桂林
+48458	gui/lv/ju	规律 规矩
+48466	gui/mo	规模
+484664	gu/gong	故宫
+48474264	hui/shang	会上
+48478	hui/qu	回去
+4848	gu	姑姑
+484824	gu/guai	古怪
+484826	hui/tan	会谈
+4848264	hu/guang	湖广
+484868	hui/tou	回头
+48493	gui/ze	规则
+48494	hui/yi	会议 回忆
+484942	gui/xia	跪下
+48494264	hui/zhang	会长
+48498	gui/zu/hui	贵族 回族
+48526	gu/lao	古老
+4853	gu/ke	顾客
+4854	gu/ji/li	估计 鼓励 孤立 故里 古迹
+4854269264	hu/lian/wang	互联网
+485426948	gu/jian/zhu	古建筑
+485464	hu/jing	胡静
+486	guo/huo/hun/gun	过 或 国 霍 火 活 获 果 郭 婚 混 滚 锅 货
+48622	guo/ba	锅巴
+486226	huo/ban	伙伴
+48624	huo/bi	货币
+486243	huo/che	火车
+48624364	guo/cheng	过程
+48626	hu/nan	湖南
+4862674364	hu/nan/sheng	湖南省
+4863264	guo/fang	国防
+486326428	guo/fang/bu	国防部
+48633	huo/de	获得
+486336	guo/fen	过分
+4863664	huo/dong	活动
+48638	guo/du	过渡
+4864264	gu/niang	姑娘
+48643	hun/he	混合
+486484	guo/hui	国会
+486524	guo/lai	过来
+48654	guo/ji	国际
+486542	guo/jia	国家
+48654254	guo/jia/ji	国家级
+486542544826	guo/jia/ji/guan	国家机关
+4865426	huo/jian	火箭
+4865826	hun/luan	混乱
+486634	guo/nei	国内
+486634924	guo/nei/wai	国内外
+486646	guo/min	国民
+4866463264	guo/min/dang	国民党
+486646546454	guo/min/jing/ji	国民经济
+4866469436438	guo/min/zheng/fu	国民政府
+486726	guo/ran/huo/pao	果然 火炮
+4867426	huo/shan	火山
+48674264	guo/qiang	郭强
+4867436	hun/shen	浑身
+486744	huo/shi	或是
+48678	guo/qu/huo	过去 获取
+4868	gu/mu	古墓
+48688	guo/tu	国土
+486924	guo/wai	国外
+4869264	guo/wang	国王
+486943	huo/zhe	或者 活着
+486946	hun/yin	婚姻
+486968	guo/you	国有
+48698	huo/xu/guo/yu	或许 过于 货物
+486983	huo/yue	活跃
+486989349826	guo/wu/wei/yuan	国务委员
+486989826	guo/wu/yuan	国务院
+48726	hu/ran/gu	忽然 固然
+48736	gu/ren	古人
+487426	gu/piao	股票
+48744	gu/shi	故事
+4876	hu/po	湖泊
+487826	gu/quan	股权
+4884	gu/ti	固体
+488664	hu/tong	胡同
+48936	gu/wen	顾问
+4894	hu/xi/gu/yi	呼吸 故意 胡子
+4894264	hu/xiang/gu	互相 故乡
+4898	hu/yu	呼吁
+52	la/ka	拉 啦 卡
+52334	ka/fei	咖啡
+524	lai/kai	来 开 楷 赖
+524224	kai/cai	开采
+524243	kai/che	开车
+5242439426946	kai/che/xiao/xin	开车小心
+524248264	kai/chuang	开创
+52432	kai/fa	开发
+524326	lai/dao	来到
+5243264	kai/fang	开放
+5243278	kai/fa/qu	开发区
+5243364	kai/feng	开封
+524484	kai/hui	开会
+524486	kai/guo	开国
+524526	lai/kan	来看
+524568	kai/kou	开口
+52474	kai/pi	开辟
+524744	kai/shi	开始
+5247486	lai/shuo	来说
+5248664	kai/tong	开通
+52494	lai/zi	来自
+5249426	kai/zhan	开展
+5249826	lai/yuan	来源
+52524	la/kai	拉开
+526	kan/lao/kao/lan	看 老 兰 劳 岚 澜 靠 考 烤 砍 蓝
+5262249464	lao/bai/xing	老百姓
+526226	lao/ban	老板
+526242	kao/cha	考察
+5262464	kan/bing	看病
+526248	kan/chu	看出
+52632	kan/fa	看法
+526326	kan/dao	看到
+5263664	lao/dong	劳动
+526366454	lao/dong/li	劳动力
+5263664943	lao/dong/zhe	劳动者
+5264	kang/lang	康 郎 抗 廊 狼
+52643	kao/he	考核
+5264664	lao/gong	老公
+526474	kang/ri	抗日
+526474942694364	kang/ri/zhan/zheng	抗日战争
+526494	kang/xi	康熙
+52649426	kang/zhan	抗战
+526524	kan/lai	看来
+526526	kan	看看
+526542	lao/jia	老家
+5265426	kan/jian	看见
+52658	kao/lv	考虑
+526736	lao/ren	老人
+526736542	lao/ren/jia	老人家
+5267426478	kan/shang/qu	看上去
+52674364	kao/sheng	考生
+526744	kao/shi/lao	老师 考试
+52676	lao/po	老婆
+526824824	lao/tai	老太太
+526868	lao/tou	老头
+526926	kao/yan	考研 考验
+52693	lao/ye	老爷
+52694	lao/zi	老子
+526943	kan/zhe/lao	看着 老者
+526986	kan/zuo	看作
+53	le/ke	了 可 柯 科 克 客 乐 课 刻 壳
+5324364	ke/cheng	课程
+5328	ke/bu	可不
+5338	ke/fu	克服
+534	lei	磊 雷 类 累
+53428534	lei/bu	累不累
+53432	lei/da	雷达
+53454	lei/ji	累计
+53474	lei/si	类似
+5347484	lei/shui	泪水
+5348	ke/hu	客户
+534826	ke/guan	客观
+5349464	lei/xing	类型
+53526	ke/kao	可靠
+5354	ke/ji	科技
+535426	ke/jian/lian	可见 可怜
+536	ken	肯
+5363464	ken/ding	肯定
+536364	ke/neng	可能
+5363649464	ke/neng/xing	可能性
+5364	leng	冷
+53649426	leng/xiao	冷笑
+5372	ke/pa	可怕
+53736	ke/ren	客人
+5374	ke/qi	客气
+53744	ke/shi	可是
+5384	ke/ti	课题
+53926	ke/yan	科研
+53934	ke/wei	可谓
+5394	ke/yi/xi	可以 可惜
+539664	ke/yong	可用
+53983	ke/xue	科学
+53983542	ke/xue/jia	科学家
+5398354748	ke/xue/ji/shu	科学技术
+53986	ke/yun	客运
+54	li/ji	里 及 即 丽 冀 厉 姬 季 嵇 暨 汲 籍 纪 荔 莉 蓟 郦 黎 既 极 急 力 级 离 李 立 几 记 机 理 集 礼 利 计 哩 击 忌 祭 鸡 基 例 吉 寄 脊 积 继 挤 济
+542	jia/lia	家 贾 郏 加 架 假 甲 价 夹 嘉 俩 佳 嫁 驾
+54224	ji/bai	击败
+54232	jia/da	加大
+5423464	jia/ding	假定
+54236	ji/ben	基本
+542364	ji/ceng	基层
+5423674264	ji/ben/shang	基本上
+5424	ji/ci	几次
+542426	ji/bian	即便
+5424264	ji/chang/li	机场 立场
+54243	jia/ge	价格
+5424364	ji/cheng/li	继承 里程
+542464	ji/bing	疾病
+5424664	jia/gong	加工
+54248	ji/chu	基础
+542486	jia/huo	家伙
+54254	jia/li	家里
+5425464	jia/jing	嘉靖
+5425824	jia/kuai	加快
+5426	jian/jiao/lian/liao	见 叫 较 间 连 姣 廉 廖 焦 简 莲 剑 教 建 脸 兼 件 脚 交 渐 练 僭 辽 舰 箭 角 联 尖 料 煎 轿 监 减
+5426224	jiao/cai	教材
+54262264	lian/bang	联邦
+542623	jian/ce	检测
+5426232	jia/na/da	加拿大
+5426242	jian/cha	检查 检察 监察
+542624294264	jian/cha/zhang	检察长
+54262429826	jian/cha/yuan	检察院
+542624364	jian/cheng	建成 简称
+5426244	jian/chi	坚持
+542628	jiao/bu	脚步
+542632	jiao/da/jian/fa	较大 剑法
+5426326	jian/dao/dan	见到 简单
+542638	jian/du/jiao	监督 角度
+5426384	jian/dui	舰队
+54264	jiang/liang	将 两 姜 蒋 讲 量 江 降 亮 粮 奖 辆 梁
+5426423	liang/ce	两侧
+54264234	jiang/bei	江北
+5426424	liang/ci	两次
+542642426	liang/bian	两边
+5426426	liang/an	两岸
+542643	lian/he	联合
+54264324	liang/dai	两代
+5426434	jiang/di/jiao/gei	降低 交给
+542643484	lian/he/hui	联合会
+542643486	lian/he/guo	联合国
+54264426	liang/hao/jiang/han	良好 江汉
+5426442674649826	jiang/han/ping/yuan	江汉平原
+5426443	liang/ge	两个
+5426448	jiang/hu	江湖
+54264482	jiang/hua	讲话
+54264524	jiang/lai	将来
+54264534	liang/lei	两类
+54264543744	jiang/jie/shi	蒋介石
+542645464	jiang/ling/liang/jing	梁静 江陵 将领
+54264548	jiang/jiu	讲究
+54264586	jiang/jun	将军
+54264626	jiang/nan	江南
+542646426	liang/nian	两年
+542646464	liang/ming	两名
+54264744	liang/shi/jiang	粮食 将士
+54264748454264	jiang/shui/liang	降水量
+5426478	jiang/su	江苏
+54264826	jiao/huan	交换
+542648426	liang/tian/tiao	两天 两条
+5426486	jian/guo	建国
+54264934	liang/wei/jiang	姜伟 蒋伟 两位
+54264936	jiang/wen	降温
+5426493646	jiang/ze/min	江泽民
+5426494	jiang/xi	江西
+54264942	jiang/xia	江夏
+5426494278	jiang/xia/qu	江夏区
+54264943	liang/zhe	两者
+54264944	liang/zhi	两只
+5426494664	liang/zhong	两种
+542649826944	liang/yuan/zhi	两院制
+54264986	liang/zuo	两座
+54265264	jian/kang	健康
+542654	jian/li/liao	廖丽 建立 简历
+54265426	jian/jiao/lian	渐渐 教练 连连 尖椒
+5426543	liao/jie/jian/lian	了解 简介 连接
+5426548	jiao/liu	交流
+5426583	jian/jue	坚决
+5426626	jian/nan	艰难
+54266264	lian/mang	连忙
+54266364	lian/meng	联盟
+54266426	jian/mian	见面
+5426724	lian/sai	联赛
+542673	lian/se	脸色
+54267426	jian/shao	减少
+542674264	lian/shang	脸上
+5426743	jian/she	建设
+5426744	jiao/shi	教师
+54267464	jian/qing	减轻
+54267468	jiao/shou	教授
+54267826	jian/quan	健全
+54268264	jiao/tang	教堂
+54268464	jian/ting	舰艇
+54268664	jiao/tong	交通
+5426868	jian/tou	肩头
+5426926	jian/zao/yan	建造 检验
+54269264	jiao/wang	交往
+5426934	jiao/wei	较为
+542694	lian/xi/jian/yi	联系 建议 交易 莲子
+5426942	jiao/xia	脚下
+542694264	lian/xiang/jian/zhang	联想 见长
+5426944	jian/zhi	简直 建制
+542694736	lian/xi/ren	联系人
+5426948	jian/zhu/jiao	建筑 教主
+5426948786	jian/zhu/qun	建筑群
+5426968	jian/you	建有
+542698	jiao/yu/lian/xu	教育 连续 见于
+5426983	jiao/xue	教学
+5426986	jiao/zuo/xun	叫做 教训
+542736	jia/ren	家人
+54274264	jia/qiang/shang	加强 加上
+54278	jia/ru/su	加入 加速 假如
+5428	li/bu/ji	礼部 几步 吏部
+5428464	jia/ting	家庭
+542926	jia/yao	佳肴
+542934	jia/wei	贾伟
+54294	jia/yi	加以
+54294264	jia/zhang	家长
+5429438	jia/yi/fu	加衣服
+542944	jia/zhi	价值
+54294664	jia/zhong	家中
+54298	jia/zu	家族
+543	jie/lie	婕 杰 洁 接 街 皆 届 界 解 列 节 借 结 烈
+5432	ji/da/li/fa	极大 立法
+54324	li/dai	历代
+543243	lie/che	列车
+543248	jie/chu	接触 杰出
+54326	ji/dan	鸡蛋
+54327826	li/fa/quan	立法权
+54329426	li/da/zhao	李大钊
+5433	ji/de	记得
+543324	jie/dai	接待
+543326	jie/dao	街道 接到
+5433826	jie/duan	阶段
+54338744	jie/du/shi	节度使
+5434	ji/di	基地
+543426	ji/dian	几点
+54343	jie/he	结合
+543468	jie/gou	结构
+543486	jie/guo/hun	结果 结婚 接过
+54354	jie/ji	阶级
+543543	jie	姐姐
+543546	jie/jin	接近
+543568	jie/kou	借口
+54358	jie/lu	揭露
+543586	jie/lun	结论
+543664	ji/dong	激动 机动
+54368	jie/mu	节目
+54374	jie/ri	节日
+5437426	jie/shao	介绍
+54374264	jie/shang	街上
+54374582453	jie/ri/kuai/le	节日快乐
+5437468	jie/shou	接受
+543748	jie/shu	结束
+54378	lie/ru	列入
+5438	ji/du/li	季度 力度
+543826	ji/duan	极端
+54385426	ji/du/jiao	基督教
+543868	jie/tou	街头
+543934	lie/wei	列为
+543943	jie/zhe	接着
+543944	jie/zhi	截止 截至
+54424	li/hai	厉害 利害
+5442624364	li/gao/cheng	李高成
+5443	ji/ge/he	几个 集合 几何
+54466494264	li/hong/zhang	李鸿章
+54468	ji/gou	机构
+5448	ji/hu	几乎
+54482	ji/hua/li	李华 计划
+544826	ji/guan	机关
+5448264	ji/guang	激光
+544827436498	ji/hua/sheng/yu	计划生育
+54484	ji/hui/li	机会 理会
+54524	li/kai/lai	离开 历来
+54526744	li/lao/shi	李老师
+5453	li/ke/ji/le	立刻 极了
+54534	ji/lei	积累
+5454	ji/li	积极 立即
+5454264	li/liang/ji/jiang	力量 即将
+54543	li/jie/ji/lie	理解 季节 激烈
+54546	ji/jin	基金
+54549464	ji/xing	积极性
+5458	ji/ju/lu/li	几句 记录 利率
+54586	li/lun/jun	李军 理论
+546	jin/lin	进 今 琳 瑾 蔺 锦 靳 近 金 仅 尽 林 紧 劲 临
+5462	li/na	李娜
+5462426	lin/biao	林彪
+54624364	jin/cheng	进程 进城
+546248264	lin/chuang	临床
+5462498	jin/ci/yu	仅次于
+54626	ji/nan	济南
+546264	ji/mang	急忙
+54628	jin/bu	进步
+5463	jin/e	金额
+546324	jin/dai	近代
+5463264	lin/fang	林芳
+5463426	jin/dian	金殿
+546364	ji/neng	技能
+54637	jin/er	进而
+5464	ling/jing/li/mi	另 经 井 凌 景 晶 玲 菁 竟 令 惊 领 京 精 境 厘米 灵 岭 陵 荆 静
+5464224	jing/cai	精彩
+5464242	jing/cha	警察
+546424264	jing/chang	经常
+546424364	jing/cheng	京城
+546426	li/mian/ji/nian	里面 几年 纪念
+5464285426	ling/bu/jian	零部件
+5464326	ling/dao	领导
+5464326736	ling/dao/ren	领导人
+5464334	jing/fei	经费
+54643426	jing/dian	景点 经典
+5464482	jing/hua/ling	精华 菱花
+54644824664	ling/hu/chong	令狐冲
+54644826	jing/guan	景观
+5464486	jing/guo/ling/hun	经过 灵魂 灵活
+546454	jing/ji/li	经济 经历 经理 精力
+5464543	jing/jie	境界
+5464548378	jing/ji/te/qu	经济特区
+546454983	jing/ji/xue	经济学
+5464634	jing/nei/mei	境内 精美
+5464636	jing/men	荆门
+5464636744	jing/men/shi	荆门市
+5464664	jin/gong	进攻
+546468	jin/hou	今后
+5464726	jing/ran	竟然
+5464736	ling/ren/jing	令人 惊人
+54647436	jing/shen	精神
+5464744	jing/shi	竟是
+5464746	jing/pin	精品
+54647468	ling/shou	零售
+546478	jing/qu	景区
+5464783	jing/que	精确
+5464826	jin/guan	尽管
+546484	jing/ti	晶体
+546488	ling/tu	领土
+5464924	ling/wai	另外
+5464926	jing/yan	经验
+546494	jing/xi	精细
+54649426	ling/xian	领先
+54649432646426	ling/yi/fang/mian	另一方面
+546494364	jing/zheng	竞争
+54649436454	jing/zheng/li	竞争力
+54649464	jing/ying	经营
+54649468	jing/zhou	荆州
+54649468744	jing/zhou/shi	荆州市
+5464948	ling/xiu	领袖
+546498	ling/yu	领域
+546524	jin/lai	进来 近来
+54654	jin/ji	紧急
+54654264	jin/liang	尽量
+546546	jin	仅仅 紧紧
+5465464	jin/jing	金静
+546568	jin/kou	进口
+5465824	jin/kuai	尽快
+54662468	li/mo/chou	李莫愁
+54664	jin/mi	紧密
+5466426	jin/nian	今年
+5466426524	jin/nian/lai	近年来
+54674	jin/ri/qi	今日 近日 近期
+546744	lin/shi/jin	临时 进士
+546748	jin/shu	金属
+5467664	jin/rong	金融
+54678	jin/ru/qu/lin	进入 进去 林区
+5468426	jin/tian	今天
+546926	jin/wan	今晚
+5469426	jin/zhan	进展
+54694264	jin/zhang	紧张
+5469428	jin/yi/bu	进一步
+546944	jin/zhi	禁止
+546946	jin/yin	金银
+5469464	jin/xing	进行
+54726	ji/ran	既然
+54736	li/ren	历任
+5474	ji/qi/si/li	李四 及其 机器 祭祀 极其 力气
+547426	ji/qiao/piao	机票 技巧
+54744	li/shi/ji	历史 即使 及时 立时 历时
+547446426	ji/shi/nian	几十年
+547464	ji/qing	激情
+54748	ji/shu	技术
+54748748	li/shu	李叔叔
+54768	ji/rou	肌肉
+5478	li/ru/ji/su	例如 激素
+547826	ji/suan	计算
+54782654	ji/suan	计算机
+54786	li/run	利润
+548	jiu/liu	就 酒 流 六 九 久 旧 留 救 刘 柳
+548234	liu/bei	刘备
+54824	jiu/ci	就此
+54824826	liu/chuan	流传
+5483426	jiu/dian	酒店
+5483664	liu/dong	流动
+5484	ji/ti	集体
+548426	ji/tian	几天
+54843	liu/ge	六个
+548526	liu/lan	浏览
+54854264	liu/liang	流量
+5485464	jiu/jing	究竟
+548548	jiu	舅舅
+5485492	liu/li/wa	琉璃瓦
+54862	jiu/ma	舅妈
+5486426	liu/nian	六年
+5487264	jiu/rang	就让
+548744	jiu/shi	就是
+54874438	liu/shi/fu	刘师傅
+54878	liu/ru	流入
+5487826	jiu/suan	就算
+548826	ji/tuan	集团
+548826466474	ji/tuan/gong/si	集团公司
+5488664	liu/tong	流通
+548866448	liu/tong/gu	流通股
+548924	liu/zai	留在
+548926	jiu/yao	就要
+5489264	liu/yang	刘洋
+54893	jiu/ye	就业
+548934	liu/wei	刘伟
+548942	liu/xia	留下
+54894364	jiu/zheng	纠正
+548944	jiu/zhi	旧址
+5489464	liu/xing	流行
+5489664646	liu/zong/min	刘宗敏
+54898	liu/yu	流域
+54924	ji/zai	记载
+54934	ji/wei	极为 几位
+5494	li/yi/ji/zi	利益 技艺 例子 记忆 粒子 离子 利息
+549424364	li/zi/cheng	李自成
+5494264	li/xiang	理想
+549426543	li/xiao/jie	李小姐
+54943	ji/zhe/xie	记者 机械
+54944	ji/zhi	机制
+54946	ji/yin	基因
+549464	li/xing	理性
+5494664	ji/zhong	集中 几种
+549664	li/yong	利用
+54968	li/you/ji	理由 既有
+5498	ji/xu/yu	继续 给予 基于
+54983	li/xue	力学
+5664	long/kong	隆 龙 空 孔
+566428	kong/bu	恐怖
+56643826	long/duan	垄断
+56645426	kong/jian	空间
+5664586	kong/jun	空军
+566472	kong/pa	恐怕
+566474	kong/qi	空气
+56647426	kong/qian	空前
+5664868	long/tou	龙头
+5664944	kong/zhi	控制
+566494664	kong/zhong	空中
+568	kou/lou	口 娄 寇 楼
+568426	kou/hao	口号
+5685464	kou/jing	口径
+56874	kou/qi	口气
+568934	kou/wei	口味
+56894664	kou/zhong	口中
+58	lu/ju/lv/ku	路 卢 吕 璐 禄 逯 鞠 鲁 据 居 率 哭 举 句 具 苦 距 局 绿 露 旅 聚 俱 陆 律 库 巨
+582	kua	跨
+58226	ju/ban	举办
+58234	ju/bei	具备
+5824	kuai	快 蒯 块
+582432653	kuai/dao/le	快到了
+58243426	kuai/dian	快点
+582453	kuai/le	快乐
+582454	kuai/ji	会计
+582478	kuai/su	快速
+58248	lu/chu	露出
+5826	juan/kuan/luan	娟 栾 涓 宽 乱 卷
+58264	kuang	匡 矿
+582642426	kuang/chan	矿产
+5826498	kuang/wu	矿物
+5828	ju/bu	局部
+583	jue/lve	觉 绝 略 决
+5832	ju/da	巨大
+58323	jue/ce	决策
+58328	jue/bu	绝不
+58332386748	jue/da/duo/shu	绝大多数
+58333	jue/de	觉得
+5833464	jue/ding	决定
+583384	jue/dui	绝对
+583724	jue/sai	决赛
+58373	jue/se	角色
+58394	jue/yi	决议
+583946	jue/xin	决心
+584	kui	夔 隗
+5853	lv/ke	旅客
+585328	ju/le/bu	俱乐部
+5854	ju/li/ji/lu	卢丽 距离 聚集
+58583	ju/jue	拒绝
+58586	lu/jun	陆军
+586	jun/luo/lun	军 均 俊 骆 郡 落 论 轮 罗 君
+58624664	kun/chong	昆虫
+58632	kuo/da/jun/fa	扩大 军阀
+586384	jun/dui	军队
+586386	lun/dun	伦敦
+586426	ju/mian	局面
+58646	ju/min	居民
+586468	luo/hou	落后
+5864826	jun/guan	军官
+58654	luo/ji	逻辑
+5865426	kuo/jian	扩建
+5865464	jun/jing/luo	罗静 军警
+58662	luo/ma	罗马
+586626	kun/nan	困难
+586646	jun/min	军民
+5866464	kun/ming	昆明
+586736	jun/ren	军人
+586744	jun/shi/luo	军事 落实
+586748	lun/shu	论述
+58678	jun/qu	军区
+586826	lun/tan	论坛
+5869264	luo/yang	洛阳
+586936	lun/wen	论文
+5869426	kuo/zhan	扩展
+58694264	kuo/zhang	扩张
+58694364	lun/zheng	论证
+586948	jun/zhu	君主
+58726	ju/ran	居然
+5873	lv/se	绿色
+5874264	lu/shang	路上
+58742649426946	lu/shang/xiao/xin	路上小心
+587426494894267826	lu/shang/zhu/yi	路上注意安全
+58744	ju/shi/lv	局势 律师
+587486	ju/shuo	据说
+5878	lu/qu	录取
+5884	ju/ti	具体
+58934	lv/wei/lu	吕伟 陆伟
+5894	ju/xi	据悉
+589426	lu/xian	路线
+5894264	ju/zhang	局长
+589464	ju/xing/lv	举行 履行
+589464743	lv/xing/she	旅行社
+58948	ju/zhu	居住
+58968	ju/you/lv	具有 旅游
+5896878	lv/you/qu	旅游区
+5898	lu/xu	陆续
+58986	lu/xun	鲁迅
+6	o/n	哦 嗯
+62	na/ma	那 吗 娜 麻 拿 马 哪 骂 妈 杩 嘛
+622426	na/bian	那边
+62242698	ma/chao/xu	马朝旭
+62248	na/chu	拿出
+62326	ma/fan/na/dao	麻烦 拿到
+6232664	ma/fan/ni	麻烦你
+623266453	ma/fan/ni/le	麻烦你了
+62326646	ma/fan/nin	麻烦您
+6237	na/er	哪儿 那儿
+624	mai/nai	买 卖 乃 脉 埋
+624224	mai/cai	买菜
+6243	na/ge	那个 哪个
+624366494	mai/dong/xi	买东西
+624486934	mai/guo/zei	卖国贼
+624624	nai/mai	奶奶 买卖
+624744	nai/shi	乃是
+624944	nai/zhi	乃至
+6254	na/li/ma	马丽 哪里 那里
+626	nan/man/mao/nao	南 茅 难 满 毛 男 冒 闹 脑 慢
+6262	ma	妈妈
+626234	nan/bei	南北
+62628	nan/bu	南部
+6263	na/me	那么
+626324	nao/dai	脑袋
+626326	nan/dao	难道
+6263264	nan/fang	南方
+62633	nan/de	难得
+626334	nan/fei	南非
+6263426	man/dian	慢点
+62638	nan/du	难度
+626386	mao/dun	矛盾
+6264	mang	忙
+626424	nan/hai	南海
+6264286264	mang/bu	忙不忙
+626462	mang/ma	忙吗
+62648	nan/hu	南湖
+6265426	man/lian	满脸
+6265464	nan/jing	南京
+6265464744	nan/jing/shi	南京市
+62658	nan/lu	南路
+626626	man	慢慢
+626626524	man/lai	慢慢来
+626736	nan/ren	男人
+6267664	nan/song	南宋
+6269264	nan/yang	南阳
+626933664	mao/ze/dong	毛泽东
+62694	mao/yi/nan/man	贸易 难以 满意 男子 脑子
+6269464	nan/xing	男性
+6269468	man/zhou	满洲
+62698	man/zu	满足 满族
+6274264	ma/shang	马上
+6274264326	ma/shang/dao	马上到
+6274264524	ma/shang/lai	马上来
+62744	na/shi	那时
+6278	na/ru	纳入
+628426	na/tian	那天
+62868	ma/tou	码头
+629264	na/yang	那样
+62934	na/wei	那位
+62943	na/xie	那些 哪些
+6294664	na/zhong	那种
+63	ne/me	呢 么
+634	mei/nei	没 内 每 妹 梅 眉 美 枚 煤
+63424	mei/ci	每次
+63428	nei/bu	内部
+6343264	mei/dang	每当
+63434	nei/di	内地
+634342653	mei/dian/le	没电了
+634426	mei/hao	美好
+63443	mei/ge/nei/he	每个 内阁 内河
+634482694	mei/guan/xi	没关系
+634486	mei/guo	美国
+63454	mei/li/nei	美丽 内力
+634586	mei/jun	美军
+634634	mei	妹妹
+634636448	nei/meng/gu	内蒙古
+6346426	mei/nian	每年
+634736	mei/ren	每人
+63474	mei/ri	每日
+634743663	mei/shen/me	没什么
+6347445426	mei/shi/jian	没时间
+634748	mei/shu	美术
+6347664	nei/rong	内容
+634826	mei/tan	煤炭
+63484	mei/ti	媒体
+6348426	mei/tian	每天
+634924	nei/wai	内外
+63493684	mei/wen/ti	没问题
+6349426	nei/zhan	内战
+63494264326	mei/xiang/dao	没想到
+634946	nei/xin	内心
+6349468	mei/zhou	美洲
+634968	mei/you	没有
+6349826	mei/yuan	美元
+634983	mei/yue	每月
+636	men/nen	们 门 嫩
+6364	neng/meng	能 孟 梦 猛 蒙
+6364368	neng/fou	能否
+6364468	neng/gou	能够
+636448	meng/gu	蒙古
+63644898	meng/gu/zu	蒙古族
+636454	neng/li	能力
+636454264	neng/liang	能量
+63648	men/hu	门户
+63649826	neng/yuan	能源
+636568	men/kou	门口
+6367426	men/qian	门前
+636924	men/wai	门外
+64	ni/mi	你 米 倪 宓 糜 泥 密 尼
+642443265362	ni/chi/fan/le	你吃饭了吗
+6426	nian/mian/miao/niao	年 缪 苗 面 庙 秒 念 鸟 妙
+6426248	nian/chu	年初
+6426324	nian/dai	年代
+6426334	mian/fei	免费
+642634	nian/di	年底
+642638	nian/du	年度
+6426384	mian/dui	面对
+64264	niang	娘
+6426482	mian/hua	棉花
+642654	mian/ji/nian	面积 年纪
+64265426	nian/jian	年间
+6426546	mian/lin	面临
+64265464	nian/ling	年龄
+6426586	nian/jun	年均
+6426626	mian/mao	面貌
+64267426	mian/qian	面前
+642674264	mian/qiang	勉强
+6426744	mian/shi	面试
+64267464	nian/qing	年轻
+64267464736	nian/qing/ren	年轻人
+6426748	miao/shu	描述
+6426868	nian/tou	念头
+642694	mian/zi/yi	面子 免疫
+642694264	mian/xiang	面向
+6426943	miao/xie	描写
+642698	miao/zu	苗族
+643	mie/nie	乜 聂 灭
+64336	mi/fen	米粉
+6438	mi/du	密度
+6442442662	ni/hai/hao/ma	你还好吗
+64426	ni/hao	你好
+6442662	ni/hao/ma	你好吗
+6458	mi/lu	麋鹿
+646	nin/min	敏 闵 您 民
+6462	mi/ma	密码
+64636	ni/men	你们
+6464	ming/ning/mi	名 凝 宁 茗 明 命 秘密
+6464224	ming/bai	明白
+64642426	ming/chao	明朝
+646424364	ming/cheng	名称 名城
+646426	min/gan/nin/hao	您好 敏感
+64643	ming/e	名额
+6464324	ming/dai	明代
+6464326	ming/dan	名单
+6464484	ming/gui	名贵
+64645426	ming/jiao	名叫
+64645464	ming/ling	命令
+64646464	ming	命名 明明
+6464724	ming/pai	名牌
+646474	ming/ri	明日
+64647426	ming/pian	名片
+6464743644854	ming/sheng/gu/ji	名胜古迹
+64647464	ming/qing	明清
+6464783	ming/que	明确
+646484	ming/ti	命题
+64648426	ming/tian	明天
+646484265426	ming/tian/jian	明天见
+646486	min/guo	民国
+6464934	ming/wei	名为
+646494	ming/zi/yi	名字 名义
+64649426	ming/xian	明显
+64649464	ming/xing	明星
+6464966453	ming/yong/le	明永乐
+6464986	ming/yun	命运
+6465426	min/jian	民间
+646744	min/shi	民事
+64694364	min/zheng	民政
+64694664	min/zhong	民众
+646948	min/zhu	民主
+6469664	min/yong	民用
+64698	min/zu	民族
+6469894264	min/zu/xiang	民族乡
+6469894944	min/zu/zi/zhi	民族自治
+64743	mi/qie	密切
+6474368442662	ni/shen/ti/hao	你身体好吗
+64748	mi/shu	秘书
+6474894264	mi/shu/zhang	秘书长
+648	niu	钮 牛
+648983	niu/yue	纽约
+64924426743663	ni/zai/gan/shen	你在干什么
+6492462	ni/zai/na	你在哪
+64942649662	ni/xiang/wo/ma	你想我吗
+66	mo	末 摸 魔 莫 抹 磨
+66326	mo/fan	模范
+66334	mo/fei	莫非
+6664	nong/mo/ni	农 弄 模拟
+66642426746	nong/chan/pin	农产品
+6664286	nong/cun	农村
+6664468	nong/hou	浓厚
+6664646	nong/min	农民
+666493	nong/ye	农业
+666498698	nong/zuo/wu	农作物
+66744	mo/shi	模式
+667453	mo/si/ke	莫斯科
+668	mou	缪 某
+66843	mou/ge	某个
+668943	mou/xie	某些
+66894664	mou/zhong	某种
+669443	mo/xi/ge	墨西哥
+669464	mo/xing	模型
+68	nv/ou/mu/nu	女 区 慕 牧 穆 墓 木 目 怒 藕 母 亩 欧
+68224	mu/cai/nu	木材 奴才
+682426	mu/biao	目标
+68243	ou/bie	区别
+6826	nuan	暖
+68336	ou/fen	区分
+6834	mu/di	目的
+683434	mu/di	目的地
+6837	nv/er/ou	女儿 偶尔
+68424	nv/hai	女孩
+684664	mu/gong	木工
+6848264	mu/guang	目光
+6854	nu/li	努力 奴隶
+6858	mu/lu	目录
+686	nuo	诺
+686364	ou/meng	欧盟
+68726	ou/ran	偶然
+68736	nv/ren	女人
+687426	mu/qian	目前
+68744	nv/shi	女士
+6874546	mu/si/lin	穆斯林
+68746	mu/qin	母亲
+689264	mu/yang	模样
+6892643364	ou/yang/feng	欧阳锋
+6894	nv/zi	女子
+6894264	ou/zhang	区长
+689464	nv/xing	女性
+689468	ou/zhou	欧洲
+6898	ou/yu	区域
+72	pa	怕 爬
+724	pai/sai	派 拍 排 牌 塞 赛
+724248	pai/chu	派出 排除
+72454	sai/ji	赛季
+724543	pai/lie	排列
+7246464	pai/ming	排名
+7247426	pai/qian	派遣
+724743	pai/she	拍摄
+726	san/pao/pan/ran	三 冉 潘 饶 跑 散 盘 然 炮 绕 泡 抛
+7262364	san/ceng	三层
+72624	san/ci	三次
+726326	pao/dan	炮弹
+726336	san/fen	三分
+72637	ran/er	然而
+7263826	pan/duan	判断
+7264	rang/pang/sang	让 庞 桑 逄 旁
+72642426	pang/bian	旁边
+72643	san/ge	三个
+726432	pang/da	庞大
+726468	ran/hou	然后
+7264736	pang/ren	旁人
+7264744	sang/shi	丧失
+726494	pang/zi	胖子
+72654	san/ji	三级
+7266426	san/nian	三年
+7267426	ran/shao	燃烧
+7268426	san/tian	三天
+7269264	san/zang	三藏
+726934	pan/wei	潘伟
+726942	san/xia	三峡
+72694664	san/zhong	三种
+726983	san/yue	三月
+73	re/se	热 色
+73224	se/cai	色彩
+73324	re/dai	热带
+734	pei	裴 陪 配
+73443	pei/he	配合
+734826	pei/tao	配套
+7349264	pei/yang	培养
+734944	pei/zhi	配置
+734986	pei/xun	培训
+73543	re/lie	热烈
+736	ren	人 任 认 忍
+736224	ren/cai	人才
+73626	re/nao	热闹
+73628948	ren/bu/zhu	忍不住
+73632	ren/da	人大
+736323242426	ren/da/dai/biao	人大代表
+73633	ren/de	认得
+73634	pen/di	盆地
+7363464	ren/ding	认定
+7364	reng/seng/peng	彭 蓬 仍 僧 捧 扔
+73643	ren/he	任何
+7364326	peng/dao	碰到
+73643736	ren/he	任何人
+7364548	reng/jiu	仍旧
+7364664	ren/gong	人工
+7364726	reng/ran	仍然
+7364934	peng/wei	彭伟
+736494264	peng/zhang	膨胀
+7364968	peng/you	朋友
+736534	ren/lei	人类
+73654	ren/li	人力
+736542	ren/jia	人家
+7365426	ren/jian	人间
+736546	sen/lin	森林
+736568	ren/kou	人口
+736568748	ren/kou/shu	人口数
+736586	ren/jun	人均
+73662	ren/ma	人马
+736636	ren/men	人们
+7366426	ren/mian	任免
+736646	ren/min	人民
+73664624	ren/min/bi	人民币
+736646329826	ren/min/fa/yuan	人民法院
+7366464	ren/ming	任命
+7366464664743	ren/min/gong/she	人民公社
+7366469436438	ren/min/zheng/fu	人民政府
+736736	ren	人人
+73674	ren/qi	任期
+7367436	ren/shen	人身
+73674364	ren/sheng	人生
+736744	ren/shi	认识 人士 人事
+736748	ren/shu	人数
+736786	ren/qun	人群
+73684	ren/ti	人体
+736926	ren/zao	人造
+736934	ren/wei	任伟 认为 人为
+7369436	ren/zhen	认真
+736944	ren/zhi	任职
+736946	ren/xin	人心
+73698	ren/wu	任务 人物
+7369826	ren/yuan/xuan	人员 人选
+737464	re/qing	热情
+74	ri/qi/si/pi	日 其 起 死 戚 琦 祁 四 气 七 皮 期 寺 批 司 奇 齐 骑 器 斯 岂 旗 丝 思
+742	sha	莎 杀 啥 沙 傻
+742232	si/ba/da	斯巴达
+74236	ri/ben	日本
+7424	qi/ci	其次
+742426	qia/hao	恰好
+7424264	ri/chang	日常
+74243	qi/che	汽车
+742464	qi/bing	骑兵
+7424826	si/chuan	四川
+74248264	qi/chuang	起床
+7426	qian/shan/shao/qiao	前 山 乔 倩 巧 珊 茜 邵 韶 飘 少 钱 瞧 桥 片 善 单 烧 稍 偏 篇 千 闪 迁 浅 扇 票
+7426234	qian/bei	前辈
+74262486	shan/chun	单纯
+742628	qian/bu	千步
+74263364	shao/deng	稍等
+742634	shan/di	山地
+74263464	qian/ding	签订
+74263664	shan/dong	山东
+742638	shan/du	单独
+74264	shang/qiang	上 强 伤 抢 墙 尚 枪 商 赏
+74264226	shang/ban	上班
+7426424364	shang/cheng	商城
+7426432	qiang/da	强大
+742643426	qiang/diao/shang/dian	商店 强调
+7426438	qiang/du	强度
+74264424	shang/hai	上海 伤害
+74264424744	shang/hai/shi	上海市
+74264482	qiang/hua	强化
+74264524	shang/lai	上来
+7426454	shang/ji	上级
+7426454264	shang/liang	商量
+74264543	qiang/lie	强烈
+74264568	shang/kou	伤口
+742646426	shang/mian/nian	上面 上年
+7426468	qian/hou	前后
+74264736	shang/ren	商人
+742647426	shang/qian	上前
+7426474264	qiang/shang	墙上
+7426474364	shang/sheng	上升
+74264744	shang/shi	上市
+74264746	shang/pin	商品
+74264748	shang/shu	上述 尚书
+7426478	shang/qu	上去
+7426493	shang/ye	商业
+74264934	shang/wei	尚未
+7426494	shang/yi	商议
+74264942	shang/xia	上下
+7426494264	shang/zhang	上涨
+74264946	shang/xin	伤心
+74264968	shang/you	上游
+7426498	shang/wu	上午 尚无
+74264983	shang/xue	上学
+7426524	shao/kai/qian/lai	召开 前来
+742653	pian/ke/qian	片刻 千克
+742654	shao/ji/qian/li	召集 潜力
+742654264	piao/liang/qiao/shao	漂亮 桥梁 少将 少量
+7426546	qian/jin/shao/lin	前进 少林
+74265464	qian/jing	前景
+74265664	qian/long	乾隆
+74266	sha/mo	沙漠
+7426624	shan/mai	山脉
+742664	qian/mi	千米
+74266426	qian/mian/shao/nian	前面 少年
+742668	shao/nv	少女
+742674	qian/qi	前期
+74267426	qiao/pian	瞧瞧 悄悄 偏偏
+742674264	shan/shang	山上
+7426742694	qian/yi	钱谦益
+7426748	shao/shu/qian	少数 签署
+74267484	shan/shui	山水
+742674864698	shao/shu/min/zu	少数民族
+742678	shan/qu/qian	山区 前去
+742684	qian/ti	前提
+74268464	qian/ting	潜艇
+742688	qian/tu	前途
+7426926	qian/wan	千万
+74269264	qian/wang	前往
+7426934	shan/wei	单位
+742694	shan/xi/pian/yi	便宜 陕西 山西
+74269426	qian/xian	前线
+7426943	qian/zhe	前者
+74269464	shan/xing	单行
+742698	shan/yu	善于
+742736	sha/ren	杀人
+74274	sha/si	杀死
+743	she/qie	厍 设 且 射 折 社 切 蛇
+7432	si/da/fa	四大 司法
+743234	she/bei	设备
+74326	qi/dao	起到
+74336	qi/fen	气氛
+743484	she/hui	社会
+74348494894	she/hui/zhu/yi	社会主义
+743484983	she/hui/xue	社会学
+74354	she/ji/li	设计 设立 涉及 社稷 射击
+7436	shen	慎 沈 申 莘 身 甚 神 深 伸 审
+7436224	shen/cai	身材
+7436242	shen/cha	审查
+74362426	shen/bian	身边
+7436248	shen/chu	伸出 深处
+743624826	shen/chuan	身穿
+7436336	shen/fen	身份
+743633694364	shen/fen/zheng	身份证
+743638	shen/du	深度
+74364	sheng	省 生 声 胜 升 圣 盛
+743642426	sheng/chan	生产 盛产
+74364242654	sheng/chan/li	生产力
+743642426945426	sheng/chan/zi/liao	生产资料
+7436424269664944	sheng/chan/zong/zhi	生产总值
+7436424364	sheng/cheng	生成
+74364286	sheng/cun	生存
+74364326	sheng/dao	声道
+743643664	sheng/dong	生动
+74364484	sheng/hui	省会
+74364486	sheng/huo	生活
+7436454	sheng/li/ji	胜利 省级 升级 生理
+74364634	sheng/nei	省内
+743646464	sheng/ming	生命 声明
+7436468	shen/hou	身后
+7436474	sheng/qi/si	生气 生死
+7436474582453	sheng/ri/kuai/le	生日快乐
+7436482	shen/hua	深化 神话
+74364824	sheng/tai	生态
+7436492	sheng/ya	生涯
+74364934	sheng/wei	省委
+7436494	sheng/yi	生意
+74364942	sheng/xia	剩下
+743649426	sheng/xiao	生效
+7436494264	sheng/zhang/xiang	生长 省长 声响
+74364944	sheng/zhi	省直
+74364946	sheng/yin	声音
+7436498	sheng/wu/yu	生物 生于
+7436498542944	sheng/yu/jia/zhi	剩余价值
+743653	shen/ke	深刻
+74365464	shen/jing	沈静 神经
+74365494264	shen/ji/zhang	审计长
+743663	shen/me	什么 甚么
+743663744468	shen/me/shi/hou	什么时候
+7436639264	shen/me/yang	什么样
+743664	shen/mi/qi/dong	神秘 启动
+74366664542	shen/nong/jia	神农架
+7436726	shen/pan	审判
+74367264	shen/pang	身旁
+743673	shen/se	神色
+743674264	shen/shang	身上
+74367436	shen	深深
+74367464	shen/qing	申请 神情
+74367468	shen/shou	伸手 深受
+743678	shen/ru	深入
+743684	shen/ti	身体
+74368442662	shen/ti/hao/ma	身体好吗
+74368454265264	shen/ti/jian/kang	身体健康
+74369264	shen/yang	沈阳
+743694	shen/zi/yi	身子 审议
+74369436	shen/zhen	深圳
+7436944	shen/zhi	甚至
+743744	she/shi/qie	设施 切实
+74378	she/qu	社区
+7438	pi/fu	皮肤
+743924	she/zai	设在
+7439426	she/xian	射线
+74394264	she/xiang	设想
+743944	she/zhi	设置
+7439464	she/ying	摄影
+743968	she/you	设有
+744	shi	是 时 使 事 市 式 师 石 十 似 史 实 诗 世 食 势 室 始 试 失 视 施 识 氏 尸 士 湿
+74422	shi/ba	十八
+744224	shi/bai/cai	失败 适才
+744226426	shi/ba/nian	十八年
+744242	shi/cha	视察
+74424264	shi/chang	市场
+74424264546454	shi/chang/jing/ji	市场经济
+7442436	shi/chen	时辰
+7442464	shi/bing	士兵
+74426	si/hao	丝毫
+7442664	shi/cong	是从
+74428744	shi/bu	是不是
+7443	si/ge	四个
+74432	shi/da	十大
+744324	shi/dai	时代
+7443264	shi/dang/fang	适当 释放
+74432678	shi/fan/qu	示范区
+74433	shi/de	是的 似的 使得
+744336	shi/fen	十分 时分
+744368	shi/fou	是否
+74437	shi/er	事儿 十二
+74438	shi/fu	师傅 师父
+74443	shi/he/ge	适合 诗歌 师哥
+7444664	shi/gong	施工
+744468	shi/hou	时候
+74448	shi/gu	事故
+7445264	shi/lang	侍郎
+74453	shi/ke	时刻
+74454	shi/ji/li	世纪 实际 实力 势力 时机
+7445426	shi/jian	时间 事件 实践 始建
+744543	shi/jie	世界
+744543234	shi/jie/bei	世界杯
+7445474264	shi/ji/shang	实际上
+744634	shi/mei	师妹
+7446426	shi/nian	十年
+744646	shi/min	市民
+74468	qi/hou/ri	气候 日后
+744726	shi/san	十三
+744736	shi/ren	诗人
+74474	shi/qi/si	时期 十四
+74474264	shi/shang	世上
+744744	shi	实施 事实 逝世
+74474474264	shi/shang	事实上
+744746	shi/pin	食品 视频
+7447464	shi/qing	事情
+7447468	shi/shou	石首
+7447468744	shi/shou	石首市
+74478	shi/qu	失去 市区
+744786	shi/run	湿润
+7448	si/hu	似乎
+744824	qi/guai	奇怪
+744826	qi/guan	器官
+74484	shi/ti	尸体
+744868	shi/tou	石头
+74488	shi/tu	试图
+744924	shi/zai	实在
+744926	shi/yan	实验 试验 十堰
+744926744	shi/yan	十堰市 实验室
+74493	shi/ye	事业 失业
+744934	shi/wei	石伟 示威 市委 侍卫 视为
+74494	shi/yi	适宜
+7449426	shi/xian	实现 事先
+74494264	shi/zhang/xiang	市长 事项
+7449436438	shi/zheng/fu	市政府
+744944	shi/zhi	实质
+7449464	shi/xing/ying	实行 适应 施行 石英
+74494664	shi/zhong/xiong	始终 师兄
+7449664	shi/yong	使用 适用 食用 实用
+744968	shi/you	石油
+74498	shi/wu	事务 事物 食物 十五
+744986426	shi/wu/nian	十五年
+74524	qi/lai	起来
+74526	si/kao	思考
+7454	si/ji	司机
+745426	qi/jian	期间 其间
+745464	si/ling	司令
+74546428	si/ling/bu	司令部
+7454649826	si/ling/yuan	司令员
+7458	si/lu/pi	思路 披露
+74586	ri/jun	日军
+746	qin/pin	勤 琴 亲 秦 品
+7462464	qin/bing	亲兵
+746326	pin/fan/qin	频繁 侵犯
+74633	pin/de	品德
+7464	qing/ping	请 卿 清 平 情 轻 凭 青 庆
+7464226	qing/bao	情报
+74642426	qing/chao	清朝
+746424264	ping/chang	平常
+74642464	qing/bing	清兵
+7464248	qing/chu	清楚
+746426	si/nian/ping/an	四年 平安
+7464324	qing/dai	清代
+7464326	qing/dao	青岛
+74643264466454	ping/fang/gong/li	平方公里
+7464326464	ping/fang/mi	平方米
+74643264742664	ping/fang/qian/mi	平方千米
+74643364	ping/deng	平等
+74643426	qing/dian	庆典
+7464426	qing/gan	情感
+74644364	ping/heng	平衡
+746448	ping/gu	评估
+7464486	ping/guo	苹果
+7464542	ping/jia	评价
+7464543	ping/jie/qing	凭借 情节
+74645464	ping/jing/qing	平静 情景
+746458264	qing/kuang	情况
+7464586	ping/jun/lun/qing	平均 评论 清军
+746464	qing/ni	请你
+74646426	qing/nian/ping/mian	青年 平面
+7464646	ping/min	平民
+746474	ping/ri	平日
+7464744	ping/shi	平时
+74647464	qing	轻轻
+7464748	qing/qiu	请求
+74647664	qing/song	轻松
+7464824	ping/tai	平台
+74648426	qing/tian	晴天
+7464934	ping/wei	评为
+7464936	qing/wen	请问
+746494	qing/xi/yi	清晰 轻易
+746494264	qing/xiang	倾向
+74649436438	qing/zheng/fu	清政府
+74649464	qing/xing	情形 清醒
+7464948	qing/zhu	庆祝
+746498	qing/xu	情绪
+74649826	ping/yuan/qing	平原 请愿
+74658	pin/lv	频率
+746583	qin/lve	侵略
+746583943	qin/lve/zhe	侵略者
+746586	pin/kun	贫困
+74664	qiong	琼 穷
+74664736	qiong/ren	穷人
+746724	pin/pai	品牌
+74674	qin/qi	亲戚
+74678	qin/ru	侵入
+7468	shou	手 受 寿 首 收 守 授 兽
+746824	shou/ci/bi	首次 手臂
+746832	shou/fa	手法
+7468326	shou/dao	收到 受到
+7468334	shou/fei	收费
+746838	shou/du/fu	首都 首辅
+74683826	shou/duan	手段
+7468466493	shou/gong/ye	手工业
+7468468	shou/gou	收购
+7468484	shou/hui	收回
+746854	shou/ji/li	手机 手里 收集
+74685442662	shou/ji/hao/ma	手机号码
+74685464	shou/ling	首领
+74686464	shou/ming	受命
+746874264	shou/shang	受伤 手上
+7468744	shou/shi	收拾
+7468748	shou/shu	手术
+746878	shou/ru	收入
+74687826	shou/quan	授权
+746893	shou/ye	首页
+746894	shou/yi	收益
+7468942	shou/xia	手下
+74689426	shou/xian	首先
+746894264	shou/zhang	手掌
+7468944	shou/zhi	手指
+746894664	shou/zhong	手中
+746898	shou/yu/xu	授予 手续
+7469264	qin/wang	亲王
+74694	qin/zi	亲自
+746944	pin/zhi	品质
+74694664	pin/zhong	品种
+74726	pi/pan/qi	批判 棋盘
+74736	si/ren	私人
+7474	ri/qi/pi	日期 脾气
+747426	ri/qian	日前
+747436	qi/shen	起身
+7474364	qi/sheng	齐声
+74744	qi/shi	其实
+747464	pi/ping	批评
+747826	qi/quan	齐全
+748	shu/qiu	属 仇 束 殳 舒 裘 邱 书 数 求 球 树 熟 术 输 秋 蜀 叔
+7482	qi/ta	其他 其它
+748224	shu/cai	蔬菜
+74824	shuai	摔
+748245464	shuai/ling	率领
+748248	shu/chu	输出
+748264	shuang	爽 双
+7482643264	shuang/fang	双方
+7482647468	shuang/shou	双手
+748264926	shuang/yan	双眼
+748384	qiu/dui	球队
+7484	shui/qi/ti	谁 水 睡 气体 税
+74842426	shui/chan	水产
+7484486	shui/guo	水果
+74845362	shui/le/ma	睡了吗
+748454	shui/li	水力 水利
+74845426	shui/jiao	睡觉
+748464	shui/ni	水泥
+74846426	shui/mian	水面
+74847436	shui/shen	水深
+74847464	shui/ping	水平
+74847468	shui/shou	税收
+748494	shui/xi	水系
+7484944	shui/zhi	水质
+748494664	shui/zhong	水中
+7484986	shui/yun	水运
+74854	shu/ji/li	书记 树立
+74854264	shu/liang	数量
+7485464	qiu/ling	丘陵
+74858	shu/ju	数据
+7486	shuo/shun	说 顺
+7486248	shuo/chu	说出
+7486283464	shuo/bu/ding	说不定
+748632	shuo/fa	说法
+7486326	shuo/dao	说道
+748648	shu/niu	枢纽
+7486482	shuo/hua	说话
+7486524	shuo/lai	说来
+748654	shun/li	顺利
+74865426	shun/jian	瞬间
+74866464	shuo/ming	说明
+748674	shuo/qi	说起
+7486744	shuo/shi	硕士
+74868	shu/mu	数目
+7486926	shuo/wan	说完
+7486944	shun/zhi	顺治
+748698	shun/xu	顺序
+748748	shu	叔叔
+74878	shu/ru	输入
+7488	qi/tu	企图
+74894	shu/zi/xi	数字 熟悉
+748943	shu/xie	书写
+748944	qiu/zhi	求职
+74898	shu/yu	属于
+7489826	qiu/yuan	球员
+748983	shu/xue	数学
+749264	si/wang/qi	死亡 期望
+7493	qi/ye	企业
+74934	si/wei	思维
+74936	qi/wen	气温
+7494	ri/zi/qi/yi	妻子 日子 起义 日益 气息
+749426	qi/xian	期限
+7494264	si/xiang/qi	思想 气象
+74944	qi/zhi	旗帜
+749464	si/xing	死刑
+7494664	qi/zhong	其中
+749468	si/zhou	四周
+749486	pi/zhun	批准
+7498	qi/yu	其余
+749826	qi/yuan	起源
+74983	ri/yue	日月
+76	po	破 颇
+764824	po/huai	破坏
+7664	song/rong	戎 荣 蓉 融 送 宋 松 容
+7664324	song/dai	宋代
+7664326	song/dao	送到
+766443	rong/he	融合
+7664434	song/gei	送给
+766454	song/li	宋丽
+766454264	song/jiang	宋江
+766493	rong/ye	溶液
+766494	rong/yi	容易
+766498	rong/yu	荣誉
+76744	po/shi	迫使
+7676	po	婆婆
+767664	po/rong	繁荣
+768	rou/sou	柔 肉 艘 搜
+76848	sou/hu	搜狐
+768786	sou/suo	搜索
+76944	po/zhi	繁殖
+78	qu/ru/pu/su	去 如 区 入 宿 屈 浦 濮 璩 瞿 茹 蒲 取 铺 素 扑 苏 曲 谱 娶 速
+7824	ru/ci	如此
+78242	pu/cha	普查
+782426	pu/bian	普遍
+78248	qu/chu	取出
+7826	quan/suan/ruan	全 阮 算 权 酸 软 劝 圈 拳
+782628	quan/bu	全部
+78263264	quan/dang	全党
+7826368	quan/dou	全都
+7826486	quan/guo	全国
+782648673632	quan/guo/ren/da	全国人大
+782648694364943	quan/guo/zheng/xie	全国政协
+782654	quan/li	权力 权利
+78265426	ruan/jian	软件
+78265464	quan/jing	全境
+7826586	quan/jun	全军
+78266426	quan/mian/nian	全面 全年
+7826646	quan/min	全民
+78267436	quan/shen	全身
+782674364	quan/sheng	全省
+7826744	quan/shi/suan	全市 算是
+7826744543	quan/shi/jie	全世界
+7826748	quan/qiu	全球
+782684	quan/ti	全体
+7826934	quan/wei	权威
+782694	quan/yi	权益
+782694264	quan/zhang	全长
+783	que	却 阙 确 缺
+783226	que/bao	确保
+78324	qu/dai	取代
+78326	qu/dao	渠道
+7833	qu/de	取得
+78332	que/fa	缺乏
+7833464	que/ding	确定
+78354	que/li	确立
+783736	que/ren	确认
+7837426	que/shao	缺少
+783744	que/shi	却是 确实
+7837486	que/shuo	却说
+7838	su/du	速度
+784	sui/rui	瑞 睿 芮 蕊 虽 岁 随 遂 碎
+7842426	sui/bian	随便
+7843	ru/he	如何
+7843426	rui/dian	瑞典
+784468	sui/hou	随后
+78454	sui/ji	随即
+784726	sui/ran	虽然
+784744	sui/shi/rui	随时 瑞士
+78486	ru/guo	如果
+78494	sui/yi	随意
+784943	sui/zhe	随着
+7849468	sui/zhou	随州
+7849468744	sui/zhou/shi	随州市
+7854	pu/ji	普及
+785425464	qu/jia/ling	屈家岭
+785426	su/lian	苏联
+78546	ru/jin	如今
+786	suo/ruo/qun/sun	所 索 若 群 孙 弱 缩
+786326	qun/dao	群岛
+786424	sun/hai	损害
+786426	qu/nian/ruo/gan	去年 若干
+78654	sun/li	孙丽
+786744	sun/shi	损失
+786748	suo/shu	所属
+7867486	suo/shuo	所说
+78684	qun/ti	群体
+786924	suo/zai	所在
+78692434	suo/zai/di	所在地
+786934	suo/wei/sun	孙伟 所谓
+78694	suo/yi	所以
+7869426	suo/xiao	缩小
+78694264	suo/zhang	所长
+786944	suo/zhi	所知
+78694664	qun/zhong	群众
+786946647426	sun/zhong/shan	孙中山
+786968	suo/you	所有
+7872	pu/sa	菩萨
+78744	qu/shi	趋势 去世
+78746	ru/qin	入侵
+787664	su/song	诉讼
+788664	pu/tong/ru	普通 如同
+78934	su/wei	苏伟
+7893424	su/wei/ai	苏维埃
+78942	ru/xia	如下
+789426	qu/xiao	取消
+78943	qu/zhe	曲折
+78944	su/zhi	素质
+789468	su/zhou	苏州
+82	ta	他 她 它 塔
+824	tai	太 邰 台 抬
+82438	tai/du	态度
+82442653	tai/hao/le	太好了
+824468	tai/hou	太后
+824486	tai/guo	泰国
+8245426	tai/jian	太监
+8245664	tai/kong	太空
+8246426	tai/miao	太庙
+82474	tai/qi	抬起
+82474264	tai/shang	台上
+82474649264	tai/ping/yang	太平洋
+824824	tai	太太
+824868	tai/tou	抬头
+824926	tai/wan	台湾
+8249264	tai/yang	太阳
+82494	tai/zi	太子
+8249826	tai/yuan	太原
+826	tan/tao	涛 谭 陶 谈 坛 逃 套 叹 探 讨
+826326	tan/dao	谈到
+82636	ta/men	他们 它们 她们
+8264	tang	唐 汤 堂 糖 躺
+8264324	tang/dai	唐代
+826443	tang/ge	堂哥
+8264543	tang/jie	堂姐
+8264786	tang/ruo	倘若
+826482	tao/hua/tan	桃花 谈话
+8264934	tang/wei	唐伟
+82653	tan/ke	坦克
+82654	tan/li	谭丽
+826586	tao/lun	讨论
+826726	tan/pan	谈判
+826786	tan/suo	探索
+826826	tan/tao	探讨
+826968	tao/zou	逃走
+82736	ta/ren	他人
+83	te	特
+832426	te/chan	特产
+83243	te/bie	特别
+833426	te/dian	特点
+833464	te/ding	特定
+8364	teng	滕
+83648664	teng/tong	疼痛
+8373	te/se	特色
+83748	te/shu	特殊
+8394364	te/zheng	特征
+839464	te/xing	特性
+8394664	te/zhong	特种
+83968	te/you	特有
+84	ti	提 体 题 替 踢
+84224	ti/cai	题材
+84248	ti/chu	提出
+8426	tian/tiao	天 条 跳 田 挑 甜
+8426226	tian/bao	填报
+842626636	tian/an/men	天安门
+842634	tian/di	天地
+842639468	tian/e/zhou	天鹅洲
+842654	tiao/li	条例
+8426542	tian/jia	添加
+84265426	tiao/jian	条件
+8426543	tiao/jie	调节
+8426546	tian/jin	天津
+84265464	tian/jing	田静
+84265664	tian/kong	天空
+8426636	tian/men	天门
+8426636744	tian/men/shi	天门市
+8426726	tian/ran	天然
+842674	tian/qi	天气
+842674264	tian/shang	天上
+84268264	tian/tang	天堂
+84268426	tian	天天
+842694	tian/zi	天子
+8426942	tian/xia	天下
+84269426	tiao/zhan	挑战
+842694364	tiao/zheng	调整
+84269485426	tian/zhu/jiao	天主教
+8426983	tiao/yue	条约
+843	tie	铁 贴
+84326	ti/dao	提到
+84358	tie/lu	铁路
+84426	ti/gao	提高
+844664	ti/gong	提供
+8454	ti/ji	体积
+84634	ti/nei	体内
+8464	ting	听 婷 停 厅 挺 亭
+8464287464	ting/bu/qing	听不清
+8464326	ting/dao	听到
+84645426	ting/jian	听见
+8464548	ting/liu	停留
+846464	ti/ming	提名
+84647486	ting/shuo	听说
+846478	ting/qu	听取
+8464944	ting/zhi	停止
+8474	ti/qi	提起
+847426	ti/qian	提前
+8474364	ti/sheng	提升
+84926	ti/yan	体验
+84936	ti/wen	提问
+8494	ti/xi/yi	体系 提议
+849426	ti/xian	体现
+84944	ti/zhi	体制
+849464	ti/xing	提醒
+8498	ti/yu	体育
+8664	tong	同 童 通 铜 痛 统
+8664226	tong/bao	同胞
+866424	tong/bi	同比
+866424264	tong/chang	通常
+8664243	tong/che	通车
+8664326	tong/dao	通道
+86644264	tong/hang	通航
+8664486	tong/guo	通过
+866454	tong/ji	统计
+866458	tong/ku	痛苦
+86646426	tong/nian	同年
+866474	tong/qi	同期
+8664744	tong/shi	同事 同时
+866474824	tong/shuai	统帅
+86649264	tong/yang/wang	同样 通往
+866494	tong/yi	统一 同意 同一
+8664944	tong/zhi	统治 同志 通知
+8664944943	tong/zhi/zhe	统治者
+8664946	tong/xin	通信
+86649664	tong/yong	通用
+8664983	tong/xue	同学
+8664986	tong/xun	通讯
+868	tou	头 钭 投 透 偷
+86832	tou/fa	头发
+8683464	tou/ding	头顶
+86858	tou/lu	透露
+868626	tou/nao	头脑
+8686464	tou/ming	透明
+8687426	tou/piao	投票
+86874264	tou/shang	头上
+86878	tou/ru/su	投入 投诉
+86894	tou/zi	投资
+86894264	tou/xiang	投降
+86894943	tou/zi/zhe	投资者
+88	tu	屠 图 土 吐 徒
+8823	tu/ce	图册
+88248	tu/chu	突出
+8826	tuan/tu/an	团 图案
+8826543	tuan/jie	团结
+882684	tuan/ti	团体
+882694	tuan/zi	团子
+882694264	tuan/zhang	团长
+8834	tu/di	土地
+884	tui	退 推 腿
+884248	tui/chu	推出 退出
+884326	tui/fan	推翻
+8843664	tui/dong	推动
+88448264	tui/guang	推广
+884524	tui/kai	推开
+8845426	tui/jian	推荐
+884546	tui/jin	推进
+8849464	tui/xing	推行
+8854	tu/ji	突击
+8854298	tu/jia/zu	土家族
+885464	tu/jing	途径
+8858	tu/ku	图库
+886	tuo	脱 拖 托
+88654	tuo/li	脱离
+88726	tu/ran	突然
+887264	tu/rang	土壤
+8874	tu/si	土司
+887426	tu/pian	图片
+887484826	tu/shu/guan	图书馆
+8876	tu/po	突破
+92	ya/wa/za	娅 呀 亚 压 瓦 挖 牙 砸 杂
+923426	ya/dian	雅典
+924	zai/wai	在 再 外 宰 载
+92424	zai/ci	再次
+9242426744	zai/chao/shi	在超市
+9242439426	zai/che/zhan	在车站
+924244326	zai/chi/fan	在吃饭
+92428	wai/bu	外部
+9243263426	zai/fan/dian	在饭店
+92438	zai/du	再度
+92442662	zai/gan/ma	在干嘛
+9244664	wai/gong	外公
+924466474	zai/gong/si	在公司
+92446649826	zai/gong/yuan	在公园
+924484	wai/hui	外汇
+924486	wai/guo	外国
+924524484	zai/kai/hui	在开会
+9245426	wai/jiao/zai/jian	再见 外交
+924542628	wai/jiao/bu	外交部
+924543	wai/jie	外界
+92462	zai/ma	在吗
+9246254	zai/na/li	在哪里
+924626	wai/mao	外贸
+9246264	zai/mang	在忙
+924634	zai/nei	在内
+9246426	wai/mian	外面
+92474264226	zai/shang/ban	在上班
+92474845426	zai/shui/jiao	在睡觉
+9247486	zai/shuo	再说
+9247486942426	zai/shuo/yi/bian	再说一遍
+92476	wai/po	外婆
+92493	zai/ye	再也
+92494	wai/zi	外资
+9249464264	zai/yin/hang	在银行
+924949826	zai/yi/yuan	在医院
+92498	zai/yu	在于
+9249839426	zai/xue/xiao	在学校
+9254	ya/li	压力
+926	yao/wan/zao/yan	要 万 妍 姚 婉 昝 晏 燕 琬 琰 瑶 艳 阎 雁 颜 早 完 言 眼 药 晚 咱 盐 玩 烟 咬 腰 沿 遭 幺 碗 造 演 摇 严 妖 岩 湾 弯
+926224	yao/cai	药材
+92624	wan/bi	完毕
+9262426	yan/bian	演变
+9262436	zao/chen	早晨
+92624364	wan/cheng/zao	完成 造成
+926248	yan/chu	演出
+92626	yan/an/wan/zao	早安 晚安 沿岸 延安
+92632	yan/fa	研发
+926326	zao/dao/fan	遭到 造反
+9263426	yao/dian	药店
+92636	ya/men	衙门
+926386	wan/dun	万吨
+9264	wang/yang/zang	仰 汪 洋 臧 王 往 杨 望 网 忘 阳 养 羊 样 亡
+926424	yan/hai	沿海
+92642426	wang/chao	王朝
+92643	yan/ge	严格 沿革
+92643262	wang/da/ma	王大妈
+92643264	wang/fang	王芳
+92643293	wang/da/ye	王大爷
+92644664	wang/gong	王公
+9264482	yang/hua	氧化
+926448264	yang/guang	阳光
+9264486	wang/guo	王国
+9264524	wang/lai	往来
+9264526744	wang/lao/shi	王老师
+926454	wang/ji	忘记
+92645464	yang/jing/wang	杨静 汪静
+9264586	wang/luo	网络
+92646647464	wan/gong/qing	万公顷
+926468744	wang/nv/shi	王女士
+926474264	wang/shang/qiang	王强 网上
+926474926	wang/qi/yao	王琦瑶
+92648264	yan/guang	眼光
+92649264	wang	往往
+926493	wang/ye	网页 王爷
+926494	yang/zi	样子
+92649426	wang/zhan	网站
+926494266464	wang/xiao/ming	王小明
+9264944	yang/zhi	养殖
+92649468	yang/zhou	扬州
+9264968	wang/you	网友
+926498	zang/zu/wang/wu	王五 藏族
+926526	yan/kan	眼看
+926534	yan/lei	眼泪
+92654	yan/li/wan	眼里 万历 严厉
+9265426	yan/jian	眼见
+9265464	yan/jing	眼睛 燕京
+926548	yan/jiu/zao	研究 早就
+92654874364	yan/jiu/sheng	研究生
+926548786	yan/jiu/suo	研究所
+926634	wan/mei	完美
+9266349826	wan/mei/yuan	万美元
+926636	zan/men	咱们
+92668	wan/mu	万亩
+92673	yan/se	颜色
+92674	zao/qi/wan	早期 晚期
+9267426	wan/shan/yan/qian	完善 眼前
+92674264	wan/shang/zao	早上 晚上
+92674264426	zao/shang/hao/wan	早上好 晚上好
+9267436	yan/shen	延伸
+926744	yao/shi/zan/yan	钥匙 要是 暂时 岩石
+9267447894	wan/shi/ru/yi	万事如意
+926746	yao/pin	药品
+9267464	yao/qing	邀请
+9267464326464	wan/ping/fang/mi	万平方米
+9267468	zao/shou	遭受
+926748	yao/qiu	要求
+9267486	yao/shuo	要说
+92678	yao/su/yan	要素 严肃
+9267826	wan/quan	完全
+926784	wan/sui	万岁
+926868	yao/tou	摇头
+926934	yao/wei	姚伟
+92694	zao/yi/yan/xi	早已 演习 万一
+926942	yan/xia	眼下
+926943	yan/zhe	沿着
+92694364	wan/zheng	完整
+926944	yan/zhi	研制
+9269464	zao/xing	造型
+92694664	yan/zhong	严重 眼中
+9269664	yan/yong	沿用
+92696853	yao/zou/le	要走了
+92698	yao/wu/yan/yu	药物 言语 遭遇 延续
+9269826	wan/yuan/yan	万元 演员
+9273324	ya/re/dai	亚热带
+9276	ya/po	压迫
+92868	ya/tou	丫头
+92944	za/zhi	杂志
+929468	ya/zhou	亚洲
+93	ye/ze	也 则 泽 页 叶 业 夜 爷
+934	wei/zei	为 伟 卫 危 蔚 薇 韦 未 位 贼 微 味 围 尾 喂 魏
+93424	wei/bi	未必
+934244	wei/chi	维持
+93426	ye/hao	也好
+93432	wei/da	伟大
+934326	wei/dao/fan	味道 违反
+934424	wei/hai	危害
+93443	wei/he	为何
+93448	wei/hu	维护
+934524	wei/lai	未来
+93453	wei/le	为了
+93454	wei/ji/li	危机 威力
+9345464	wei/jing	魏静
+93458	wei/ju	位居
+9346364	wei/neng	未能
+934726	wei/rao	围绕
+93474264	wei/qiang	围墙
+93474364	wei/sheng	卫生
+9347436478	wei/sheng/su	维生素
+934743663	wei/shen/me	为什么
+9347468	wei/shou	为首
+9347826	wei/ruan	微软
+934886	wei/tuo	委托
+934934	wei	韦伟 微微
+93494	wei/yi	唯一
+9349426	wei/xian/xiao	危险 微笑
+9349426226	wei/xiao/bao	韦小宝
+934943	wei/xie	威胁
+934944	wei/zhi	位置 为止
+934946	wei/xin	微信
+9349464	wei/xing	卫星
+934948	wei/zhu/xiu	为主 维修
+93498	wei/yu	位于
+9349826	wei/yuan	委员
+9349826484	wei/yuan/hui	委员会
+934982694264	wei/yuan/zhang	委员长
+9354	ye/ji/li	业绩 夜里
+935426	ye/jian	夜间
+93546	ye/jin	冶金
+935487447486	ye/jiu/shi/shuo	也就是说
+936	wen/zen	问 文 怎 闻 温 吻
+936326	wen/dao	问道
+93634	zen/di	怎地
+9363464	wen/ding	稳定
+93638	wen/du	温度
+9364	zeng/weng	曾 翁 增
+93643	wen/he	温和
+936432	zeng/da	增大
+9364386	zeng/duo	增多
+936454	zeng/li	曾丽
+9364542	zeng/jia	增加
+9364542944	zeng/jia/zhi	增加值
+93645464	zeng/jing	曾经
+936474264	zeng/qiang	增强
+9364743	zeng/she	增设
+936482	wen/hua	文化
+93648426	zeng/tian	增添
+936494264	zeng/zhang	增长
+9365426	wen/jian	文件
+936549839826	wen/li/xue/yuan	文理学院
+93658	wen/ku	文库
+93663	zen/me	怎么
+93663226	zen/me/ban	怎么办
+93663484744	zen/me/hui/shi	怎么回事
+936639264	zen/me/yang	怎么样
+9366464	wen/ming	文明 闻名
+9366826	wen/nuan	温暖
+936748	wen/shu	文书
+93684	wen/ti	问题
+9369264	zen/yang	怎样
+93694	wen/zi/yi	文字 文艺
+9369426	wen/xian	文献
+93694264	wen/zhang	文章
+93698	wen/wu	文物 文武
+936983	wen/xue	文学
+93736	ze/ren	责任
+9374364	ye/sheng	野生
+9384	ye/ti	液体
+93926	ye/wan	夜晚
+9393	ye	爷爷
+93934	ye/wei	叶伟
+9398	ye/wu/xu	业务 也许
+94	yi/zi/xi	西 一 以 已 自 字 习 仪 伊 奚 希 席 怡 曦 梓 益 羿 艺 訾 郗 子 意 系 亦 喜 紫 义 易 依 浠 细 姊 亿 宜 异 移 衣 洗 戏 袭 吸 役 矣 议
+942	xia/zha	下 霞 辖 夏 吓 查 扎 瞎 炸
+9422	yi/ba	一把
+942226	xia/ban	下班
+94226	yi/ban/xi/bao	一般 细胞 一半
+9422692	xi/ban/ya	西班牙
+94234	xi/bei/yi	西北 以北 一杯
+9423428	xi/bei/bu	西北部
+9423494	yi/bei/zi	一辈子
+94236	zi/ben/yi	资本 一本
+942364	yi/ceng	一层
+94236542	zi/ben/jia	资本家
+9423694894	zi/ben/zhu/yi	资本主义
+9424	zhai/yi/ci/xi	翟 一次 寨 依次 以此 喜爱
+942426	yi/bian/zi/chan	一边 资产 遗产 一遍 以便
+9424264	yi/chang/xia/gang	一场 宜昌 异常 下岗
+9424264744	yi/chang/shi	宜昌市
+94242654354	zi/chan/jie/ji	资产阶级
+9424364	zi/cheng	自成
+94248	yi/chu	一处
+942524	xia/lai	下来
+942526	zha/kan	查看
+94254	xia/ji	夏季 下级
+94254264	xia/jiang	下降
+9425464	xia/ling/jing	夏静 下令
+9426	xiao/xian/zhan/zhao	小 笑 先 县 占 站 找 咸 娴 昭 晓 湛 萧 詹 霄 战 现 线 招 照 显 仙 诏 弦 献 赵 议案 校 西安 鲜 限 斩
+942624264	xian/chang/zhan	现场 战场
+942624364	xian/cheng	县城
+9426248	xiao/chu	消除
+9426286	xian/cun	现存
+942632	xian/fa	宪法
+9426324	xian/dai	现代
+9426324482	xian/dai/hua	现代化
+9426326	zhao/dao	找到
+942633	xian/de/xiao	显得 晓得
+9426334	xiao/fei	消费
+9426334943	xiao/fei/zhe	消费者
+942634	zhan/di	占地
+9426368	zhan/dou	战斗
+942636854	zhan/dou/ji	战斗机
+94264	xiang/zhang	向 想 长 像 张 相 乡 项 掌 象 章 香 响 湘 襄 帐 仗 涨
+9426424	xiang/bi/zhang/ai	相比 障碍 小孩
+9426424364	zhang/cheng	章程
+9426426	xia/mian/xiao/gan	下面 孝感 消耗
+9426426744	xiao/gan/shi	孝感市
+94264286	xiang/cun	乡村
+94264294	zhang/a/yi	张阿姨
+9426432	xiang/fa	想法
+94264326	xiang/dao/fan	想到 相反
+942643264	xiang/dang	相当
+94264326498	xiang/dang/yu	相当于
+942643364	xiang/deng	相等
+9426438	zhang/fu	丈夫
+94264384	xiang/dui	相对
+942644264	xiang/gang	香港
+9426448	xiang/hu	相互
+942644826	xiang/guan	相关
+94264524	xiang/lai	向来
+9426454	xiang/ji/zhang/li	张丽 相继
+942645426	xiang/lian	相连
+942645894364	zhang/ju/zheng	张居正
+9426464	xiang/ni	想你
+942646453	xiang/ni/le	想你了
+94264646	zhang/min	张敏
+9426468	xiang/mu/xian/hou	项目 先后
+94264726	zhang/san	张三
+9426474	xiang/qi/si	想起 相似
+942647426	xiang/qian	向前
+94264744	xiang/shi	像是
+942647468	xiang/shou	享受
+942648	zhao/gu/hu	照顾 招呼
+9426482	xiao/hua	消化
+9426486	xiao/guo/zhan	效果 战国
+942648664	xiang/tong	相同
+94264926	xiang/yao	想要
+942649264	xiang/yang	襄阳
+94264934	zhang/wei	张伟
+9426494	xiang/xi	详细
+9426494264	xiang/zhang	想象 想想 乡长
+94264942674364	zhang/xian/sheng	张先生
+94264943	xiang/zhe	想着
+942649436	xiang/zhen	乡镇
+9426494364	xiang/zheng	象征
+94264946	xiang/xin	相信
+942649464	xiang/ying	相应
+942649474364	zhang/yi/sheng	张医生
+9426496	zhang/wo	掌握
+94264968	xiang/you	享有
+942649854	zhang/wu/ji	张无忌
+9426524	zhan/kai	展开
+9426526	zhan/lan	展览
+9426534	zhao/lei	赵磊
+942654	xian/ji/zhan	县级 战机
+94265426	xiao/lian	笑脸
+9426543	xiao/jie	小姐
+9426546	xian/jin	现金 先进
+94265464	zhan/ling	占领
+9426548	zhao/liu	赵六
+94265664	xiao/long	小龙
+942658	xiao/lv/xian/lu	效率 线路 占据
+9426583	zhan/lve	战略
+9426624	xiao/mai	小麦
+942664	zi/cong	自从
+9426643	xiao/mie	消灭
+9426646	zhao/min	赵敏
+94266464	xiao/ming/xian/ning	校名 咸宁 鲜明
+94266464744	xian/ning/shi	咸宁市
+9426726	xian/ran	显然
+9426736	xiao/ren	小人
+94267426	zhao/pian/xian/qian	照片 先前
+942674364	xian/sheng/zhao/zhan	先生 招生 战胜
+9426744	xiao/shi/xian/zhan	小时 显示 现实 战士 消失 县市 展示
+9426746	zhao/pin	招聘
+94267468	xiao/shou	销售
+9426748	zhan/shu/zhao	战术 诏书
+94267486	xiao/shuo	小说
+94267664	xiao/rong	笑容
+942678	xian/ru	陷入
+9426826	xian/tao	仙桃
+9426826744	xian/tao/shi	仙桃市
+9426924	xian/zai	现在
+9426934	xian/wei/xiao	萧伟 纤维 县委
+942694	xiao/xi/zi/zhan	消息 小子 战役 效益
+9426942633	xiao/de	小小的
+942694264	xian/xiang/xiao/zhang	现象 校长 县长
+942694364	zhan/zheng	战争
+9426944	xian/zhi	限制
+9426946	xiao/xin	小心
+94269464	xiao/ying/xing/xian	效应 小型 现行
+9426948	xian/zhu	显著
+9426968	xian/you/zhan	现有 占有
+942698	xiao/zu	小组
+94269826	xiao/yuan	校园
+9426983	xiao/xue/xian	小学 鲜血
+94278	xia/qu	下去 辖区
+9428	xi/bu/yi	西部 一步 一部
+9428336	yi/bu/fen	一部分
+9428426	xia/tian	夏天
+942968	xia/you	下游
+94298	xia/wu/yu	下雨 下午
+942983	xia/xue	下雪
+94298426	xia/wu/hao	下午好
+943	zhe/xie	这 着 者 些 写 解 折 斜 歇 谢
+9432	yi/da/fa	一大 依法
+943226	zhe/ban	这般
+94324	zhe/ci/yi/dai	这次 一带 一代
+94324264	zhe/chang	这场
+943254	yi/da/li	意大利
+94326	yi/dan/dao/fan	一旦 一道 一番 一刀
+943264	xi/fang/yi	西方 一方
+9432646426	yi/fang/mian	一方面
+943324	xie/dai	携带
+9433264	xie/fang	解放
+9433264586	xie/fang/jun	解放军
+94332646426	zhe/fang/mian	这方面
+943326478	xie/fang/qu	解放区
+943336	zhe/fen	这份
+9433464	xie/ding	协定
+94336	yi/fen	一份
+943364	yi/feng	一封
+94337	zhe/er	这儿
+943426	yi/dian	一点
+94343	zhe/ge	这个
+943464	yi/ding	一定
+943482	zhe/hua	这话
+943484	xie/hui	协会
+94354	zhe/li	这里
+9435426	zhe/jian	这件
+94354264	zhe/jiang	浙江
+943583	xie/jue	解决
+9436	zhen	珍 甄 贞 真 镇 阵 震 针 朕
+9436242	zhen/cha	侦察
+94363	zhe/me	这么
+943633	zhen/de	真的
+943634	zhen/di	阵地
+94363826	zhen/duan	诊断
+9436384	zhen/dui	针对
+94364	zheng	正 郑 争 证 政 怔 睁 征
+9436423	zheng/ce	政策
+9436424264	zheng/chang	正常
+943643264	zheng/dang	政党 正当
+9436438	zheng/fu	政府 征服
+94364386	zheng/duo/dun	争夺 整顿
+94364426	zheng/hao	正好
+9436443	zheng/ge	整个
+9436454	zheng/li/ji	整理 征集
+9436458	zheng/ju	证据
+94364586	zheng/lun	争论
+94364636	zheng/men	正门
+943646426	zheng/mian	正面
+943646464	zheng/ming	证明
+9436474264	zheng/qiang	郑强
+94364744	zheng/shi	正是 正式 证实
+94364748	zheng/shu	证书
+9436478	zheng/qu	争取
+943647826	zheng/quan	政权 证券
+94364783	zheng/que	正确
+9436484	zheng/ti/zhen/gui	政体 整体 珍贵
+94364924	zheng/zai	正在
+94364926	zheng/yao	正要
+943649264636	zheng/yang/men	正阳门
+94364934	zheng/wei	郑伟
+94364936	zheng/wen	正文
+9436494	zheng/yi	正义
+94364942	zheng/zha	挣扎
+94364943	zheng/xie	政协
+94364944	zheng/zhi	政治
+9436494428	zheng/zhi/bu	政治部
+94364944542	zheng/zhi/jia	政治家
+9436494664	zheng/zhong	正中
+94364948264	zheng/zhuang	症状
+9436498	zheng/wu	政务
+943654	zhen/li	真理
+943664	yi/dong/zi	移动 自动
+9436744	zhen/shi	真是 真实
+943692	zhen/ya	镇压
+943694	zhen/xi	珍稀
+943694364	zhen/zheng	真正
+94374264	xie/shang	协商
+943744	zhe/shi/xie	这时 解释
+943744468	zhe/shi/hou	这时候
+9438	yi/fu/du/xi	媳妇 衣服 一度 一副 一幅
+943826	yi/duan	一段
+94384	yi/dui	一对
+9438426	xie/tiao/zhe/tian	协调 这天
+94386	yi/dun	一顿
+9439264	zhe/yang	这样
+943934	zhe/wei/xie	谢伟 这位
+94394	xie/yi	协议
+94394264	zhe/xiang	这项
+943943	zhe/xie	谢谢 这些
+94394364	xie/ni	谢谢你
+94394664	zhe/zhong	这种
+943948	xie/zhu	协助
+943983	zhe/xue	哲学
+943986	xie/zuo	写作
+944	zhi	之 只 至 枝 直 知 指 制 置 治 职 质 值 支 纸 志 致 智 止 旨 掷 执
+944234	zhi/bei	植被
+94424	zhi/ci	至此
+9442426	zhi/biao	指标
+94424364	zhi/cheng	制成 支撑
+944244	zhi/chi	支持
+944248	zhi/chu	指出 支出
+94426	zhi/bo/an/xi	直播 治安 西汉
+94428486	zhi/bu/guo	只不过
+9443	yi/ge/zi	一个 资格
+944326	zhi/dao	知道 指导
+9443264	zhi/fang	脂肪
+94432653	zhi/dao/le	知道了
+94433	zhi/de	值得 只得
+944343	yi/ge	一个个
+9443464	zhi/ding	制定 指定 制订
+94436	yi/gen	一根
+94438	zhi/du/fu	制度 支付
+94438226	zhi/fu/bao	支付宝
+94438826	yi/he/tuan	义和团
+9443983	yi/ge/yue	一个月
+944426	zhi/hao	只好
+9444664	zhi/gong	职工
+944468	zhi/hou	之后
+944484	zhi/hui	指挥 智慧
+94448428	zhi/hui/bu	指挥部
+944534	zhi/lei	之类
+94454	zhi/li/ji	治理 之际
+9445426	zhi/jian/liao	之间 只见 治疗
+94454264	zhi/liang	质量
+944543	zhi/jie	直接
+944546	zhi/jin	至今
+9445464	zhi/jing	直径
+944548	zhi/liu	支流
+944634	zhi/nei	之内
+9446364	zhi/neng	只能 职能
+94464634	zhi/min/di	殖民地
+9446464	zhi/ming	知名
+94468	yi/hou	以后
+94472	zhi/pa	只怕
+944734	zhi/pei	支配
+94474	zhi/si	职司
+9447426	zhi/qian/shao	之前 至少
+94474264	zhi/shang	之上
+9447436454	zhi/sheng/ji	直升机
+944744	zhi/shi	知识 只是 指示 致使
+94474433694	zhi/shi/fen/zi	知识分子
+944746	zhi/pin	制品
+944748	zhi/shu	指数
+9447826	zhi/quan	职权
+94478694	zhi/suo/yi	之所以
+9448	yi/gu	一股
+944826	xi/huan/guan	喜欢 习惯
+94482664	xi/huan/ni	喜欢你
+94484	yi/hui	议会 一会 一回
+9448437	yi/hui/er	一会儿
+944924	zhi/wai	之外
+944926	zhi/yao/zao	只要 制造
+94493	zhi/ye/ze	职业 职责
+944934	zhi/wei	职位
+94494	zhi/yi	之一
+944942	zhi/xia	之下
+944942744	zhi/xia/shi	直辖市
+944943	zhi/zhe	指着
+94494364	zhi/zheng	执政
+944944	zhi	直至
+9449464	zhi/xing	执行
+94494664	zhi/zhong	之中
+944948	zhi/zhu	支柱
+944968	zhi/you	只有
+94498	zhi/wu/yu/xu	植物 至于 职务 秩序
+9449826	zhi/yuan	志愿 支援
+944983	zhi/yue	制约
+944986	zhi/zuo	制作
+9452	xi/la	希腊
+94524	yi/lai	以来 依赖
+945253	yi/la/ke	伊拉克
+94526	yi/kao	依靠
+945264	yi/lang	伊朗
+9453	yi/ke	一颗
+94534	yi/lei	一类
+9454	zi/ji/yi/xi	自己 以及 一级 袭击
+94542	yi/jia	一家
+945426	yi/jian/zi/liao	意见 资料 一件 医疗
+94543	xi/lie/jie	系列 细节
+9454326464	yi/li/fang/mi	亿立方米
+94546	zi/jin/xi	资金 西晋
+9454624364	zi/jin/cheng	紫禁城
+945464	yi/jing	已经
+94548	yi/jiu/liu	依旧 一流
+94568	yi/kou	一口
+9456874	yi/kou/qi	一口气
+9458	yi/ju/lu/xi	一句 依据 一路 戏剧 一律
+945824	yi/kuai	一块
+94583	zi/jue	自觉
+94586	yi/lun/jun/xi	议论 义军 细菌
+9458746426	yi/lu/ping/an	一路平安
+946	xin/yin	新 因 心 尹 欣 殷 辛 馨 信 银 引 印 饮 音 阴
+94624	yin/ci	因此
+94626	xi/nan/yi	西南 以南
+9462628	xi/nan/bu	西南部
+94632	yin/fa	引发
+946326	yin/dao	引导
+94634	zi/mei	姊妹
+946349826	yi/mei/yuan	亿美元
+94636	yi/men	一门
+94637	yin/er	因而
+94638	yin/du	印度
+9464	ying/xing	应 行 幸 滢 莺 邢 颖 性 型 形 英 姓 营 硬 迎 星 兴 醒 赢 影
+946424364	xing/cheng	形成
+946424436464	xin/hai/ge/ming	辛亥革命
+946426	yi/nian/mian/xin	一年 一面 信号
+94642628426	xin/hao/bu	信号不好
+9464264	yin/hang	银行
+946426452	yin/hang/ka	银行卡
+946428	xing/bu	刑部
+94643264	ying/dang	应当
+9464336	xing/fen	兴奋
+94643664	xing/dong	行动
+946437	ying/er	婴儿
+946438	xing/fu/ying	幸福 应付
+9464424	ying/gai	应该
+946443	xing/ge	性格
+9464486	ying/guo	英国
+94645426	xing/jian	兴建
+9464543	ying/jie	迎接
+94646364	xing/neng	性能
+946464	yi/ming	一名
+94646464	xing/ming	性命 姓名
+946474	xing/qi	兴起 星期
+94647426	ying/pian	影片
+946474364	xing/sheng	行省
+9464744	xing/shi	形式 行使 形势 行事
+946478	xing/qu	兴趣
+9464824	xing/tai	形态
+946482743	xin/hua/she	新华社
+9464926	ying/zao	营造
+94649264	ying/yang	营养
+9464934	xing/wei	行为
+9464936	ying/wen	英文
+94649426	ying/xiao	营销
+946494264	ying/xiang/xing	影响 形象
+9464943	xing/zhe	行者
+946494364	xing/zheng	行政
+94649436478	xing/zheng/qu	行政区
+94649436478482	xing/zheng/qu/hua	行政区划
+9464943647898	xing/zheng/qu/yu	行政区域
+9464944	xing/zhi	性质
+946494664	ying/xiong	英雄
+9464948264	xing/zhuang	形状
+94649664	ying/yong	应用 英勇
+946498	ying/yu	英语
+94654	xin/li	心里 心理
+94654264	xin/jiang	新疆
+946542694736	xin/lian/xi/ren	新联系人
+94654276	xin/jia/po	新加坡
+946546	yin/jin	引进
+9465464	xin/ling	心灵
+94654983	xin/li/xue	心理学
+9465853	xin/ku/le	辛苦了
+94664	zhong/xiong	中 种 仲 熊 重 众 钟 兄 雄 终 胸 忠
+9466426582453	xin/nian/kuai/le	新年快乐
+9466428	zhong/bu	中部
+9466432	zhong/da	重大
+946643264	zhong/fang	中纺 中方
+946643364	zhong/deng	中等
+9466434	xiong/di	兄弟
+946643426	zhong/dian	重点
+9466438	zhong/du	中毒
+94664386	zhong/duo	众多
+946644664	zhong/gong	中共
+946644664946649264	zhong/gong/yang	中共中央
+94664482	zhong/hua	中华
+94664482636	zhong/hua/men	中华门
+9466448264698	zhong/hua/min/zu	中华民族
+94664486	zhong/guo	中国
+94664486384	zhong/guo/dui	中国队
+94664534	zhong/lei	种类
+946645426	zhong/jian	中间
+9466454264	zhong/liang	重量
+94664548	zhong/liu/jiu	肿瘤 终究
+94664568	xiong/kou	胸口
+9466468	xiong/nu	匈奴
+94664736	zhong/ren	众人
+9466474	zhong/qi	中期
+9466474264	zhong/shang	重伤
+946647436	zhong/shen	终身
+94664744	zhong/shi	重视
+94664924	zhong/wai	中外
+94664926	zhong/yao	重要
+946649264	zhong/yang	中央
+9466493	zhong/ye	中叶
+94664934	zhong/wei	钟伟
+94664936	zhong/wen	中文
+9466494	zhong/zi	种子
+94664944	zhong/zhi	种植
+94664946	zhong/xin	中心
+9466494664	zhong	种种
+9466498	zhong/yu/wu	中午 终于
+946649826	zhong/yuan	中原
+94664983	zhong/xue	中学
+946668	yin/mou	阴谋
+946736	xin/ren	信任
+94674	yin/qi/xin/si	引起 心思 寻思
+94674264	xin/shang	欣赏
+94674364	xin/sheng	新生
+946744	yin/shi	饮食
+946746	xin/qin	辛勤
+9467464	xin/qing	心情
+94678	yin/su	因素
+9468	zhou/zi/nv	州 周 洲 子女
+946824	xin/tai	心态
+94682426	zhou/bian	周边
+9468268664	zhou/bo/tong	周伯通
+946836524	zhou/en/lai	周恩来
+9468426	yin/tian	阴天
+9468543	zhou/jie	周杰
+94686426	zhou/nian	周年
+946868	xin/tou	心头
+946874	zhou/qi	周期
+9468826	zhou/tao	周涛
+9468934	zhou/wei	周围
+946894264	zhou/zhang	州长
+9469264	xin/yang/zang	信仰 心脏
+946934	yin/wei	因为
+946936	xin/wen	新闻
+94694	xin/xi/yin/zi	信息 银子
+9469426	xin/xian	新鲜
+94694264	xin/xiang/yin	心想 印象
+9469426474424364	xin/xiang/shi/cheng	心想事成
+94694482	xin/xi/hua	信息化
+946946	xin	信心
+9469464	xin/xing	新型
+94694664	xin/zhong	心中
+9469664	yin/yong/xin	引用 信用
+94698	yin/yu	银鱼
+946983	yin/yue	音乐
+94724	yi/pai	一派
+94726	zi/ran/yi	自然 依然 已然
+94726949826	zi/ran/yuan	自然资源
+9473543	yi/se/lie	以色列
+9474	yi/qi/si/pi	一起 意思 一批 一齐 一日 仪器 昔日
+9474244326	yi/qi/chi/fan	一起吃饭
+947426	yi/qian/pian	以前 一片
+9474264	yi/shang	以上
+94743	yi/qie	一切
+947436	zi/shen/yi	自身 一身
+9474364	yi/sheng/xi	医生 一声 一生 牺牲
+94744	yi/shi	一时 意识 仪式 议事
+94745265426	yi/si/lan/jiao	伊斯兰教
+947468	xi/shou/yi	吸收 一手
+94748	yi/shu	艺术
+94748264	yi/shuang	一双
+9478	xi/qu	戏曲
+94786	yi/qun	一群
+948	zhu/xiu	住 祝 秀 竺 主 朱 驻 诸 著 修 绣 竹 猪 注 珠 休 煮 筑 助
+9482	zhua	抓
+94823	zhu/ce	注册
+94824264	zhu/chang	主场
+948244	zhu/chi	主持
+948244736	zhu/chi/ren	主持人
+94826	zhuan/yi/tao	转 专 一套
+948262426	zhuan/bian	转变
+948264	zhuang	庄 装 状 撞
+948264234	zhuang/bei	装备
+94826454	zhuang/li	壮丽
+948264542	zhuang/jia	装甲
+94826458264	zhuang/kuang	状况
+948264744	zhuang/shi	装饰
+94826482	zhuan/hua	转化
+948264824	zhuang/tai	状态
+948264826	zhuan/huan	转换
+94826486	zhuan/guo	转过
+948264926	zhuang/yan	庄严
+948264944	zhuang/zhi	装置
+94826542	zhuan/jia	专家
+94826636	zhuan/men	专门
+948267264	zhuan/rang	转让
+948267436	zhuan/shen	转身
+9482684	zhuan/ti	专题
+94826868	zhuan/tou	转头
+9482693	zhuan/ye	专业
+9482694	zhuan/yi	转移
+9482694264	zhuan/xiang	转向
+94828	zhu/bu	逐步
+9482948	zhua/zhu	抓住
+948326	zhu/dao	主导
+9483264	zhu/fang	住房
+94834	zhu/di	驻地
+9483664	zhu/dong	主动
+9484	zhui/yi/ti	追 一体
+948424	xiu/gai	修改
+948426	yi/tiao/tian	一条 一天
+9484748	zhui/qiu	追求
+9484826	zhu/guan	主管
+94854	zhu/li	主力 助理
+9485426	zhu/jian/xiu	逐渐 修建
+948586	zhu/jun	朱军
+9486	zhun/zhuo	卓 准 捉
+9486234	zhun/bei	准备
+9486464	zhu/ming	著名
+948664	xi/tong	系统
+948674264	zhuo/shang	桌上
+9486783	zhun/que	准确
+94868	yi/tou	一头
+948694	zhuo/zi	桌子
+948736	zhu/ren	主任 主人
+94878	zhu/ru	注入
+9487826	zhu/quan	主权
+94884	zhu/ti	主体 主题
+948926	zhu/yao	主要
+94894	zhu/xi/yi/xiu	注意 主席 休息 主意 主义
+94894264	zhu/zhang	主张
+94894267826	zhu/yi/an/quan	注意安全
+94894664	zhu/zhong	注重
+94894743684	zhu/yi/shen/ti	注意身体
+948948826	zhu/xi/tuan	主席团
+948982694264	zhu/yuan/zhang	朱元璋
+948986	zhu/zuo	著作
+94924	yi/wai	以外 意外
+94926	yi/yan/yao	一眼 医药
+949264	yi/yang/xi/wang	一样 希望 西藏 以往
+9493	yi/ye	一页 一夜
+94934	yi/wei	一位 以为
+94934943	yi/wei/zhe	意味着
+9494	yi/zi/xi	意义 仔细 一一 椅子
+94942	yi/xia	一下 以下
+949426	yi/zhao/xian/xiao	依照 一招 一线 一小
+9494264	yi/zhang/xiang	一张 一项 一向
+9494294	yi/xia/zi	一下子
+94943	yi/xie	一些
+949436	yi/zhen	一阵
+94944	yi/zhi/zi	一直 一只 遗址 一致 一支 自治 意志 抑制 以致 以至
+9494478	zi/zhi/qu	自治区
+949449426	zi/zhi/xian	自治县
+949449468	zi/zhi/zhou	自治州
+9494543	yi/xi/lie	一系列
+94946	xi/yin/zi/xin	吸引 自信
+949464	zi/xing/yi	自行 一行
+9494664	yi/zhong	一种 一中
+949468	xi/zhou	西周
+94948	zi/zhu	自主 资助
+9496	zi/wo	自我
+94968	zi/you/yi	自由 已有
+9498	yi/wu/xi/yu	义务 西域
+949826	zi/yuan/yi	医院 资源 亿元 议员
+94983	yi/xue	医学
+94986	yi/zuo/zi/xun	一座 咨询
+96	wo	我 沃 握 窝
+962464	wo/ai/ni	我爱你
+962487853	wo/chu/qu/le	我出去了
+9632653	wo/dao/le	我到了
+9632654253	wo/dao/jia/le	我到家了
+96436426	wo/hen/hao	我很好
+9648452453	wo/hui/lai/le	我回来了
+96486	wo/guo	我国
+96586	wo/jun	我军
+966274264486524	wo/ma/shang/guo	我马上过来
+96636	wo/men	我们
+9664	yong/zong	用 总 勇 咏 雍 纵 宗 拥 涌
+9664224	zong/cai	总裁
+9664242654264	zong/chan/liang	总产量
+96642426944	zong/chan/zhi	总产值
+966428	zong/bu	总部
+96643	zong/e	总额
+966438	zong/du	总督
+9664426	yong/gan	勇敢
+966443	zong/he	综合
+9664439464	zong/he/xing	综合性
+966448	yong/hu	用户
+9664524	yong/lai	用来
+966453	yong/le	永乐
+966454	zong/li/yong	总理 用力
+96645426	zong/jiao	宗教
+966454264	zong/liang	总量
+9664543	zong/jie	总结
+9664546454	zong/jing/li	总经理
+9664642654	zong/mian/ji	总面积
+9664736	yong/ren	用人
+9664736568	zong/ren/kou	总人口
+966474	yong/qi	勇气
+9664744	zong/shi	总是
+9664745464	zong/si/ling	总司令
+9664748	zong/shu	总数
+966484	zong/ti	总体
+96648664	zong/tong	总统
+966488	yong/tu	用途
+966494	yong/yi	用以
+96649426	yong/xian	涌现
+9664944	zong/zhi	总之 宗旨
+9664968	yong/you	拥有
+966498	yong/yu	用于
+96649826	yong/yuan	永远
+9664986	yong/zuo	用作
+968	you/zou	有 又 由 走 邹 右 游 油 奏 尤
+96824	you/ci	由此
+96824364	you/cheng	又称
+968248	zou/chu	走出
+9683426	you/dian	有点 优点
+968426	you/hao	友好
+9684826	you/guan	有关
+96853	you/ke	游客
+96854	you/li/ji	有力 有机 有利
+96854264	you/liang	优良
+968546	zou/jin	走进
+968548	you/jiu	悠久
+9685498	you/li/yu	有利于
+968566462	you/kong/ma	有空吗
+968634968	you/mei	有没有
+9686464	you/ming	又名 有名
+968736	you/ren	有人
+96874	you/qi	尤其
+96874264	zou/shang	走上
+968744	you/shi	有时 优势
+9687445426	you/shi/jian	有时间
+96874454265858	you/shi/jian/ju	有时间聚聚
+9687468	you/shou	右手
+96878	you/qu/ru	有趣 犹如
+9687826	you/quan	有权
+968786	you/suo	有所
+96894	you/xi/yi	游戏 友谊 有益 有意
+9689426	you/xiao/xian	有效 有限
+96894264	zou/xiang	走向
+9689426466474	you/xian/gong/si	有限公司
+968943	you/xie/zhe	有些 有着
+968944	you/zhi	优质
+9689464	you/xing	游行
+968948	you/xiu	优秀
+96894898	you/zhu/yu	有助于
+96898	you/yu	由于
+96924542	wo/zai/jia	我在家
+969245874264	wo/zai/lu/shang	我在路上
+96942646453	wo/xiang/ni/le	我想你了
+98	yu/wu/zu/xu	与 于 无 乌 伍 俞 喻 宇 巫 庾 於 毋 毓 祖 禹 羽 育 胥 虞 邬 郁 鱼 五 足 需 须 物 余 吴 欲 武 族 玉 御 组 语 雨 卒 虚 遇 吾 许 屋 舞 愈 徐 租
+9823	yu/ce	预测
+9824	wu/bi	无比
+9824264	wu/chang	武昌
+982426478	wu/chang/qu	武昌区
+98242654354	wu/chan/jie/ji	无产阶级
+9824364	zu/cheng	组成
+982436428336	zu/cheng/bu/fen	组成部分
+98248664744	yu/ci/tong/shi	与此同时
+9826	yuan/xuan/zuan	元 园 媛 宣 瑗 苑 轩 原 远 选 院 愿 员 垸 源 圆 袁 钻 璇 缘
+982622	xuan/ba	选拔
+9826236	yuan/ben	原本
+982624364944	yuan/cheng/zhi	袁承志
+9826248	xuan/chu/yuan	选出 远处
+982624826	xuan/chuan	宣传
+982628	xuan/bu	宣布
+98263238	yuan/da/du	元大都
+9826324	yuan/dai	元代
+9826426	xuan/gao	宣告
+9826482	xuan/gua	悬挂
+9826524	yuan/lai	原来
+982654	yuan/li	袁丽 原理
+98265426	yuan/liao	原料
+9826546	yuan/lin	园林
+982658	xuan/ju	选举
+98266426	yuan/nian	元年
+9826646	xuan/min	选民
+98266464	yuan/ming	原名
+9826744	yuan/shi	原始 院士
+9826744524	yuan/shi/kai	袁世凯
+98267468	xuan/shou	选手
+982678	yuan/su	元素
+9826926	xuan/yan	宣言
+98269264	yuan/wang	愿望
+982693	xuan/ze/yuan	选择 原则
+982694	yuan/yi/zi	愿意 原子 院子
+98269426	yuan/xiao	院校
+982694264	yuan/zhang	院长
+9826946	yuan/yin	原因
+982694664	yuan/zhong	原种
+9826948	yuan/zhu	援助
+982694826	xuan/zhuan	旋转
+9826968	yuan/you	原有
+98269826	yuan	远远
+9828	wu/bu	无不
+983	yue/xue	月 约 悦 薛 学 越 曰 血 雪 乐 穴 跃
+9832	wu/fa	无法
+98324	wu/dai	五代
+98326	yu/dao/wu	遇到 舞蹈
+983264	yu/fang	预防
+9832647426	wu/dang/shan	武当山
+983326	xue/dao	穴道
+983336	yue/fen	月份
+98338	yue/du	阅读
+983464	wu/ding	屋顶
+9834826	xue/guan	血管
+983484	xue/hui	学会
+983524983	yue/lai	越来越
+98353	xue/ke	学科
+98354	xue/li	学历
+983626	yue/nan	越南
+983724	xue/pai	学派
+98374364	xue/sheng	学生
+983744	yue/shi	越是
+983748	xue/shu	学术
+9837486	xue/shuo	学说
+9838	yu/du	鱼肚
+98386	xu/duo	许多
+98393	xue/ye	血液
+983934	xue/wei	学位
+98394	xue/xi	学习
+9839426	xue/xiao	学校
+983943	xue/zhe	学者
+9839826	xue/yuan	学院
+984	zui	最 嘴 罪
+984248	zui/chu	最初
+98426	wu/han	武汉
+98426744	wu/han/shi	武汉市
+9843	zu/he/wu/ge	组合 五个
+98432	zui/da	最大
+98434	zui/di	最低
+984426	zui/gao	最高
+984468	zui/hou	最后
+98454	zui/li	嘴里
+984542	zui/jia	最佳
+984546	zui/jin	最近
+98454642662	zui/jin/hao/ma	最近好吗
+984664	wu/gong	武功
+98468	zu/gou	足够
+98486	zu/guo	祖国
+984926	zui/zao	最早
+984934	zui/wei	最为
+9849426	zui/xiao	最小
+984946	zui/xin	最新
+98494664	zui/zhong	最终
+9853	yu/le	娱乐
+98534	yu/lei	鱼类
+9854	yu/ji/wu/li	预计 物理 屋里 无力 武力
+985426	zu/jian	组建
+98546	wu/lin	武林
+985464	wu/jing/xu/yu	于静 吴静 许静
+98586	wu/lun/yu	无论 舆论
+985867843	wu/lun/ru/he	无论如何
+986	zuo/yun/xun/zun	做 作 筠 芸 荀 韵 坐 左 座 云 员 运 讯 寻 尊
+98624	wu/nai	无奈
+986243	zuo/che	坐车
+986248	zuo/chu	作出 做出
+98632	zuo/fa	做法
+986326	zuo/dao/fan	做饭 做到
+9863364	zuo/feng	作风
+98636	wu/men	午门
+9863664	yun/dong	运动
+98636649826	yun/dong/yuan	运动员
+98638	xun/fu	巡抚
+9864	yu/mi	玉米
+986426	wu/nian/zuo/hao	五年 做好 鱼苗
+98646	wu/min	吴敏
+986464	xu/ming	徐明
+9864664	yun/gong	员工
+9864826	xun/huan	循环
+9864986	xu/mi/zuo	须弥座
+986542	zuo/jia	作家
+9865426	xun/lian	训练
+986626	yun/nan	云南
+98674	zuo/ri	昨日
+986746	zuo/pin	作品
+9867468	zuo/shou/zun	左手 遵守
+986748	yun/shu/xun/qiu	运输 寻求
+98678	xun/su	迅速
+9868426	zuo/tian	昨天
+986924	zuo/zai	坐在
+986926	zun/yan	尊严
+9869264	yun/yang	郧阳
+98693	zuo/ye	作业
+986934	zuo/wei	作为
+986936	xun/wen	询问
+986942	zuo/xia	坐下
+9869426	zuo/zhan/xun/zhao	作战 寻找
+986943	zuo/zhe	作者
+9869464	yun/xing	运行
+98694664	zun/zhong	尊重
+9869664	zuo/yong/yun	作用 运用
+986968	zuo/you	左右
+98698	yun/xu/zuo/wu	允许 作物
+98726	wu/ran	污染
+98726484	wu/san/gui	吴三桂
+98736	wu/ren	无人
+9874	wu/qi/yu	武器 与其 预期
+98744	yu/shi/wu	于是 武士 玉石
+98746	wu/pin	物品
+98748	xu/qiu/wu/shu	需求 无数 足球 叙述
+987826	yu/suan	预算
+98824	wu/tai	舞台
+9884	wu/ti	物体
+98926	xu/yao/yu/yan	需要 语言
+9893	yu/ye	渔业
+98934	yu/wei	余伟 誉为
+9894	yu/yi/wu/zi	予以 五一 物资 无疑 屋子
+989426	wu/xian/zu	无限 祖先
+98944	zu/zhi/wu	组织 物质 阻止
+9894664	yu/zhong	鱼种
+989468	yu/zhou	宇宙
+98948264	wu/zhuang	武装
+989482645454264	wu/zhuang/li/liang	武装力量
+98983	wu/yue	五月
