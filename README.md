@@ -11,7 +11,7 @@
 - 本改版版本：**1.0**（`versionCode 10`）
 - 适配设备：**仅 TCL T508N**（Android 13，320×480）
 - 许可证：**GNU GPL v3.0**，见 [`LICENSE`](LICENSE) 与 [`NOTICE`](NOTICE)
-- 当前发布包：`fakelauncher-T508N-v1.0.apk`，**7,253,799 字节**，SHA-256 `09A1AFE758F63DCBBB8B5B901C5C66A717777AC4C3CB56F4EB484D17AED1E252`（Android 默认调试证书签名，不是正式发布签名）
+- 当前发布包：`fakelauncher-T508N-v1.0.apk`，**7,253,885 字节**，SHA-256 `F4838118F174A68E014A7603E4CF18951E6363C8673EB13FA7B22CAED07EB4AB`（使用本地 testkey 签名，证书 SHA-256 `a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc`，与之前本地 testkey 测试包同签名，可直接覆盖更新；不是正式发布签名）
 
 > [!WARNING]
 > 仅用于个人设备上的 UI 仿真与功能机手感测试。不要在主力智能手机上尝试：界面接管后可能没有实体按键无法退出，风险自负。
@@ -166,16 +166,17 @@
 ./gradlew :app:assembleRelease
 ```
 
-产物：`app/build/outputs/apk/release/app-release.apk`（Release 构建包，不带 Debug 标记；当前发布包使用 Android 默认调试证书签名，不是正式发布签名）。
+产物：`app/build/outputs/apk/release/app-release.apk`（Release 构建包，不带 Debug 标记；直接构建且没有自定义签名时使用 Android 默认调试证书签名，不是正式发布签名；当前 GitHub Release 附件由维护者本地 testkey 签名，以便覆盖本地历史测试包）。
 
 - 仓库不包含签名密钥与 `keystore.properties`；没有自定义签名时，Release 构建使用 Android 默认调试证书签名，但构建类型是 `release`、不是 `DEBUGGABLE` 调试包。
+- 当前 Release 附件使用维护者本地 `testkey` 签名（证书 SHA-256 `a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc`）；该 keystore 不在仓库中，源码直接构建无自定义签名时生成的 APK 与 Release 附件签名不同。
 - 如需正式发布签名，在本地放置 `keystore.properties`（`.gitignore` 已忽略），格式与上游原工程一致；使用正式证书重新签名并重新上传后会改变 APK 签名与 SHA-256。
 - GitHub Actions 监听 `main` 分支，推送/PR 会自动构建并上传 `app-release` artifact。
 - 继续开发或接手维护请看 [`开发说明.md`](开发说明.md)（源码地图、核心实现、常见改动步骤与开发约定）。
 
 ## 安装与使用
 
-1. 安装 APK（与上游同包名 `com.wtbruh.fakelauncher`，如已安装上游版本或其他签名证书的旧测试包需先卸载）。
+1. 安装 APK（与上游同包名 `com.wtbruh.fakelauncher`；本 Release 附件与之前本地 testkey 测试包同签名，可直接覆盖更新；如已安装上游版本或其他签名证书的旧包，需先卸载）。
 2. 按上游说明授予权限并在按键映射软件中绑定启动 `com.wtbruh.fakelauncher.SplashActivity`；完整配置见 [`docs/README-ZH.md`](docs/README-ZH.md)（上游原版说明）。
 3. 进入伪装界面后：长按 `*` 解锁；主屏红键锁屏；子页红键回主屏；长按 `#` 锁屏；数字键进拨号。
 4. 需要调整系统级行为时，打开 `FakeL 设置 → 功能开关` 逐项开关。
