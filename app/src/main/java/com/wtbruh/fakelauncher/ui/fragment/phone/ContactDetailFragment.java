@@ -157,9 +157,7 @@ public class ContactDetailFragment extends BaseFragment {
     }
 
     private void confirmDelete() {
-        UIHelper.showDoubleConfirmDialog(requireContext(),
-                "确认删除？", "确认删除？",
-                () -> {
+        UIHelper.showDeleteConfirmDialog(requireContext(), () -> {
                     int rows = 0;
                     try {
                         rows = requireContext().getContentResolver().delete(

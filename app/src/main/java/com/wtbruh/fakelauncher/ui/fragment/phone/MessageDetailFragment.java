@@ -280,9 +280,7 @@ public class MessageDetailFragment extends BaseFragment {
             UIHelper.showCustomDialog(requireContext(), "仅剩一条，请删除整个会话", null, 1500);
             return;
         }
-        UIHelper.showDoubleConfirmDialog(requireContext(),
-                "确认删除？", "确认删除？",
-                () -> {
+        UIHelper.showDeleteConfirmDialog(requireContext(), () -> {
             int rows = 0;
             try {
                 rows = MessageFragment.deleteAny(requireContext(), "_id = ?",
@@ -297,9 +295,7 @@ public class MessageDetailFragment extends BaseFragment {
     }
 
     private void confirmDeleteThread() {
-        UIHelper.showDoubleConfirmDialog(requireContext(),
-                "确认删除？", "确认删除？",
-                () -> {
+        UIHelper.showDeleteConfirmDialog(requireContext(), () -> {
                     int rows = 0;
                     try {
                         rows = MessageFragment.deleteAny(requireContext(), "thread_id = ?",

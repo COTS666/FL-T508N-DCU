@@ -17,9 +17,10 @@ import com.wtbruh.fakelauncher.utils.UIHelper;
 
 /**
  * 新建/编辑联系人（按 HTML 原型）：单页表单，姓名 + 号码两个字段；
- * 文字输入时方向键归输入法（拼音上下翻页、符号页移动高亮、中键确认），不再移动光标或切字段；
+ * 输入法面板调起时方向键归输入法（拼音上下翻页、符号页移动高亮、中键确认）；
+ * 输入法面板收起时上下键在姓名与号码两个字段间移动；
  * 号码字段上下键可切回姓名字段；姓名用 T9 拼音中文输入；号码只接受数字键（* # 可直接输入）；
- * 左软键保存；右软键删除一位/返回；中键在姓名提交候选/切到号码，在号码保存。
+ * 姓名/号码使用跑马灯，文字超过可用宽度时才滚动；左软键保存；右软键删除一位/返回；中键在姓名提交候选/切到号码，在号码保存。
  */
 public class ContactEditFragment extends BaseFragment {
     private static final String ARG_ID = "contact_id";
@@ -118,6 +119,9 @@ public class ContactEditFragment extends BaseFragment {
         bar.showNumberBadge(phoneBadge);
         if (nameBadge != null) nameBadge.setVisibility(focus == FOCUS_NAME ? TextView.VISIBLE : TextView.GONE);
         if (phoneBadge != null) phoneBadge.setVisibility(focus == FOCUS_PHONE ? TextView.VISIBLE : TextView.GONE);
+        // 跑马灯只作用于当前焦点字段；TextView 仅在文字宽度超出时才会真正滚动
+        applyMarquee(nameTv, focus == FOCUS_NAME);
+        applyMarquee(phoneTv, focus == FOCUS_PHONE && !renameOnly);
         if (focus == FOCUS_NAME) {
             bar.update(t9);
         } else {
@@ -126,6 +130,19 @@ public class ContactEditFragment extends BaseFragment {
         boolean canDelete = t9.isComposing()
                 || (focus == FOCUS_NAME ? nameBuf.length() > 0 : phoneBuf.length() > 0);
         setFooterBar(L_SAVE, canDelete ? R_EDITTEXT : R_DEFAULT);
+    }
+
+    /** 跑马灯：只让当前字段保持 selected 并从头开始，未选中字段复位 */
+    private static void applyMarquee(TextView tv, boolean active) {
+        if (tv == null) return;
+        tv.setSelected(false);
+        tv.scrollTo(0, 0);
+        if (active) tv.setSelected(true);
+    }
+
+    /** 输入法面板是否已调起：拼音正在组词（有候选）或处于符号选择页 */
+    private boolean isInputMethodOpen() {
+        return t9.getMode() == T9Input.MODE_SYMBOL || t9.isComposing();
     }
 
     @Override
@@ -161,6 +178,17 @@ public class ContactEditFragment extends BaseFragment {
             }
         }
         if (focus == FOCUS_NAME) {
+            // 输入法面板未调起时，上下键在姓名 / 号码两个字段间移动
+            if ((keyCode == KeyEvent.KEYCODE_DPAD_UP || keyCode == KeyEvent.KEYCODE_DPAD_DOWN)
+                    && !isInputMethodOpen()) {
+                if (!renameOnly) {
+                    focus = FOCUS_PHONE;
+                    t9.clearComposition();
+                    t9.resetLatin();
+                    updateUi();
+                }
+                return true;
+            }
             if (t9.handleKey(requireContext(), keyCode, nameBuf)) {
                 if (nameBuf.length() > 24) nameBuf.setLength(24);
                 updateUi();

@@ -544,14 +544,14 @@ public class UIHelper {
         return dialog;
     }
 
+    /** 删除类操作统一确认提示 */
+    public static final String DELETE_CONFIRM_MSG = "确认删除？";
+
     /**
-     * 两级确认删除框：第一次确认后再弹第二次确认，第二次确认通过才真正执行删除。
-     * 底部软键用深度计数维持“确认 / 返回”，两级之间不会把软键提前还原成原页面。
+     * 删除类操作确认框：只弹一次“确认删除？”，确认后直接执行删除。
      */
-    public static void showDoubleConfirmDialog(Context context, CharSequence firstMsg,
-                                               CharSequence secondMsg, Runnable onConfirm) {
-        showConfirmDialog(context, firstMsg, () ->
-                showConfirmDialog(context, secondMsg, onConfirm));
+    public static void showDeleteConfirmDialog(Context context, Runnable onConfirm) {
+        showConfirmDialog(context, DELETE_CONFIRM_MSG, onConfirm);
     }
 
     /** 从 Context 包装链里找到宿主 Activity */

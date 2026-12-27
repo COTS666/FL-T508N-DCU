@@ -400,9 +400,7 @@ public class GalleryFragment extends BaseFragment {
                                     final int delPos = selectedPosition;
                                     final HashMap<String, Uri> delItem = uriHashMap;
                                     final DocumentFile delFile = file;
-                                    UIHelper.showDoubleConfirmDialog(requireContext(),
-                                            "确认删除？", "确认删除？",
-                                            () -> {
+                                    UIHelper.showDeleteConfirmDialog(requireContext(), () -> {
                                                 delFile.delete();
                                                 mPhotoUriList.remove(delItem);
                                                 adapter.notifyItemRemoved(delPos);

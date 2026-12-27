@@ -276,8 +276,8 @@ public class CallLogFragment extends BaseFragment {
                     case ACTION_CALL -> call(item);
                     case ACTION_ADD_CONTACT -> addAsContact(item);
                     case ACTION_RENAME -> renameContact(item);
-                    case ACTION_DELETE -> confirm("确认删除？", "确认删除？", () -> deleteOne(item));
-                    case ACTION_DELETE_ALL -> confirm("确认删除？", "确认删除？", this::deleteAll);
+                    case ACTION_DELETE -> UIHelper.showDeleteConfirmDialog(requireContext(), () -> deleteOne(item));
+                    case ACTION_DELETE_ALL -> UIHelper.showDeleteConfirmDialog(requireContext(), this::deleteAll);
                 }
             }
             return true;
@@ -297,9 +297,7 @@ public class CallLogFragment extends BaseFragment {
                 ContactEditFragment.create(0, "", item.number.trim()));
     }
 
-    private void confirm(String message, String secondMessage, Runnable onConfirm) {
-        UIHelper.showDoubleConfirmDialog(requireContext(), message, secondMessage, onConfirm);
-    }
+    // 删除确认统一走 UIHelper.showDeleteConfirmDialog（只弹一次“确认删除？”，确认即删除）
 
     private void deleteOne(CallItem item) {
         int rows = 0;

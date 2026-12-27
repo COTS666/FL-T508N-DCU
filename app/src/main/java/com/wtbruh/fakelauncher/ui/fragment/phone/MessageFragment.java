@@ -370,9 +370,7 @@ public class MessageFragment extends BaseFragment {
     }
 
     private void confirmDeleteThread(Conversation c) {
-        UIHelper.showDoubleConfirmDialog(requireContext(),
-                "确认删除？", "确认删除？",
-                () -> deleteThread(c));
+        UIHelper.showDeleteConfirmDialog(requireContext(), () -> deleteThread(c));
     }
 
     private void deleteThread(Conversation c) {

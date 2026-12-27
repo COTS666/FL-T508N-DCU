@@ -305,9 +305,7 @@ public class ContactsFragment extends BaseFragment {
     }
 
     private void confirmDelete(ContactItem item) {
-        UIHelper.showDoubleConfirmDialog(requireContext(),
-                "确认删除？", "确认删除？",
-                () -> deleteContact(item));
+        UIHelper.showDeleteConfirmDialog(requireContext(), () -> deleteContact(item));
     }
 
     private void deleteContact(ContactItem item) {
