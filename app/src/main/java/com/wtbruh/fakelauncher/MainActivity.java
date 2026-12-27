@@ -244,6 +244,7 @@ public class MainActivity extends BaseAppCompatActivity implements PowerConnecti
      */
     private void init() {
         Log.d(TAG, "Now start init, UI style: " + mStyle);
+        UIHelper.migrateLegacyExitSettings(this);
         // Common init 通用初始化代码
         // UI init
         initUI();

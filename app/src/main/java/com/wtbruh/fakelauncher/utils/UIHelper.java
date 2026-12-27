@@ -31,8 +31,7 @@ import java.io.File;
 public class UIHelper {
     public final static int
             EXIT_METHOD_DPAD = 0,
-            EXIT_METHOD_DIALER = 1,
-            EXIT_METHOD_SETTINGS = 2;
+            EXIT_METHOD_DIALER = 1;
 
     private static long activityLaunchLastTriggerTime = 0;
     private static final long DEBOUNCE_TIME = 300;
@@ -72,6 +71,35 @@ public class UIHelper {
         String[] valueArray = context.getResources().getStringArray(R.array.pref_exit_fakeui_method);
         String exitMethod = pref.getString(SubSettingsFragment.PREF_EXIT_FAKEUI_METHOD, valueArray[0]);
         return exitMethod.equals(valueArray[expected]);
+    }
+
+    /**
+     * 清理旧版安全密码退出配置：
+     * - 已移除的 passwd 退出方式回退为 dpad；
+     * - 拨号暗码配置从旧键迁移到 exit_fakeui_config_dialer；
+     * - 删除旧退出密码键，不保留默认密码。
+     */
+    public static void migrateLegacyExitSettings(Context context) {
+        SharedPreferences sp = PreferenceManager.getDefaultSharedPreferences(context);
+        SharedPreferences.Editor editor = sp.edit();
+        boolean changed = false;
+        String method = sp.getString(SubSettingsFragment.PREF_EXIT_FAKEUI_METHOD, "dpad");
+        if (!"dpad".equals(method) && !"dialer".equals(method)) {
+            editor.putString(SubSettingsFragment.PREF_EXIT_FAKEUI_METHOD, "dpad");
+            method = "dpad";
+            changed = true;
+        }
+        if (sp.contains("exit_fakeui_config_passwd")) {
+            String legacyCode = sp.getString("exit_fakeui_config_passwd", "");
+            if ("dialer".equals(method)
+                    && !sp.contains(SubSettingsFragment.PREF_EXIT_FAKEUI_CONFIG_DIALER)
+                    && legacyCode != null && !legacyCode.trim().isEmpty()) {
+                editor.putString(SubSettingsFragment.PREF_EXIT_FAKEUI_CONFIG_DIALER, legacyCode);
+            }
+            editor.remove("exit_fakeui_config_passwd");
+            changed = true;
+        }
+        if (changed) editor.apply();
     }
 
     /**

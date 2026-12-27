@@ -45,11 +45,6 @@
     <!-- todo: English date format-->
     <string name="lunar_prefix">Lunar </string>
     <string name="date_format">yyyy-MM-dd</string>
-    <!-- Password UI hint -->
-    <string name="enter_password">Please enter password</string>
-    <string name="password_wrong">Wrong password!</string>
-    <string name="password_empty">Please input password!</string>
-    <string name="pref_exit_passwd_required">Please set an exit password first</string>
     <!-- Dialer UI hint -->
     <string name="dialer_empty">Please input phone number</string>
     <!-- Camera UI hint -->
@@ -150,9 +145,9 @@
     <string name="pref_vibrate_on_start_summary">So you can aware that fake UI has been opened</string>
     <string name="pref_exit_fakeui_method">Method to exit Fake UI</string>
     <string name="pref_exit_fakeui_config">Config for triggering exit</string>
+    <string name="pref_exit_dialer_config">Dialer exit secret code</string>
     <string name="pref_exit_dpad">D-pad keys in MainUI</string>
     <string name="pref_exit_dialer">Dialer secret code</string>
-    <string name="pref_exit_password">Custom password while entering Settings in menu</string>
     <string name="pref_enhanced_touch_blocking">Enhanced touch blocking</string>
     <string name="pref_enhanced_touch_blocking_summary">Fully disable the touchscreen. STILL EXPERIMENTAL!</string>
     <string name="pref_self_destroy">Self destroy</string>
@@ -183,7 +178,6 @@
     <string name="right">Right</string>
     <string name="dialog_title_exit_dialer">Dialer secret code setup</string>
     <string name="dialog_message_exit_dialer">Need "*#" surround when typing code in dialer: *#YourCode#*</string>
-    <string name="dialog_title_exit_passwd">Settings page password setup</string>
     <string name="dialog_title_active_device_owner">Active device owner</string>
     <string name="dialog_message_active_device_owner">Active device owner using %s</string>
     <string name="dialog_button_copy">Copy</string>

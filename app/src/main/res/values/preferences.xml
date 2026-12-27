@@ -42,13 +42,11 @@
     <string-array name="pref_exit_fakeui_method">
         <item>dpad</item>
         <item>dialer</item>
-        <item>passwd</item>
     </string-array>
 
     <string-array name="pref_exit_fakeui_method_string">
         <item>@string/pref_exit_dpad</item>
         <item>@string/pref_exit_dialer</item>
-        <item>@string/pref_exit_password</item>
     </string-array>
 
     <string name="pref_exit_fakeui_method_default" translatable="false">dpad</string>

@@ -28,7 +28,6 @@ import java.util.List;
  * 伪装界面里的「设置」：功能机风格的多级设置菜单。
  * 首页列出 12 个设置分类（情景模式/声音/显示/通话/短信/网络/时间/安全/存储/应用/恢复出厂/关于手机），
  * 确定键进入二级页面，可切换开关项和选项项（状态保存在 fake_settings 里）。
- * 隐藏入口：设置首页按 MENU(菜单) 键 → 原来的安全密码页（退出伪装 / 进入真实 FakeL 设置）。
  */
 public class FakeSettingsFragment extends BaseFragment {
 
@@ -397,14 +396,12 @@ public class FakeSettingsFragment extends BaseFragment {
                 }
                 return false;
             case KeyEvent.KEYCODE_MENU:
-                if ("main".equals(mPage)) {
-                    // 隐藏入口：设置首页按菜单键 → 原来的安全密码页（退出伪装 / 进真实设置）
-                    requireSubActivity().fragmentStarter(PasswordFragment.newInstance());
-                } else {
+                if (!"main".equals(mPage)) {
                     rememberIndex();
                     showPage("main");
+                    return true;
                 }
-                return true;
+                return false;
             case KeyEvent.KEYCODE_ENTER:
             case KeyEvent.KEYCODE_DPAD_CENTER:
                 activate(mIndex);

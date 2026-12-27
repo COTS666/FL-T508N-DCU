@@ -60,7 +60,7 @@ public class SubSettingsFragment extends PreferenceFragmentCompat implements Sha
 
     public final static String PREF_PRIVILEGE_PROVIDER = "privilege_provider";
     public final static String PREF_EXIT_FAKEUI_CONFIG_KEY = "exit_fakeui_config_key";
-    public final static String PREF_EXIT_FAKEUI_CONFIG_PASSWD = "exit_fakeui_config_passwd";
+    public final static String PREF_EXIT_FAKEUI_CONFIG_DIALER = "exit_fakeui_config_dialer";
     public final static String PREF_EXIT_FAKEUI_METHOD = "exit_fakeui_method";
     public final static String PREF_CHECK_PRIVILEGE = "check_privilege";
     public final static String PREF_CHECK_DEVICE_ADMIN = "check_device_admin";
@@ -148,6 +148,7 @@ public class SubSettingsFragment extends PreferenceFragmentCompat implements Sha
 
     @Override
     public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
+        UIHelper.migrateLegacyExitSettings(requireContext());
         // If getArguments() is null, fallback to permission page
         // 尝试调用getArguments()获取将要打开的设置子页面，如果getArguments()为null就默认打开权限界面
         int xml = R.xml.preference_permission;
@@ -242,7 +243,7 @@ public class SubSettingsFragment extends PreferenceFragmentCompat implements Sha
                 };
                 setupPrefs = new String[]{
                         PREF_EXIT_FAKEUI_CONFIG_KEY,
-                        PREF_EXIT_FAKEUI_CONFIG_PASSWD,
+                        PREF_EXIT_FAKEUI_CONFIG_DIALER,
                         PREF_EXIT_FAKEUI_METHOD,
                 };
                 requireRootAccessPrefs = new String[] {
@@ -340,22 +341,13 @@ public class SubSettingsFragment extends PreferenceFragmentCompat implements Sha
                     R.array.pref_exit_fakeui_method,
                     R.array.pref_exit_fakeui_method_string
             );
-            case PREF_EXIT_FAKEUI_CONFIG_PASSWD -> {
+            case PREF_EXIT_FAKEUI_CONFIG_DIALER -> {
                 EditTextPreference p = (EditTextPreference) pref;
                 String[] valueArray = getResources().getStringArray(R.array.pref_exit_fakeui_method);
                 String value = sp.getString(PREF_EXIT_FAKEUI_METHOD, valueArray[0]);
-                if (value.equals(valueArray[1])) {
-                    p.setDialogTitle(R.string.dialog_title_exit_dialer);
-                    p.setDialogMessage(R.string.dialog_message_exit_dialer);
-                } else if (value.equals(valueArray[2])) {
-                    p.setDialogTitle(R.string.dialog_title_exit_passwd);
-                    p.setDialogMessage(null);
-                } else if (value.equals(valueArray[0])) {
-                    // Use EXIT_FAKEUI_CONFIG_KEY
-                    p.setVisible(false);
-                    break;
-                }
-                p.setVisible(true);
+                p.setDialogTitle(R.string.dialog_title_exit_dialer);
+                p.setDialogMessage(R.string.dialog_message_exit_dialer);
+                p.setVisible(value.equals(valueArray[1]));
             }
             case PREF_EXIT_FAKEUI_CONFIG_KEY -> {
                 String[] valueArray = getResources().getStringArray(R.array.pref_exit_fakeui_method);
@@ -456,27 +448,11 @@ public class SubSettingsFragment extends PreferenceFragmentCompat implements Sha
                 if (p != null) p.setSummary(R.string.pref_tap_me);
             }
             case PREF_EXIT_FAKEUI_METHOD -> {
-                String defaultMethod = getString(R.string.pref_exit_fakeui_method_default);
-                String selectedMethod = sp.getString(key, defaultMethod);
-                String currentPasswd = sp.getString(PREF_EXIT_FAKEUI_CONFIG_PASSWD, "");
-                if (!defaultMethod.equals(selectedMethod)
-                        && (currentPasswd == null || currentPasswd.trim().isEmpty())) {
-                    if (pref instanceof ListPreference) {
-                        ((ListPreference) pref).setValue(defaultMethod);
-                    } else {
-                        sp.edit().putString(key, defaultMethod).apply();
-                    }
-                    Toast.makeText(requireContext(), R.string.pref_exit_passwd_required, Toast.LENGTH_LONG).show();
-                    prefSetup(pref);
-                    break;
-                }
-                EditTextPreference exitFakeuiConfig = findPreference(PREF_EXIT_FAKEUI_CONFIG_PASSWD);
-                Preference p = findPreference(PREF_EXIT_FAKEUI_CONFIG_KEY);
                 prefSetup(pref);
-                if (exitFakeuiConfig != null && p != null) {
-                    prefSetup(exitFakeuiConfig);
-                    prefSetup(p);
-                }
+                Preference dialerConfig = findPreference(PREF_EXIT_FAKEUI_CONFIG_DIALER);
+                Preference dpadConfig = findPreference(PREF_EXIT_FAKEUI_CONFIG_KEY);
+                if (dialerConfig != null) prefSetup(dialerConfig);
+                if (dpadConfig != null) prefSetup(dpadConfig);
             }
             case PREF_ENABLE_DHIZUKU -> {
                 if ((pref = findPreference(PREF_CHECK_DEVICE_ADMIN)) != null) prefSetup(pref);

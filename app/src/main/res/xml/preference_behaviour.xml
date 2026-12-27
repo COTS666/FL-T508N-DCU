@@ -17,10 +17,10 @@
         android:key="exit_fakeui_method"
         android:title="@string/pref_exit_fakeui_method" />
     <EditTextPreference
-        android:key="exit_fakeui_config_passwd"
+        android:key="exit_fakeui_config_dialer"
         android:selectAllOnFocus="true"
         android:singleLine="true"
-        android:title="@string/pref_exit_fakeui_config" />
+        android:title="@string/pref_exit_dialer_config" />
     <Preference
         android:key="exit_fakeui_config_key"
         android:title="@string/pref_exit_fakeui_config" />

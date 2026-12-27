@@ -94,7 +94,7 @@ public class DialerFragment extends BaseFragment {
             String secretCode;
             if (UIHelper.checkExitMethod(requireContext(), UIHelper.EXIT_METHOD_DIALER)) {
                 Log.d(TAG,"User set dialer for exit method");
-                secretCode = mPrefs.getString(SubSettingsFragment.PREF_EXIT_FAKEUI_CONFIG_PASSWD, "");
+                secretCode = mPrefs.getString(SubSettingsFragment.PREF_EXIT_FAKEUI_CONFIG_DIALER, "");
                 if (!secretCode.isEmpty()){
                     if (content.equals("*#"+secretCode+"#*")) {
                         Log.d(TAG,"secret code correct!!!");
